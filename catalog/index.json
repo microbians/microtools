@@ -167,20 +167,20 @@
     },
     {
       "manifest": {
-        "principalClass": "CableSpeed_1795902925.CableSpeedPlugin",
-        "id": "cableSpeed",
-        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed.",
-        "about": "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.",
-        "symbol": "cable.connector",
         "minApp": "4.06",
-        "version": "1.0",
+        "principalClass": "CableSpeed_1795906235.CableSpeedPlugin",
         "sdk": 1,
+        "kind": "swift",
+        "id": "cableSpeed",
+        "version": "1.01",
+        "symbol": "cable.connector",
+        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed.",
         "title": "cableSpeed",
-        "kind": "swift"
+        "about": "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/cableSpeed-1.0/cableSpeed.microplugin.zip",
-      "sha256": "ab0177e2b326fb22bf7c693dca051bba37c59bf4195b59219a25b593bd9a169b",
-      "size": 210677,
+      "url": "https://github.com/microbians/microtools/releases/download/cableSpeed-1.01/cableSpeed.microplugin.zip",
+      "sha256": "ac7436be7ae05f403f78e899bf9fc438522c0490726d63d35f1f7cf3d548325f",
+      "size": 200445,
       "strings": {
         "de": {
           "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Steck ein Kabel ein und cableSpeed zeigt, wie schnell die Verbindung wirklich läuft: Thunderbolt, USB oder Video, in Gbit/s, und an welchem Anschluss. Es warnt, wenn ein Kabel ein USB‑3‑Gerät auf USB‑2‑Geschwindigkeit bremst, und sagt, wie lange 100 GB zum Kopieren auf ein Laufwerk brauchen. Das Menü listet jeden belegten Anschluss mit seiner Geschwindigkeit, die Geräte hinter jedem Hub oder Dock und wirft seine Laufwerke aus.",
