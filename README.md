@@ -76,5 +76,6 @@ mediaGrab.microplugin/
 | imageLink | Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut. |
 | songCard | The song playing, with its cover, controls and lyrics. |
 | cableSpeed | Shows how fast each cable you plug in really is, and lists every port in use with its speed. |
+| windowPlace | Puts a window back where you want it every time it opens. |
 
 Made by [microbians](https://microbians.com).
