@@ -567,20 +567,20 @@
     },
     {
       "manifest": {
+        "minApp": "3.0",
+        "id": "midiLink",
+        "sdk": 1,
         "title": "midiLink",
+        "principalClass": "MidiLink_1796510597.MidiLinkPlugin",
+        "summary": "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.",
+        "version": "1.03",
         "symbol": "pianokeys",
         "about": "Finds your Bluetooth MIDI instruments and connects or disconnects them from the menu bar, with your own names and icons. Remembered ones connect again by themselves when they are switched on, with a notice. Routes send the MIDI of one port to another: a Bluetooth keyboard to a USB synth or to an app. Hide the ones you don’t want in the menu.",
-        "kind": "swift",
-        "summary": "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.",
-        "sdk": 1,
-        "version": "1.02",
-        "id": "midiLink",
-        "principalClass": "MidiLink_1795695143.MidiLinkPlugin",
-        "minApp": "3.0"
+        "kind": "swift"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/midiLink-1.02/midiLink.microplugin.zip",
-      "sha256": "39eff5578d2c9bc70879b689a8c7732bab3844ed5d431808f8db7c0e13cad37a",
-      "size": 260511,
+      "url": "https://github.com/microbians/microtools/releases/download/midiLink-1.03/midiLink.microplugin.zip",
+      "sha256": "4fae0a3c5d120c80352d83211d6f7019b2291fc93e22377bf86b6bded0e42661",
+      "size": 260768,
       "strings": {
         "de": {
           "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.": "Bluetooth-MIDI-Geräte in der Menüleiste, und MIDI von einem zum anderen.",
@@ -839,6 +839,46 @@
         }
       },
       "thumbnail": "thumbs/typeDrop.png"
+    },
+    {
+      "manifest": {
+        "title": "windowPlace",
+        "principalClass": "WindowPlace_1796554267.WindowPlacePlugin",
+        "sdk": 1,
+        "symbol": "macwindow.on.rectangle",
+        "minApp": "3.4",
+        "version": "1.01",
+        "summary": "Puts a window back where you want it every time it opens.",
+        "about": "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.",
+        "kind": "swift",
+        "id": "windowPlace"
+      },
+      "url": "https://github.com/microbians/microtools/releases/download/windowPlace-1.01/windowPlace.microplugin.zip",
+      "sha256": "50d2c84d67715bfa26db57e3f2cf079d8e8fcb523a30bd1be4f218f33cc03dff",
+      "size": 179980,
+      "strings": {
+        "de": {
+          "Puts a window back where you want it every time it opens.": "Setzt ein Fenster bei jedem Öffnen dorthin, wo du es willst.",
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Platziere ein beliebiges Fenster einer beliebigen App, wo und so groß du willst, und wähle „Vorderes Fenster merken“ (Menü oder Kurzbefehl). Jedes Mal, wenn das Fenster wieder aufgeht, setzt windowPlace es dorthin. Ein Fenster wird an seiner App und seinem Titel erkannt oder kann für alle Fenster seiner App gelten. Benötigt Bedienungshilfen."
+        },
+        "es": {
+          "Puts a window back where you want it every time it opens.": "Pone una ventana donde quieres cada vez que se abre.",
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Pon cualquier ventana de cualquier app donde quieras, del tamaño que quieras, y elige Recordar ventana delantera (menú o atajo). Cada vez que esa ventana se vuelva a abrir, windowPlace la lleva ahí. Una ventana se reconoce por su app y su título, o puede valer para todas las ventanas de su app. Necesita Accesibilidad."
+        },
+        "fr": {
+          "Puts a window back where you want it every time it opens.": "Remet une fenêtre où vous voulez chaque fois qu’elle s’ouvre.",
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Placez n’importe quelle fenêtre de n’importe quelle app où vous voulez, à la taille voulue, et choisissez Mémoriser la fenêtre au premier plan (menu ou raccourci). Chaque fois que cette fenêtre se rouvre, windowPlace la remet là. Une fenêtre est reconnue par son app et son titre, ou peut valoir pour toutes les fenêtres de son app. Nécessite l’Accessibilité."
+        },
+        "it": {
+          "Puts a window back where you want it every time it opens.": "Rimette una finestra dove vuoi ogni volta che si apre.",
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Metti qualsiasi finestra di qualsiasi app dove vuoi, della dimensione che vuoi, e scegli Ricorda finestra in primo piano (menu o scorciatoia). Ogni volta che quella finestra si riapre, windowPlace la sposta lì. Una finestra si riconosce dalla sua app e dal suo titolo, oppure può valere per tutte le finestre della sua app. Richiede Accessibilità."
+        },
+        "pt": {
+          "Puts a window back where you want it every time it opens.": "Põe uma janela onde quer sempre que ela abre.",
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Ponha qualquer janela de qualquer app onde quiser, do tamanho que quiser, e escolha Lembrar janela da frente (menu ou atalho). Sempre que essa janela voltar a abrir, o windowPlace leva-a para lá. Uma janela é reconhecida pela sua app e pelo título, ou pode valer para todas as janelas da sua app. Requer Acessibilidade."
+        }
+      },
+      "thumbnail": "thumbs/windowPlace.png"
     }
   ]
 }
