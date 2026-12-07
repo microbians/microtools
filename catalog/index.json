@@ -1,8 +1,8 @@
 {
   "app": {
-    "version": "4.1",
-    "url": "https://raw.githubusercontent.com/microbians/microtools/main/40d72475725de5d91b1c4e80",
-    "sha256": "395d91ebf2f2894868a36c9545af9955242129158acb1ba08f20310badc6a64b"
+    "version": "4.11",
+    "url": "https://raw.githubusercontent.com/microbians/microtools/main/926aadac9c27600b4f4b3c66",
+    "sha256": "22a941d007fae34208492feb1d03c15874fe4f6fe04b53e1a4ef158228694ea3"
   },
   "plugins": [
     {
