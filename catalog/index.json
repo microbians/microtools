@@ -7,20 +7,20 @@
   "plugins": [
     {
       "manifest": {
-        "symbol": "xmark.bin",
-        "about": "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.",
-        "minApp": "3.9",
-        "principalClass": "AppSweep_1796684366.AppSweepPlugin",
-        "sdk": 1,
-        "id": "appSweep",
-        "version": "1.03",
+        "summary": "Finds the files a deleted app left behind, and moves them to the Trash.",
+        "principalClass": "AppSweep_1796686444.AppSweepPlugin",
         "title": "appSweep",
+        "about": "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.",
+        "symbol": "xmark.bin",
         "kind": "swift",
-        "summary": "Finds the files a deleted app left behind, and moves them to the Trash."
+        "minApp": "4.12",
+        "id": "appSweep",
+        "version": "1.04",
+        "sdk": 1
       },
-      "url": "https://github.com/microbians/microtools/releases/download/appSweep-1.03/appSweep.microplugin.zip",
-      "sha256": "494a7cdf10f6dc34f75374c26c223557ae9531b4dad71e61f7d21c291476073d",
-      "size": 313395,
+      "url": "https://github.com/microbians/microtools/releases/download/appSweep-1.04/appSweep.microplugin.zip",
+      "sha256": "ae8efbe270b66e278cc81fa901b2e121b7d6869c7cf1075bcfc71bd9a11879a6",
+      "size": 313889,
       "strings": {
         "de": {
           "Finds the files a deleted app left behind, and moves them to the Trash.": "Findet die Dateien, die eine gelöschte App zurücklässt, und legt sie in den Papierkorb.",
@@ -47,15 +47,15 @@
     },
     {
       "manifest": {
-        "symbol": "speaker.wave.2",
         "minApp": "4.11",
-        "title": "audioSwitch",
-        "about": "Pick the output and input from the menu bar; rename devices, give them an icon, set volumes, hide the ones you never use and give each a keyboard shortcut. Profiles set output, input, levels and microphone mute in one click or shortcut. Rules switch profiles by themselves when an app is open or in front, a web page is open, the camera or microphone is in use, or a device is connected, and restore the previous settings when it ends.",
-        "kind": "swift",
-        "principalClass": "AudioSwitch_1796684366.AudioSwitchPlugin",
         "version": "1.1",
+        "about": "Pick the output and input from the menu bar; rename devices, give them an icon, set volumes, hide the ones you never use and give each a keyboard shortcut. Profiles set output, input, levels and microphone mute in one click or shortcut. Rules switch profiles by themselves when an app is open or in front, a web page is open, the camera or microphone is in use, or a device is connected, and restore the previous settings when it ends.",
         "sdk": 1,
         "id": "audioSwitch",
+        "symbol": "speaker.wave.2",
+        "principalClass": "AudioSwitch_1796686444.AudioSwitchPlugin",
+        "kind": "swift",
+        "title": "audioSwitch",
         "summary": "Audio devices, profiles and rules that switch them for you."
       },
       "url": "https://github.com/microbians/microtools/releases/download/audioSwitch-1.1/audioSwitch.microplugin.zip",
@@ -87,15 +87,15 @@
     },
     {
       "manifest": {
-        "about": "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.",
+        "minApp": "3.4",
+        "summary": "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.",
         "version": "1.01",
+        "about": "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.",
+        "kind": "swift",
+        "principalClass": "AutoMount_1796686444.AutoMountPlugin",
         "symbol": "externaldrive.connected.to.line.below",
         "title": "autoMount",
-        "summary": "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.",
-        "minApp": "3.4",
-        "kind": "swift",
         "id": "autoMount",
-        "principalClass": "AutoMount_1796684366.AutoMountPlugin",
         "sdk": 1
       },
       "url": "https://github.com/microbians/microtools/releases/download/autoMount-1.01/autoMount.microplugin.zip",
@@ -127,16 +127,16 @@
     },
     {
       "manifest": {
-        "kind": "swift",
-        "summary": "Your Mac’s and your Bluetooth devices’ battery, from the menu bar.",
-        "sdk": 1,
-        "principalClass": "BatteryCare_1796684366.BatteryCarePlugin",
-        "id": "batteryCare",
-        "title": "batteryCare",
+        "principalClass": "BatteryCare_1796686444.BatteryCarePlugin",
         "about": "Tells you when your Mac has charged up to your limit (80 % by default), so you can unplug it and keep the battery healthy, and when it runs low. Lists the battery of your keyboard, mouse, trackpad and AirPods in the menu, and tells you when one of them gets low, with a threshold of its own for each device.",
+        "id": "batteryCare",
+        "summary": "Your Mac’s and your Bluetooth devices’ battery, from the menu bar.",
+        "title": "batteryCare",
         "minApp": "3.1",
         "symbol": "battery.75percent",
-        "version": "1.0"
+        "version": "1.0",
+        "kind": "swift",
+        "sdk": 1
       },
       "url": "https://github.com/microbians/microtools/releases/download/batteryCare-1.0/batteryCare.microplugin.zip",
       "sha256": "5f37f7a6532be18d3a3d9e0f2b71a86135327e6c08ed3ff35ac7beb7e6dac1a7",
@@ -167,16 +167,16 @@
     },
     {
       "manifest": {
-        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed.",
+        "minApp": "4.06",
+        "principalClass": "CableSpeed_1796686444.CableSpeedPlugin",
         "about": "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.",
-        "title": "cableSpeed",
-        "sdk": 1,
-        "symbol": "cable.connector",
-        "principalClass": "CableSpeed_1796684366.CableSpeedPlugin",
-        "kind": "swift",
-        "version": "1.01",
+        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed.",
         "id": "cableSpeed",
-        "minApp": "4.06"
+        "kind": "swift",
+        "sdk": 1,
+        "version": "1.01",
+        "title": "cableSpeed",
+        "symbol": "cable.connector"
       },
       "url": "https://github.com/microbians/microtools/releases/download/cableSpeed-1.01/cableSpeed.microplugin.zip",
       "sha256": "ac7436be7ae05f403f78e899bf9fc438522c0490726d63d35f1f7cf3d548325f",
@@ -207,15 +207,15 @@
     },
     {
       "manifest": {
-        "kind": "swift",
-        "principalClass": "ColorPick_1796684366.ColorPickPlugin",
-        "symbol": "eyedropper",
-        "sdk": 1,
-        "summary": "Pick any color on screen, named and copied in the format you need, or a palette from an image.",
-        "minApp": "3.4",
-        "version": "1.03",
         "about": "Picks a color anywhere on screen from the menu bar or a keyboard shortcut, gives it a name and copies it as HEX, RGB, HSL, OKLCH or Swift code. The last colors stay in the menu to copy again. Keep colors in named palettes and copy a whole palette as CSS variables, JSON or a list. Make a palette from an area of the screen or an image file: its main colors, named by Apple Intelligence.",
         "id": "colorPick",
+        "minApp": "3.4",
+        "principalClass": "ColorPick_1796686444.ColorPickPlugin",
+        "version": "1.03",
+        "symbol": "eyedropper",
+        "kind": "swift",
+        "sdk": 1,
+        "summary": "Pick any color on screen, named and copied in the format you need, or a palette from an image.",
         "title": "colorPick"
       },
       "url": "https://github.com/microbians/microtools/releases/download/colorPick-1.03/colorPick.microplugin.zip",
@@ -247,16 +247,16 @@
     },
     {
       "manifest": {
-        "kind": "swift",
         "summary": "A clean desktop for screen sharing, recording or focus.",
+        "about": "Hides the desktop icons and widgets with one click or a keyboard shortcut, without restarting Finder: your wallpaper covers them. Rules hide them by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, or an external display is connected, and bring them back when it ends. It can also turn on Do Not Disturb through a shortcut of the Shortcuts app. Everything comes back when you switch it off or quit.",
+        "symbol": "macwindow.on.rectangle",
+        "kind": "swift",
+        "title": "deskClean",
+        "version": "1.01",
         "minApp": "4.0",
         "sdk": 1,
-        "principalClass": "DeskClean_1796684366.DeskCleanPlugin",
-        "about": "Hides the desktop icons and widgets with one click or a keyboard shortcut, without restarting Finder: your wallpaper covers them. Rules hide them by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, or an external display is connected, and bring them back when it ends. It can also turn on Do Not Disturb through a shortcut of the Shortcuts app. Everything comes back when you switch it off or quit.",
-        "version": "1.01",
-        "title": "deskClean",
-        "symbol": "macwindow.on.rectangle",
-        "id": "deskClean"
+        "id": "deskClean",
+        "principalClass": "DeskClean_1796686444.DeskCleanPlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/deskClean-1.01/deskClean.microplugin.zip",
       "sha256": "4249e63d58ac0aabdb5aabab0ef994f3a1ed0e1554c59dd802ee6a522cdd41cc",
@@ -287,16 +287,16 @@
     },
     {
       "manifest": {
-        "minApp": "3.4",
-        "summary": "Dims the windows behind the one you are working in.",
-        "symbol": "square.2.layers.3d.top.filled",
+        "principalClass": "FocusDim_1796686444.FocusDimPlugin",
+        "id": "focusDim",
         "version": "1.01",
-        "sdk": 1,
         "about": "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.",
+        "sdk": 1,
         "kind": "swift",
-        "principalClass": "FocusDim_1796684366.FocusDimPlugin",
         "title": "focusDim",
-        "id": "focusDim"
+        "minApp": "3.4",
+        "symbol": "square.2.layers.3d.top.filled",
+        "summary": "Dims the windows behind the one you are working in."
       },
       "url": "https://github.com/microbians/microtools/releases/download/focusDim-1.01/focusDim.microplugin.zip",
       "sha256": "b81c37ce09ca7e62c397d0f2d975db58e735c630f23c80f8e0b3f784e57a9dd6",
@@ -328,15 +328,15 @@
     {
       "manifest": {
         "about": "Keep track of the things you want to do several times a day or a week: drink 8 glasses of water a day, draw 5 times a week. Each habit has its own icon and color. One click in the menu bar marks one more, and the icon’s ring shows how much of today is done. Each habit keeps its history and streak, and can remind you at a time of day while it is not done.",
-        "kind": "swift",
-        "symbol": "checkmark.circle",
-        "version": "1.0",
-        "title": "habitTrack",
-        "id": "habitTrack",
-        "sdk": 1,
         "summary": "Habits to do a few times a day or a week, marked from the menu bar with one click.",
+        "title": "habitTrack",
+        "kind": "swift",
+        "principalClass": "HabitTrack_1796686444.HabitTrackPlugin",
+        "id": "habitTrack",
         "minApp": "3.1",
-        "principalClass": "HabitTrack_1796684366.HabitTrackPlugin"
+        "sdk": 1,
+        "version": "1.0",
+        "symbol": "checkmark.circle"
       },
       "url": "https://github.com/microbians/microtools/releases/download/habitTrack-1.0/habitTrack.microplugin.zip",
       "sha256": "716c8459fc51f1c170a7c0665195b6966fe147d3d1945d70987f8abca76ac765",
@@ -367,16 +367,16 @@
     },
     {
       "manifest": {
-        "about": "Pick the apps that open windows every time your Mac starts: sync helpers, updaters, chat apps. At login, their windows are hidden as they show up, for the time you choose (30 seconds to 10 minutes). Apps without a Dock icon get their windows closed (needs Accessibility). Its menu bar icon can show only while it watches.",
+        "principalClass": "HideOnStart_1796686444.HideOnStartPlugin",
         "version": "1.01",
-        "id": "hideOnStart",
-        "summary": "Hides the windows apps open at login.",
-        "minApp": "3.0",
-        "sdk": 1,
-        "kind": "swift",
-        "principalClass": "HideOnStart_1796684366.HideOnStartPlugin",
         "symbol": "eye.slash",
-        "title": "hideOnStart"
+        "title": "hideOnStart",
+        "id": "hideOnStart",
+        "minApp": "3.0",
+        "summary": "Hides the windows apps open at login.",
+        "about": "Pick the apps that open windows every time your Mac starts: sync helpers, updaters, chat apps. At login, their windows are hidden as they show up, for the time you choose (30 seconds to 10 minutes). Apps without a Dock icon get their windows closed (needs Accessibility). Its menu bar icon can show only while it watches.",
+        "sdk": 1,
+        "kind": "swift"
       },
       "url": "https://github.com/microbians/microtools/releases/download/hideOnStart-1.01/hideOnStart.microplugin.zip",
       "sha256": "3bc604d2f37a4de00fb305d9fc4909143c62b500ceaedb5fc060dc2a8e1fdf78",
@@ -407,15 +407,15 @@
     },
     {
       "manifest": {
-        "sdk": 1,
-        "id": "imageLink",
-        "version": "1.01",
-        "about": "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.",
-        "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
-        "symbol": "icloud.and.arrow.up",
+        "principalClass": "ImageLink_1796686444.ImageLinkPlugin",
         "kind": "swift",
-        "principalClass": "ImageLink_1796684366.ImageLinkPlugin",
+        "id": "imageLink",
+        "symbol": "icloud.and.arrow.up",
         "minApp": "3.6",
+        "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
+        "sdk": 1,
+        "about": "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.",
+        "version": "1.01",
         "title": "imageLink"
       },
       "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.01/imageLink.microplugin.zip",
@@ -447,15 +447,15 @@
     },
     {
       "manifest": {
-        "version": "1.0",
         "about": "Keeps your Mac from sleeping for 15 minutes, an hour, a few hours or until you turn it off, from the menu bar or with a shortcut; the icon shows the time left. Rules keep it awake by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, it runs on battery or an external display is connected. Optionally keeps the display on too, and lets the Mac sleep when the battery runs low.",
-        "title": "keepAwake",
-        "id": "keepAwake",
         "sdk": 1,
-        "kind": "swift",
+        "version": "1.0",
+        "principalClass": "KeepAwake_1796686444.KeepAwakePlugin",
+        "title": "keepAwake",
         "symbol": "cup.and.saucer",
         "minApp": "3.1",
-        "principalClass": "KeepAwake_1796684366.KeepAwakePlugin",
+        "id": "keepAwake",
+        "kind": "swift",
         "summary": "Keeps your Mac awake for a while, until you turn it off, or while a rule holds."
       },
       "url": "https://github.com/microbians/microtools/releases/download/keepAwake-1.0/keepAwake.microplugin.zip",
@@ -487,20 +487,60 @@
     },
     {
       "manifest": {
-        "summary": "The Mac’s hidden settings and repairs, without Terminal.",
-        "kind": "swift",
-        "symbol": "wrench.and.screwdriver",
-        "minApp": "3.4",
-        "id": "macTweaks",
-        "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
-        "version": "1.03",
         "sdk": 1,
-        "title": "macTweaks",
-        "principalClass": "MacTweaks_1796684366.MacTweaksPlugin"
+        "summary": "Moves big libraries to an external drive, safely.",
+        "minApp": "4.12",
+        "id": "libraryMove",
+        "kind": "swift",
+        "symbol": "externaldrive.badge.plus",
+        "title": "libraryMove",
+        "principalClass": "LibraryMove_1796686444.LibraryMovePlugin",
+        "version": "1.0",
+        "about": "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.03/macTweaks.microplugin.zip",
-      "sha256": "4ebfacb6d25d568750de7b544ef1c9836c26e4df287886f73a28987a182c0ff2",
-      "size": 277306,
+      "url": "https://github.com/microbians/microtools/releases/download/libraryMove-1.0/libraryMove.microplugin.zip",
+      "sha256": "a34cf8eda235bd2477521e72916b86f58a87ccfe07ce233edec927ed134bbeb2",
+      "size": 252289,
+      "strings": {
+        "de": {
+          "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.": "Zieht deine Fotos-Mediathek, deinen Musikordner, die Soundbibliothek von GarageBand und Logic und die Sample-Bibliotheken deiner Audio-Plug-ins Schritt für Schritt auf ein externes Laufwerk um: Es prüft Laufwerk und Platz, kopiert, vergleicht jede Datei mit dem Original und lässt erst dann die App die Kopie nutzen. Das Original bleibt, bis du bestätigst, dass die App mit der Kopie funktioniert; dann kommt es in den Papierkorb. Jeder Umzug lässt sich widerrufen.",
+          "Moves big libraries to an external drive, safely.": "Zieht große Mediatheken sicher auf ein externes Laufwerk um."
+        },
+        "es": {
+          "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.": "Traslada tu fototeca de Fotos, tu carpeta de Música, la biblioteca de sonidos de GarageBand y Logic y las bibliotecas de muestras de tus plug-ins de audio a un disco externo, paso a paso: comprueba el disco y el espacio, copia, compara cada archivo con el original y solo entonces hace que la app use la copia. El original se queda hasta que digas que la app funciona con la copia; entonces va a la Papelera. Cada traslado se puede deshacer.",
+          "Moves big libraries to an external drive, safely.": "Traslada bibliotecas grandes a un disco externo, con seguridad."
+        },
+        "fr": {
+          "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.": "Déplace votre photothèque Photos, votre dossier Musique, la bibliothèque de sons de GarageBand et Logic et les bibliothèques d’échantillons de vos plug-ins audio vers un disque externe, étape par étape : il vérifie le disque et l’espace, copie, compare chaque fichier à l’original et seulement ensuite fait utiliser la copie par l’app. L’original reste jusqu’à ce que vous confirmiez que l’app fonctionne avec la copie ; il va alors à la Corbeille. Chaque déplacement peut être annulé.",
+          "Moves big libraries to an external drive, safely.": "Déplace les grandes bibliothèques vers un disque externe, en toute sécurité."
+        },
+        "it": {
+          "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.": "Sposta la libreria di Foto, la cartella Musica, la libreria suoni di GarageBand e Logic e le librerie di campioni dei tuoi plug-in audio su un disco esterno, un passo alla volta: controlla il disco e lo spazio, copia, confronta ogni file con l’originale e solo dopo fa usare la copia all’app. L’originale resta finché non confermi che l’app funziona con la copia; poi va nel Cestino. Ogni spostamento si può annullare.",
+          "Moves big libraries to an external drive, safely.": "Sposta le librerie grandi su un disco esterno, in sicurezza."
+        },
+        "pt": {
+          "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.": "Muda a sua fototeca do Fotografias, a pasta Música, a biblioteca de sons do GarageBand e Logic e as bibliotecas de samples dos seus plug-ins de áudio para um disco externo, passo a passo: verifica o disco e o espaço, copia, compara cada ficheiro com o original e só depois faz a app usar a cópia. O original fica até confirmar que a app funciona com a cópia; então vai para o Lixo. Cada mudança pode ser anulada.",
+          "Moves big libraries to an external drive, safely.": "Muda bibliotecas grandes para um disco externo, com segurança."
+        }
+      },
+      "thumbnail": "thumbs/libraryMove.png"
+    },
+    {
+      "manifest": {
+        "principalClass": "MacTweaks_1796686444.MacTweaksPlugin",
+        "kind": "swift",
+        "version": "1.1",
+        "sdk": 1,
+        "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
+        "summary": "The Mac’s hidden settings and repairs, without Terminal.",
+        "symbol": "wrench.and.screwdriver",
+        "id": "macTweaks",
+        "minApp": "4.12",
+        "title": "macTweaks"
+      },
+      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.1/macTweaks.microplugin.zip",
+      "sha256": "6405567f93e7c8d58f639d6bcaa7fb0bbd69dae8968e476b17b94b66d1815e7f",
+      "size": 315698,
       "strings": {
         "de": {
           "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.": "Schalter für die Einstellungen, die macOS versteckt (unsichtbare Dateien, keine .DS_Store auf anderen Laufwerken, Rückschritttaste geht in Safari zurück, Emoji mit „:“, Apps aus beliebiger Quelle), und Tasten für die üblichen Reparaturen (Übersicht, Symbole, „Öffnen mit“, Spotlight, Rechte des Benutzerordners), lokale Time Machine-Schnappschüsse und Apps (Quarantäne entfernen, weitere Kopie öffnen, Einstellungen mit Sicherung zurücksetzen). Jeder sagt, was er ändert und wie man es rückgängig macht, zeigt die genauen Befehle vor dem Ausführen und fragt nur nach dem Passwort, wenn macOS es braucht.",
@@ -527,16 +567,16 @@
     },
     {
       "manifest": {
-        "id": "mediaGrab",
-        "symbol": "arrow.down.circle",
-        "title": "mediaGrab",
-        "minApp": "4.04",
-        "version": "1.03",
-        "sdk": 1,
-        "kind": "swift",
-        "about": "Downloads the video, its audio as a tagged MP3, or the images you pick from the front tab in Safari, Chrome, Edge, Brave or Arc, from the menu bar or a shortcut. Video from YouTube, Vimeo, Instagram and over a thousand other sites, up to the best quality, with subtitles. MP3s get a square cover and the song’s title, artist and album. Choose a folder and an order for each kind. Uses the free yt-dlp and ffmpeg, downloaded for you the first time.",
         "summary": "Video, MP3 or images from the page in your browser.",
-        "principalClass": "MediaGrab_1796684366.MediaGrabPlugin"
+        "about": "Downloads the video, its audio as a tagged MP3, or the images you pick from the front tab in Safari, Chrome, Edge, Brave or Arc, from the menu bar or a shortcut. Video from YouTube, Vimeo, Instagram and over a thousand other sites, up to the best quality, with subtitles. MP3s get a square cover and the song’s title, artist and album. Choose a folder and an order for each kind. Uses the free yt-dlp and ffmpeg, downloaded for you the first time.",
+        "id": "mediaGrab",
+        "sdk": 1,
+        "principalClass": "MediaGrab_1796686444.MediaGrabPlugin",
+        "minApp": "4.04",
+        "symbol": "arrow.down.circle",
+        "kind": "swift",
+        "title": "mediaGrab",
+        "version": "1.03"
       },
       "url": "https://github.com/microbians/microtools/releases/download/mediaGrab-1.03/mediaGrab.microplugin.zip",
       "sha256": "e1557def5cdd6036112b4556f0dafc11ee6d1e83cd313a7a7f852b3c8ffdbec7",
@@ -567,16 +607,16 @@
     },
     {
       "manifest": {
-        "sdk": 1,
-        "kind": "swift",
-        "title": "midiLink",
-        "version": "1.03",
+        "principalClass": "MidiLink_1796686444.MidiLinkPlugin",
         "id": "midiLink",
         "minApp": "3.0",
-        "summary": "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.",
+        "symbol": "pianokeys",
         "about": "Finds your Bluetooth MIDI instruments and connects or disconnects them from the menu bar, with your own names and icons. Remembered ones connect again by themselves when they are switched on, with a notice. Routes send the MIDI of one port to another: a Bluetooth keyboard to a USB synth or to an app. Hide the ones you don’t want in the menu.",
-        "principalClass": "MidiLink_1796684366.MidiLinkPlugin",
-        "symbol": "pianokeys"
+        "kind": "swift",
+        "version": "1.03",
+        "summary": "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.",
+        "sdk": 1,
+        "title": "midiLink"
       },
       "url": "https://github.com/microbians/microtools/releases/download/midiLink-1.03/midiLink.microplugin.zip",
       "sha256": "4fae0a3c5d120c80352d83211d6f7019b2291fc93e22377bf86b6bded0e42661",
@@ -607,15 +647,15 @@
     },
     {
       "manifest": {
+        "principalClass": "OpenPorts_1796686444.OpenPortsPlugin",
+        "summary": "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.",
         "version": "1.0",
+        "symbol": "server.rack",
+        "about": "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.",
+        "kind": "swift",
+        "title": "openPorts",
         "minApp": "3.4",
         "id": "openPorts",
-        "symbol": "server.rack",
-        "principalClass": "OpenPorts_1796684366.OpenPortsPlugin",
-        "about": "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.",
-        "summary": "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.",
-        "title": "openPorts",
-        "kind": "swift",
         "sdk": 1
       },
       "url": "https://github.com/microbians/microtools/releases/download/openPorts-1.0/openPorts.microplugin.zip",
@@ -648,15 +688,15 @@
     {
       "manifest": {
         "sdk": 1,
-        "summary": "More tools in Finder’s right-click menu",
-        "about": "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.",
-        "version": "1.05",
         "id": "rightClick",
+        "summary": "More tools in Finder’s right-click menu",
+        "title": "rightClick",
+        "about": "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.",
         "minApp": "3.4",
-        "symbol": "cursorarrow.click.2",
         "kind": "swift",
-        "principalClass": "RightClick_1796684366.RightClickPlugin",
-        "title": "rightClick"
+        "version": "1.05",
+        "symbol": "cursorarrow.click.2",
+        "principalClass": "RightClick_1796686444.RightClickPlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/rightClick-1.05/rightClick.microplugin.zip",
       "sha256": "4b55f4353708829dc1aa7699dcf4c33b5453a92f43274093179b63f3e5c2a9c2",
@@ -687,16 +727,16 @@
     },
     {
       "manifest": {
-        "kind": "swift",
-        "symbol": "lucide:scan-eye",
-        "sdk": 1,
-        "minApp": "3.4",
-        "principalClass": "ShotGrab_1796684366.ShotGrabPlugin",
-        "summary": "Copy the text of any part of the screen, read QR codes, identify what an image shows, and give new screenshots a name that says what they show.",
-        "id": "shotGrab",
         "about": "Select an area of the screen and its text is copied, recognized on your Mac: from images, videos, PDFs, apps that don’t let you select it. QR codes and barcodes copy what they hold, and their links can open by themselves. And each new screenshot gets a name that says what it shows: Apple Intelligence reads it on your Mac — its text, what the picture is, the app in front — and replaces “Screenshot” and the date with a few words in your language (keep the date if you like). Copy recent captures again, and show or undo recent renames, from the menu. Identify Image tells you in a few words what the area you select shows, and copies it.",
+        "sdk": 1,
+        "symbol": "lucide:scan-eye",
         "version": "1.01",
-        "title": "shotGrab"
+        "kind": "swift",
+        "title": "shotGrab",
+        "minApp": "3.4",
+        "principalClass": "ShotGrab_1796686444.ShotGrabPlugin",
+        "id": "shotGrab",
+        "summary": "Copy the text of any part of the screen, read QR codes, identify what an image shows, and give new screenshots a name that says what they show."
       },
       "url": "https://github.com/microbians/microtools/releases/download/shotGrab-1.01/shotGrab.microplugin.zip",
       "sha256": "1984a82f4723a33f50cc26b667e847ea63a0bc73dbd3aad7425e6a5d3e1f99f8",
@@ -727,16 +767,16 @@
     },
     {
       "manifest": {
-        "version": "1.01",
-        "kind": "swift",
-        "sdk": 1,
-        "about": "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.",
-        "id": "smoothScroll",
-        "minApp": "3.4",
-        "principalClass": "SmoothScroll_1796684366.SmoothScrollPlugin",
         "symbol": "computermouse",
         "summary": "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.",
-        "title": "smoothScroll"
+        "sdk": 1,
+        "principalClass": "SmoothScroll_1796686444.SmoothScrollPlugin",
+        "id": "smoothScroll",
+        "minApp": "3.4",
+        "version": "1.01",
+        "title": "smoothScroll",
+        "kind": "swift",
+        "about": "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are."
       },
       "url": "https://github.com/microbians/microtools/releases/download/smoothScroll-1.01/smoothScroll.microplugin.zip",
       "sha256": "4d7780eebf94fb26f5d7faeab68d4a2f4393416d8cd1646c3d55281b1db4024c",
@@ -767,15 +807,15 @@
     },
     {
       "manifest": {
+        "about": "songCard shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
+        "version": "1.23",
+        "principalClass": "SongCard_1796686444.SongCardPlugin",
+        "sdk": 1,
+        "id": "songCard",
         "title": "songCard",
         "minApp": "4.06",
         "kind": "swift",
-        "sdk": 1,
         "symbol": "music.note",
-        "about": "songCard shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
-        "principalClass": "SongCard_1796684366.SongCardPlugin",
-        "id": "songCard",
-        "version": "1.23",
         "summary": "The song playing, with its cover, controls and lyrics."
       },
       "url": "https://github.com/microbians/microtools/releases/download/songCard-1.23/songCard.microplugin.zip",
@@ -802,16 +842,16 @@
     },
     {
       "manifest": {
-        "id": "typeDrop",
-        "sdk": 1,
-        "version": "1.02",
-        "about": "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.",
-        "title": "typeDrop",
-        "minApp": "3.4",
-        "principalClass": "TypeDrop_1796684366.TypeDropPlugin",
-        "symbol": "character.cursor.ibeam",
+        "principalClass": "TypeDrop_1796686444.TypeDropPlugin",
         "kind": "swift",
-        "summary": "Snippets, emoji and GIFs typed in any app."
+        "sdk": 1,
+        "summary": "Snippets, emoji and GIFs typed in any app.",
+        "symbol": "character.cursor.ibeam",
+        "version": "1.02",
+        "id": "typeDrop",
+        "title": "typeDrop",
+        "about": "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.",
+        "minApp": "3.4"
       },
       "url": "https://github.com/microbians/microtools/releases/download/typeDrop-1.02/typeDrop.microplugin.zip",
       "sha256": "cde91e1919bcd4bf54b79f791ae3a93cc785e654b7916a882893b03fedefdd4c",
@@ -842,16 +882,16 @@
     },
     {
       "manifest": {
-        "kind": "swift",
-        "symbol": "macwindow.on.rectangle",
-        "sdk": 1,
         "id": "windowPlace",
-        "principalClass": "WindowPlace_1796684366.WindowPlacePlugin",
-        "title": "windowPlace",
-        "minApp": "3.4",
         "summary": "Puts a window back where you want it every time it opens.",
+        "symbol": "macwindow.on.rectangle",
+        "minApp": "3.4",
+        "about": "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.",
+        "sdk": 1,
         "version": "1.01",
-        "about": "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility."
+        "kind": "swift",
+        "title": "windowPlace",
+        "principalClass": "WindowPlace_1796686444.WindowPlacePlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/windowPlace-1.01/windowPlace.microplugin.zip",
       "sha256": "50d2c84d67715bfa26db57e3f2cf079d8e8fcb523a30bd1be4f218f33cc03dff",
