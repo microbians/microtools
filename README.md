@@ -77,5 +77,6 @@ mediaGrab.microplugin/
 | songCard | The song playing, with its cover, controls and lyrics. |
 | cableSpeed | Shows how fast each cable you plug in really is, and lists every port in use with its speed. |
 | windowPlace | Puts a window back where you want it every time it opens. |
+| libraryMove | Moves big libraries to an external drive, safely. |
 
 Made by [microbians](https://microbians.com).
