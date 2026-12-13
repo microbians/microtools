@@ -807,20 +807,20 @@
     },
     {
       "manifest": {
-        "about": "songCard shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
-        "version": "1.23",
-        "principalClass": "SongCard_1796686444.SongCardPlugin",
-        "sdk": 1,
         "id": "songCard",
-        "title": "songCard",
+        "about": "songCard shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
         "minApp": "4.06",
+        "title": "songCard",
         "kind": "swift",
+        "summary": "The song playing, with its cover, controls and lyrics.",
+        "sdk": 1,
         "symbol": "music.note",
-        "summary": "The song playing, with its cover, controls and lyrics."
+        "principalClass": "SongCard_1797164647.SongCardPlugin",
+        "version": "1.24"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/songCard-1.23/songCard.microplugin.zip",
-      "sha256": "ac596c74e5be0c59f8d10812b4b347cf31c3e4f12d547145924f4a431c997f4c",
-      "size": 640222,
+      "url": "https://github.com/microbians/microtools/releases/download/songCard-1.24/songCard.microplugin.zip",
+      "sha256": "5d87be671e15e7b1727a8407f88053c768bdf251828ffc61be3212b07d663588",
+      "size": 641992,
       "strings": {
         "de": {
           "The song playing, with its cover, controls and lyrics.": "Der laufende Titel mit Cover, Tasten und Songtext."
