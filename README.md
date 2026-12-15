@@ -78,5 +78,6 @@ mediaGrab.microplugin/
 | cableSpeed | Shows how fast each cable you plug in really is, and lists every port in use with its speed. |
 | windowPlace | Puts a window back where you want it every time it opens. |
 | libraryMove | Moves big libraries to an external drive, safely. |
+| macClean | Frees the space builds, caches, old versions and agents’ worktrees take. |
 
 Made by [microbians](https://microbians.com).
