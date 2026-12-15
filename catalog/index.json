@@ -527,20 +527,39 @@
     },
     {
       "manifest": {
-        "principalClass": "MacTweaks_1796686444.MacTweaksPlugin",
+        "id": "macClean",
+        "version": "1.0",
+        "about": "Scans the places dev tools fill (build output, dependencies, package caches, Xcode’s DerivedData and simulators’ files, old toolchain versions, AI tools’ caches) and the worktrees coding agents leave behind. What nothing is using is ticked; what is in use, running or needs a look is not. Everything goes to the Trash; a worktree’s uncommitted work is stashed, its detached commits kept on a branch and its .env files copied first. Rules from poo by Mo Rajabi (MIT).",
         "kind": "swift",
-        "version": "1.1",
+        "title": "macClean",
+        "minApp": "4.13",
+        "symbol": "bubbles.and.sparkles",
         "sdk": 1,
+        "summary": "Frees the space builds, caches, old versions and agents’ worktrees take.",
+        "principalClass": "MacClean_1797286812.MacCleanPlugin"
+      },
+      "url": "https://github.com/microbians/microtools/releases/download/macClean-1.0/macClean.microplugin.zip",
+      "sha256": "8c739b834a1cf833123e080824d9a8d7cd1baa96a5c7c566e42be4d298d09c65",
+      "size": 440922,
+      "strings": {},
+      "thumbnail": "thumbs/macClean.png"
+    },
+    {
+      "manifest": {
+        "kind": "swift",
+        "symbol": "wrench.and.screwdriver",
+        "principalClass": "MacTweaks_1797286114.MacTweaksPlugin",
         "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
         "summary": "The Mac’s hidden settings and repairs, without Terminal.",
-        "symbol": "wrench.and.screwdriver",
+        "title": "macTweaks",
         "id": "macTweaks",
         "minApp": "4.12",
-        "title": "macTweaks"
+        "sdk": 1,
+        "version": "1.2"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.1/macTweaks.microplugin.zip",
-      "sha256": "6405567f93e7c8d58f639d6bcaa7fb0bbd69dae8968e476b17b94b66d1815e7f",
-      "size": 315698,
+      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.2/macTweaks.microplugin.zip",
+      "sha256": "b3d54bb3f03e7528f4c8eab00432602de50573900d077899ea0da9d696a92073",
+      "size": 325577,
       "strings": {
         "de": {
           "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.": "Schalter für die Einstellungen, die macOS versteckt (unsichtbare Dateien, keine .DS_Store auf anderen Laufwerken, Rückschritttaste geht in Safari zurück, Emoji mit „:“, Apps aus beliebiger Quelle), und Tasten für die üblichen Reparaturen (Übersicht, Symbole, „Öffnen mit“, Spotlight, Rechte des Benutzerordners), lokale Time Machine-Schnappschüsse und Apps (Quarantäne entfernen, weitere Kopie öffnen, Einstellungen mit Sicherung zurücksetzen). Jeder sagt, was er ändert und wie man es rückgängig macht, zeigt die genauen Befehle vor dem Ausführen und fragt nur nach dem Passwort, wenn macOS es braucht.",
@@ -842,20 +861,20 @@
     },
     {
       "manifest": {
-        "principalClass": "TypeDrop_1796686444.TypeDropPlugin",
-        "kind": "swift",
-        "sdk": 1,
-        "summary": "Snippets, emoji and GIFs typed in any app.",
-        "symbol": "character.cursor.ibeam",
-        "version": "1.02",
+        "principalClass": "TypeDrop_1797323115.TypeDropPlugin",
         "id": "typeDrop",
-        "title": "typeDrop",
         "about": "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.",
-        "minApp": "3.4"
+        "version": "1.03",
+        "kind": "swift",
+        "summary": "Snippets, emoji and GIFs typed in any app.",
+        "title": "typeDrop",
+        "minApp": "3.4",
+        "sdk": 1,
+        "symbol": "character.cursor.ibeam"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/typeDrop-1.02/typeDrop.microplugin.zip",
-      "sha256": "cde91e1919bcd4bf54b79f791ae3a93cc785e654b7916a882893b03fedefdd4c",
-      "size": 377529,
+      "url": "https://github.com/microbians/microtools/releases/download/typeDrop-1.03/typeDrop.microplugin.zip",
+      "sha256": "c06525b720d4f4ac8e78a98de6364fc052a0bbcf48b41dec0e42a0f9587dab92",
+      "size": 383720,
       "strings": {
         "de": {
           "Snippets, emoji and GIFs typed in any app.": "Textbausteine, Emoji und GIFs in jeder App.",
