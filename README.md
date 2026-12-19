@@ -56,7 +56,7 @@ mediaGrab.microplugin/
 | Plugin | What it does |
 | --- | --- |
 | hideOnStart | Hides the windows apps open at login. |
-| rightClick | 15 tools in the right-click menu, in Finder and every other app. |
+| rightClick | 17 tools in the right-click menu, in Finder and every other app. |
 | audioSwitch | Audio devices, profiles and rules that switch them for you. |
 | mediaGrab | Video, MP3 or images from the page in your browser. |
 | midiLink | Bluetooth MIDI devices from the menu bar, and MIDI from one to another. |
@@ -79,5 +79,6 @@ mediaGrab.microplugin/
 | windowPlace | Puts a window back where you want it every time it opens. |
 | libraryMove | Moves big libraries to an external drive, safely. |
 | macClean | Frees the space builds, caches, old versions and agents’ worktrees take. |
+| fileConvert | Convert files from the right-click menu: images, PDF, comics, audio, video and documents. |
 
 Made by [microbians](https://microbians.com).
