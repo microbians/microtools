@@ -7,16 +7,16 @@
   "plugins": [
     {
       "manifest": {
-        "id": "appSweep",
-        "kind": "swift",
-        "symbol": "xmark.bin",
         "about": "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.",
+        "symbol": "xmark.bin",
+        "principalClass": "AppSweep_1797716131.AppSweepPlugin",
         "minApp": "4.12",
         "summary": "Finds the files a deleted app left behind, and moves them to the Trash.",
-        "title": "appSweep",
+        "sdk": 1,
         "version": "1.04",
-        "principalClass": "AppSweep_1797442436.AppSweepPlugin",
-        "sdk": 1
+        "kind": "swift",
+        "id": "appSweep",
+        "title": "appSweep"
       },
       "url": "https://github.com/microbians/microtools/releases/download/appSweep-1.04/appSweep.microplugin.zip",
       "sha256": "ae8efbe270b66e278cc81fa901b2e121b7d6869c7cf1075bcfc71bd9a11879a6",
@@ -47,16 +47,16 @@
     },
     {
       "manifest": {
-        "about": "Pick the output and input from the menu bar; rename devices, give them an icon, set volumes, hide the ones you never use and give each a keyboard shortcut. Profiles set output, input, levels and microphone mute in one click or shortcut. Rules switch profiles by themselves when an app is open or in front, a web page is open, the camera or microphone is in use, or a device is connected, and restore the previous settings when it ends.",
-        "sdk": 1,
-        "principalClass": "AudioSwitch_1797442436.AudioSwitchPlugin",
         "kind": "swift",
-        "id": "audioSwitch",
         "title": "audioSwitch",
         "version": "1.1",
-        "minApp": "4.11",
+        "principalClass": "AudioSwitch_1797716131.AudioSwitchPlugin",
         "symbol": "speaker.wave.2",
-        "summary": "Audio devices, profiles and rules that switch them for you."
+        "id": "audioSwitch",
+        "minApp": "4.11",
+        "summary": "Audio devices, profiles and rules that switch them for you.",
+        "sdk": 1,
+        "about": "Pick the output and input from the menu bar; rename devices, give them an icon, set volumes, hide the ones you never use and give each a keyboard shortcut. Profiles set output, input, levels and microphone mute in one click or shortcut. Rules switch profiles by themselves when an app is open or in front, a web page is open, the camera or microphone is in use, or a device is connected, and restore the previous settings when it ends."
       },
       "url": "https://github.com/microbians/microtools/releases/download/audioSwitch-1.1/audioSwitch.microplugin.zip",
       "sha256": "5ec0feb72adff3f66d61867fd2375d3808782353bf6437d0ec747db1e11a3294",
@@ -87,16 +87,16 @@
     },
     {
       "manifest": {
-        "about": "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.",
-        "principalClass": "AutoMount_1797442436.AutoMountPlugin",
-        "symbol": "externaldrive.connected.to.line.below",
-        "minApp": "3.4",
         "version": "1.01",
-        "id": "autoMount",
+        "symbol": "externaldrive.connected.to.line.below",
+        "sdk": 1,
+        "principalClass": "AutoMount_1797716131.AutoMountPlugin",
+        "about": "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.",
         "kind": "swift",
-        "summary": "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.",
+        "minApp": "3.4",
         "title": "autoMount",
-        "sdk": 1
+        "summary": "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.",
+        "id": "autoMount"
       },
       "url": "https://github.com/microbians/microtools/releases/download/autoMount-1.01/autoMount.microplugin.zip",
       "sha256": "1c42c5c58d04d4f7896482fc5161dabc3f8dfbc9f9d8cff18ea8acec3f80c00a",
@@ -127,16 +127,16 @@
     },
     {
       "manifest": {
-        "summary": "Your Mac’s and your Bluetooth devices’ battery, from the menu bar.",
-        "kind": "swift",
-        "principalClass": "BatteryCare_1797442436.BatteryCarePlugin",
-        "title": "batteryCare",
         "about": "Tells you when your Mac has charged up to your limit (80 % by default), so you can unplug it and keep the battery healthy, and when it runs low. Lists the battery of your keyboard, mouse, trackpad and AirPods in the menu, and tells you when one of them gets low, with a threshold of its own for each device.",
-        "minApp": "3.1",
-        "sdk": 1,
-        "id": "batteryCare",
+        "principalClass": "BatteryCare_1797716131.BatteryCarePlugin",
+        "title": "batteryCare",
         "version": "1.0",
-        "symbol": "battery.75percent"
+        "sdk": 1,
+        "kind": "swift",
+        "symbol": "battery.75percent",
+        "id": "batteryCare",
+        "summary": "Your Mac’s and your Bluetooth devices’ battery, from the menu bar.",
+        "minApp": "3.1"
       },
       "url": "https://github.com/microbians/microtools/releases/download/batteryCare-1.0/batteryCare.microplugin.zip",
       "sha256": "5f37f7a6532be18d3a3d9e0f2b71a86135327e6c08ed3ff35ac7beb7e6dac1a7",
@@ -167,16 +167,16 @@
     },
     {
       "manifest": {
-        "sdk": 1,
-        "principalClass": "CableSpeed_1797442436.CableSpeedPlugin",
         "kind": "swift",
-        "id": "cableSpeed",
         "about": "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.",
-        "version": "1.01",
-        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed.",
+        "minApp": "4.06",
         "title": "cableSpeed",
         "symbol": "cable.connector",
-        "minApp": "4.06"
+        "sdk": 1,
+        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed.",
+        "principalClass": "CableSpeed_1797716131.CableSpeedPlugin",
+        "id": "cableSpeed",
+        "version": "1.01"
       },
       "url": "https://github.com/microbians/microtools/releases/download/cableSpeed-1.01/cableSpeed.microplugin.zip",
       "sha256": "ac7436be7ae05f403f78e899bf9fc438522c0490726d63d35f1f7cf3d548325f",
@@ -208,15 +208,15 @@
     {
       "manifest": {
         "summary": "Pick any color on screen, named and copied in the format you need, or a palette from an image.",
-        "minApp": "3.4",
-        "title": "colorPick",
-        "symbol": "eyedropper",
-        "version": "1.03",
-        "kind": "swift",
         "sdk": 1,
+        "id": "colorPick",
+        "kind": "swift",
+        "version": "1.03",
+        "minApp": "3.4",
+        "symbol": "eyedropper",
+        "title": "colorPick",
         "about": "Picks a color anywhere on screen from the menu bar or a keyboard shortcut, gives it a name and copies it as HEX, RGB, HSL, OKLCH or Swift code. The last colors stay in the menu to copy again. Keep colors in named palettes and copy a whole palette as CSS variables, JSON or a list. Make a palette from an area of the screen or an image file: its main colors, named by Apple Intelligence.",
-        "principalClass": "ColorPick_1797442436.ColorPickPlugin",
-        "id": "colorPick"
+        "principalClass": "ColorPick_1797716131.ColorPickPlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/colorPick-1.03/colorPick.microplugin.zip",
       "sha256": "a9fda2e3aeb5ed19c74822c98fade7eac9b7515d5323bafc253054d71fa08cd3",
@@ -247,16 +247,16 @@
     },
     {
       "manifest": {
-        "kind": "swift",
         "id": "deskClean",
-        "about": "Hides the desktop icons and widgets with one click or a keyboard shortcut, without restarting Finder: your wallpaper covers them. Rules hide them by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, or an external display is connected, and bring them back when it ends. It can also turn on Do Not Disturb through a shortcut of the Shortcuts app. Everything comes back when you switch it off or quit.",
-        "sdk": 1,
-        "summary": "A clean desktop for screen sharing, recording or focus.",
-        "version": "1.01",
-        "title": "deskClean",
-        "principalClass": "DeskClean_1797442436.DeskCleanPlugin",
         "minApp": "4.0",
-        "symbol": "macwindow.on.rectangle"
+        "summary": "A clean desktop for screen sharing, recording or focus.",
+        "about": "Hides the desktop icons and widgets with one click or a keyboard shortcut, without restarting Finder: your wallpaper covers them. Rules hide them by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, or an external display is connected, and bring them back when it ends. It can also turn on Do Not Disturb through a shortcut of the Shortcuts app. Everything comes back when you switch it off or quit.",
+        "title": "deskClean",
+        "sdk": 1,
+        "symbol": "macwindow.on.rectangle",
+        "version": "1.01",
+        "kind": "swift",
+        "principalClass": "DeskClean_1797716131.DeskCleanPlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/deskClean-1.01/deskClean.microplugin.zip",
       "sha256": "4249e63d58ac0aabdb5aabab0ef994f3a1ed0e1554c59dd802ee6a522cdd41cc",
@@ -287,16 +287,56 @@
     },
     {
       "manifest": {
-        "summary": "Dims the windows behind the one you are working in.",
-        "principalClass": "FocusDim_1797442436.FocusDimPlugin",
-        "minApp": "3.4",
+        "summary": "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.",
+        "minApp": "4.15",
         "sdk": 1,
         "kind": "swift",
-        "id": "focusDim",
-        "about": "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.",
+        "principalClass": "FileConvert_1797716776.FileConvertPlugin",
+        "version": "1.0",
+        "id": "fileConvert",
+        "about": "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.",
+        "symbol": "arrow.triangle.2.circlepath",
+        "title": "fileConvert"
+      },
+      "url": "https://github.com/microbians/microtools/releases/download/fileConvert-1.0/fileConvert.microplugin.zip",
+      "sha256": "0f774d6f901ada0314e5b45da6614e27dd1f1531b36a088c938f1af386c84093",
+      "size": 255052,
+      "strings": {
+        "de": {
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Dateien per Rechtsklick umwandeln: Bilder, PDF, Comics, Audio, Video und Dokumente.",
+          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Rechtsklick auf Dateien › Dienste › Umwandeln → zeigt, was aus ihnen werden kann, und die neuen Dateien erscheinen daneben; ohne Fenster. Bilder (auch RAW-Fotos) in JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF und mehr; PDFs in Bilder, Text, ein kleineres PDF, PDF/A oder einen CBZ-Comic; CBR-, CBZ- und CB7-Comics untereinander oder in PDF; Audio in M4A, WAV, AIFF, FLAC, MP3, Ogg oder Opus; Video in MP4, MOV, MKV, WebM, animiertes GIF oder nur den Ton; Dokumente zwischen Word, RTF, HTML, OpenDocument, Markdown und EPUB. Kann es kein Werkzeug allein, werden Schritte verkettet (Markdown → Word → PDF). Das Grundlegende macht macOS; die kostenlosen FFmpeg und Pandoc werden in festen, geprüften Versionen geladen, wenn eine Umwandlung sie zum ersten Mal braucht; mit LibreOffice werden Office- und iWork-Dateien in PDF und untereinander umgewandelt, mit calibre E-Books (EPUB, Kindle) und mit Ghostscript PDF/A."
+        },
+        "es": {
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Convierte archivos desde el clic derecho: imágenes, PDF, cómics, audio, vídeo y documentos.",
+          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic derecho en los archivos › Servicios › Convertir → muestra en qué se pueden convertir, y los archivos nuevos aparecen a su lado; sin ventanas. Imágenes (también fotos RAW) a JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF y más; PDF a imágenes, texto, un PDF más pequeño, PDF/A o un cómic CBZ; cómics CBR, CBZ y CB7 entre sí o a PDF; audio a M4A, WAV, AIFF, FLAC, MP3, Ogg u Opus; vídeo a MP4, MOV, MKV, WebM, GIF animado o solo su sonido; documentos entre Word, RTF, HTML, OpenDocument, Markdown y EPUB. Cuando ninguna herramienta lo hace sola, se encadenan pasos (Markdown → Word → PDF). macOS hace lo básico; FFmpeg y Pandoc, gratuitos, se descargan en versiones fijas y comprobadas la primera vez que una conversión los necesita; con LibreOffice instalado, los archivos de Office e iWork se convierten a PDF y entre sí; con calibre, libros electrónicos (EPUB, Kindle), y con Ghostscript, PDF/A."
+        },
+        "fr": {
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Convertissez des fichiers depuis le clic droit : images, PDF, bandes dessinées, audio, vidéo et documents.",
+          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic droit sur les fichiers › Services › Convertir → montre ce qu’ils peuvent devenir, et les nouveaux fichiers apparaissent à côté ; sans fenêtre. Images (photos RAW aussi) en JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF et plus ; PDF en images, texte, PDF plus léger, PDF/A ou BD CBZ ; BD CBR, CBZ et CB7 entre elles ou en PDF ; audio en M4A, WAV, AIFF, FLAC, MP3, Ogg ou Opus ; vidéo en MP4, MOV, MKV, WebM, GIF animé ou seulement son son ; documents entre Word, RTF, HTML, OpenDocument, Markdown et EPUB. Quand aucun outil ne le fait seul, les étapes s’enchaînent (Markdown → Word → PDF). macOS fait l’essentiel ; FFmpeg et Pandoc, gratuits, sont téléchargés en versions fixes et vérifiées la première fois qu’une conversion en a besoin ; avec LibreOffice, les fichiers Office et iWork se convertissent en PDF et entre eux ; avec calibre, les livres numériques (EPUB, Kindle), et avec Ghostscript, le PDF/A."
+        },
+        "it": {
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Converti file dal clic destro: immagini, PDF, fumetti, audio, video e documenti.",
+          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic destro sui file › Servizi › Converti → mostra in cosa possono diventare, e i nuovi file compaiono accanto; nessuna finestra. Immagini (anche foto RAW) in JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF e altro; PDF in immagini, testo, PDF più leggero, PDF/A o fumetto CBZ; fumetti CBR, CBZ e CB7 tra loro o in PDF; audio in M4A, WAV, AIFF, FLAC, MP3, Ogg o Opus; video in MP4, MOV, MKV, WebM, GIF animata o solo il suono; documenti tra Word, RTF, HTML, OpenDocument, Markdown ed EPUB. Quando nessuno strumento lo fa da solo, i passaggi si concatenano (Markdown → Word → PDF). macOS fa le cose di base; FFmpeg e Pandoc, gratuiti, vengono scaricati in versioni fisse e verificate la prima volta che servono; con LibreOffice, i file Office e iWork si convertono in PDF e tra loro; con calibre, gli e-book (EPUB, Kindle), e con Ghostscript, il PDF/A."
+        },
+        "pt": {
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Converta ficheiros a partir do clique direito: imagens, PDF, banda desenhada, áudio, vídeo e documentos.",
+          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clique direito nos ficheiros › Serviços › Converter → mostra em que se podem converter, e os ficheiros novos aparecem ao lado; sem janelas. Imagens (também fotos RAW) para JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF e mais; PDF para imagens, texto, um PDF mais pequeno, PDF/A ou BD em CBZ; BD em CBR, CBZ e CB7 entre si ou para PDF; áudio para M4A, WAV, AIFF, FLAC, MP3, Ogg ou Opus; vídeo para MP4, MOV, MKV, WebM, GIF animado ou só o som; documentos entre Word, RTF, HTML, OpenDocument, Markdown e EPUB. Quando nenhuma ferramenta o faz sozinha, encadeiam-se passos (Markdown → Word → PDF). O macOS faz o básico; o FFmpeg e o Pandoc, gratuitos, são descarregados em versões fixas e verificadas na primeira vez que são precisos; com o LibreOffice, os ficheiros do Office e do iWork convertem-se para PDF e entre si; com o calibre, livros eletrónicos (EPUB, Kindle), e com o Ghostscript, PDF/A."
+        }
+      },
+      "thumbnail": "thumbs/fileConvert.png"
+    },
+    {
+      "manifest": {
+        "kind": "swift",
+        "sdk": 1,
         "version": "1.01",
+        "summary": "Dims the windows behind the one you are working in.",
+        "about": "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.",
+        "minApp": "3.4",
+        "id": "focusDim",
         "title": "focusDim",
-        "symbol": "square.2.layers.3d.top.filled"
+        "symbol": "square.2.layers.3d.top.filled",
+        "principalClass": "FocusDim_1797716131.FocusDimPlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/focusDim-1.01/focusDim.microplugin.zip",
       "sha256": "b81c37ce09ca7e62c397d0f2d975db58e735c630f23c80f8e0b3f784e57a9dd6",
@@ -327,15 +367,15 @@
     },
     {
       "manifest": {
-        "version": "1.0",
-        "about": "Keep track of the things you want to do several times a day or a week: drink 8 glasses of water a day, draw 5 times a week. Each habit has its own icon and color. One click in the menu bar marks one more, and the icon’s ring shows how much of today is done. Each habit keeps its history and streak, and can remind you at a time of day while it is not done.",
-        "symbol": "checkmark.circle",
-        "principalClass": "HabitTrack_1797442436.HabitTrackPlugin",
         "summary": "Habits to do a few times a day or a week, marked from the menu bar with one click.",
-        "id": "habitTrack",
         "title": "habitTrack",
+        "about": "Keep track of the things you want to do several times a day or a week: drink 8 glasses of water a day, draw 5 times a week. Each habit has its own icon and color. One click in the menu bar marks one more, and the icon’s ring shows how much of today is done. Each habit keeps its history and streak, and can remind you at a time of day while it is not done.",
+        "principalClass": "HabitTrack_1797716131.HabitTrackPlugin",
         "kind": "swift",
+        "symbol": "checkmark.circle",
         "sdk": 1,
+        "id": "habitTrack",
+        "version": "1.0",
         "minApp": "3.1"
       },
       "url": "https://github.com/microbians/microtools/releases/download/habitTrack-1.0/habitTrack.microplugin.zip",
@@ -367,16 +407,16 @@
     },
     {
       "manifest": {
-        "summary": "Hides the windows apps open at login.",
-        "title": "hideOnStart",
-        "sdk": 1,
-        "principalClass": "HideOnStart_1797442436.HideOnStartPlugin",
         "version": "1.01",
-        "kind": "swift",
+        "principalClass": "HideOnStart_1797716131.HideOnStartPlugin",
         "about": "Pick the apps that open windows every time your Mac starts: sync helpers, updaters, chat apps. At login, their windows are hidden as they show up, for the time you choose (30 seconds to 10 minutes). Apps without a Dock icon get their windows closed (needs Accessibility). Its menu bar icon can show only while it watches.",
+        "title": "hideOnStart",
         "id": "hideOnStart",
         "minApp": "3.0",
-        "symbol": "eye.slash"
+        "sdk": 1,
+        "kind": "swift",
+        "symbol": "eye.slash",
+        "summary": "Hides the windows apps open at login."
       },
       "url": "https://github.com/microbians/microtools/releases/download/hideOnStart-1.01/hideOnStart.microplugin.zip",
       "sha256": "3bc604d2f37a4de00fb305d9fc4909143c62b500ceaedb5fc060dc2a8e1fdf78",
@@ -407,16 +447,16 @@
     },
     {
       "manifest": {
-        "version": "1.01",
-        "id": "imageLink",
-        "kind": "swift",
-        "minApp": "3.6",
-        "title": "imageLink",
-        "symbol": "icloud.and.arrow.up",
-        "sdk": 1,
-        "principalClass": "ImageLink_1797442436.ImageLinkPlugin",
         "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
-        "about": "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them."
+        "about": "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.",
+        "title": "imageLink",
+        "version": "1.01",
+        "principalClass": "ImageLink_1797716131.ImageLinkPlugin",
+        "minApp": "3.6",
+        "id": "imageLink",
+        "sdk": 1,
+        "symbol": "icloud.and.arrow.up",
+        "kind": "swift"
       },
       "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.01/imageLink.microplugin.zip",
       "sha256": "177c7b29795fa8e0988c6c5239c50af928d9953826d9a095e3ff69f99f104a92",
@@ -447,16 +487,16 @@
     },
     {
       "manifest": {
-        "summary": "Keeps your Mac awake for a while, until you turn it off, or while a rule holds.",
-        "about": "Keeps your Mac from sleeping for 15 minutes, an hour, a few hours or until you turn it off, from the menu bar or with a shortcut; the icon shows the time left. Rules keep it awake by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, it runs on battery or an external display is connected. Optionally keeps the display on too, and lets the Mac sleep when the battery runs low.",
-        "kind": "swift",
-        "sdk": 1,
-        "symbol": "cup.and.saucer",
         "title": "keepAwake",
-        "minApp": "3.1",
-        "id": "keepAwake",
+        "symbol": "cup.and.saucer",
+        "kind": "swift",
+        "principalClass": "KeepAwake_1797716131.KeepAwakePlugin",
+        "about": "Keeps your Mac from sleeping for 15 minutes, an hour, a few hours or until you turn it off, from the menu bar or with a shortcut; the icon shows the time left. Rules keep it awake by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, it runs on battery or an external display is connected. Optionally keeps the display on too, and lets the Mac sleep when the battery runs low.",
         "version": "1.0",
-        "principalClass": "KeepAwake_1797442436.KeepAwakePlugin"
+        "id": "keepAwake",
+        "minApp": "3.1",
+        "sdk": 1,
+        "summary": "Keeps your Mac awake for a while, until you turn it off, or while a rule holds."
       },
       "url": "https://github.com/microbians/microtools/releases/download/keepAwake-1.0/keepAwake.microplugin.zip",
       "sha256": "e1d13539160b4b0fbfd304e8c372f7d6c7e7afddac12a39134a99f0c8dd52f9e",
@@ -487,16 +527,16 @@
     },
     {
       "manifest": {
+        "id": "libraryMove",
+        "kind": "swift",
         "sdk": 1,
-        "version": "1.0",
         "summary": "Moves big libraries to an external drive, safely.",
+        "minApp": "4.12",
+        "title": "libraryMove",
+        "version": "1.0",
         "symbol": "externaldrive.badge.plus",
         "about": "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.",
-        "principalClass": "LibraryMove_1797442436.LibraryMovePlugin",
-        "kind": "swift",
-        "title": "libraryMove",
-        "id": "libraryMove",
-        "minApp": "4.12"
+        "principalClass": "LibraryMove_1797716131.LibraryMovePlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/libraryMove-1.0/libraryMove.microplugin.zip",
       "sha256": "a34cf8eda235bd2477521e72916b86f58a87ccfe07ce233edec927ed134bbeb2",
@@ -527,16 +567,16 @@
     },
     {
       "manifest": {
-        "title": "macClean",
-        "summary": "Frees the space builds, caches, old versions and agents’ worktrees take.",
-        "principalClass": "MacClean_1797442436.MacCleanPlugin",
-        "kind": "swift",
-        "version": "1.0",
-        "id": "macClean",
+        "principalClass": "MacClean_1797716131.MacCleanPlugin",
         "symbol": "bubbles.and.sparkles",
-        "minApp": "4.13",
+        "summary": "Frees the space builds, caches, old versions and agents’ worktrees take.",
+        "sdk": 1,
         "about": "Scans the places dev tools fill (build output, dependencies, package caches, Xcode’s DerivedData and simulators’ files, old toolchain versions, AI tools’ caches) and the worktrees coding agents leave behind. What nothing is using is ticked; what is in use, running or needs a look is not. Everything goes to the Trash; a worktree’s uncommitted work is stashed, its detached commits kept on a branch and its .env files copied first. Rules from poo by Mo Rajabi (MIT).",
-        "sdk": 1
+        "title": "macClean",
+        "minApp": "4.13",
+        "id": "macClean",
+        "version": "1.0",
+        "kind": "swift"
       },
       "url": "https://github.com/microbians/microtools/releases/download/macClean-1.0/macClean.microplugin.zip",
       "sha256": "8c739b834a1cf833123e080824d9a8d7cd1baa96a5c7c566e42be4d298d09c65",
@@ -546,16 +586,16 @@
     },
     {
       "manifest": {
-        "summary": "The Mac’s hidden settings and repairs, without Terminal.",
-        "minApp": "4.12",
-        "id": "macTweaks",
-        "sdk": 1,
-        "symbol": "wrench.and.screwdriver",
-        "principalClass": "MacTweaks_1797442436.MacTweaksPlugin",
-        "version": "1.2",
+        "kind": "swift",
         "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
+        "principalClass": "MacTweaks_1797716131.MacTweaksPlugin",
+        "id": "macTweaks",
+        "summary": "The Mac’s hidden settings and repairs, without Terminal.",
+        "version": "1.2",
         "title": "macTweaks",
-        "kind": "swift"
+        "minApp": "4.12",
+        "symbol": "wrench.and.screwdriver",
+        "sdk": 1
       },
       "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.2/macTweaks.microplugin.zip",
       "sha256": "b3d54bb3f03e7528f4c8eab00432602de50573900d077899ea0da9d696a92073",
@@ -587,19 +627,19 @@
     {
       "manifest": {
         "summary": "Video, MP3 or images from the page in your browser.",
-        "version": "1.04",
-        "minApp": "4.14",
-        "about": "Downloads the video, its audio as a tagged MP3, or the images you pick from the front tab in Safari, Chrome, Edge, Brave or Arc, from the menu bar or a shortcut. While a song is active in Music or Spotify, finds it on YouTube without the browser and adds its MP3 to Music. Video from YouTube, Vimeo, Instagram and over a thousand other sites, up to the best quality, with subtitles. MP3s get a square cover and the song’s title, artist and album. Choose a folder and an order for each kind. Uses the free yt-dlp and ffmpeg, downloaded for you the first time.",
-        "title": "mediaGrab",
-        "id": "mediaGrab",
         "sdk": 1,
-        "principalClass": "MediaGrab_1797442628.MediaGrabPlugin",
+        "about": "Downloads the video, its audio as a tagged MP3, or the images you pick from the front tab in Safari, Chrome, Edge, Brave or Arc, from the menu bar or a shortcut. While a song is active in Music or Spotify, finds it on YouTube without the browser and adds its MP3 to Music. Video from YouTube, Vimeo, Instagram and over a thousand other sites, up to the best quality, with subtitles. MP3s get a square cover and the song’s title, artist and album. Choose a folder and an order for each kind. Uses the free yt-dlp and ffmpeg, downloaded for you the first time.",
+        "version": "1.05",
+        "kind": "swift",
         "symbol": "arrow.down.circle",
-        "kind": "swift"
+        "principalClass": "MediaGrab_1797716131.MediaGrabPlugin",
+        "minApp": "4.15",
+        "title": "mediaGrab",
+        "id": "mediaGrab"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/mediaGrab-1.04/mediaGrab.microplugin.zip",
-      "sha256": "708ec023cf09521f0c5e393d1c5368cf20d81760aa8d48960d04f44ac7b03ef6",
-      "size": 471041,
+      "url": "https://github.com/microbians/microtools/releases/download/mediaGrab-1.05/mediaGrab.microplugin.zip",
+      "sha256": "bef605abe221c69d173ef5a5eaf66edbab18f4ec3aa938ef86d528eafeb6e36a",
+      "size": 461747,
       "strings": {
         "de": {
           "Video, MP3 or images from the page in your browser.": "Video, MP3 oder Bilder der Seite in deinem Browser."
@@ -621,16 +661,16 @@
     },
     {
       "manifest": {
-        "kind": "swift",
-        "sdk": 1,
-        "summary": "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.",
-        "about": "Finds your Bluetooth MIDI instruments and connects or disconnects them from the menu bar, with your own names and icons. Remembered ones connect again by themselves when they are switched on, with a notice. Routes send the MIDI of one port to another: a Bluetooth keyboard to a USB synth or to an app. Hide the ones you don’t want in the menu.",
-        "version": "1.03",
-        "principalClass": "MidiLink_1797442436.MidiLinkPlugin",
-        "symbol": "pianokeys",
         "title": "midiLink",
+        "summary": "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.",
+        "principalClass": "MidiLink_1797716131.MidiLinkPlugin",
+        "minApp": "3.0",
+        "kind": "swift",
         "id": "midiLink",
-        "minApp": "3.0"
+        "version": "1.03",
+        "symbol": "pianokeys",
+        "sdk": 1,
+        "about": "Finds your Bluetooth MIDI instruments and connects or disconnects them from the menu bar, with your own names and icons. Remembered ones connect again by themselves when they are switched on, with a notice. Routes send the MIDI of one port to another: a Bluetooth keyboard to a USB synth or to an app. Hide the ones you don’t want in the menu."
       },
       "url": "https://github.com/microbians/microtools/releases/download/midiLink-1.03/midiLink.microplugin.zip",
       "sha256": "4fae0a3c5d120c80352d83211d6f7019b2291fc93e22377bf86b6bded0e42661",
@@ -661,16 +701,16 @@
     },
     {
       "manifest": {
-        "kind": "swift",
-        "version": "1.0",
-        "minApp": "3.4",
-        "about": "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.",
         "title": "openPorts",
+        "about": "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.",
+        "kind": "swift",
         "sdk": 1,
-        "principalClass": "OpenPorts_1797442436.OpenPortsPlugin",
-        "summary": "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.",
         "id": "openPorts",
-        "symbol": "server.rack"
+        "symbol": "server.rack",
+        "summary": "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.",
+        "principalClass": "OpenPorts_1797716131.OpenPortsPlugin",
+        "version": "1.0",
+        "minApp": "3.4"
       },
       "url": "https://github.com/microbians/microtools/releases/download/openPorts-1.0/openPorts.microplugin.zip",
       "sha256": "33402c9cba170fefd596ae16d353629f62503b71bdb920fadb5fe92cc4d67332",
@@ -701,56 +741,56 @@
     },
     {
       "manifest": {
-        "about": "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.",
-        "symbol": "cursorarrow.click.2",
-        "summary": "More tools in Finder’s right-click menu",
-        "kind": "swift",
         "id": "rightClick",
-        "version": "1.05",
+        "summary": "More tools in Finder’s right-click menu",
         "title": "rightClick",
-        "principalClass": "RightClick_1797442436.RightClickPlugin",
-        "minApp": "3.4",
-        "sdk": 1
+        "about": "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.",
+        "kind": "swift",
+        "version": "1.06",
+        "minApp": "4.15",
+        "sdk": 1,
+        "principalClass": "RightClick_1797716131.RightClickPlugin",
+        "symbol": "cursorarrow.click.2"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/rightClick-1.05/rightClick.microplugin.zip",
-      "sha256": "4b55f4353708829dc1aa7699dcf4c33b5453a92f43274093179b63f3e5c2a9c2",
-      "size": 196633,
+      "url": "https://github.com/microbians/microtools/releases/download/rightClick-1.06/rightClick.microplugin.zip",
+      "sha256": "8dbab79c409899abbb21da687ece117538776b921f095bf8defb333aea499cb3",
+      "size": 202048,
       "strings": {
         "de": {
-          "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.": "15 Alltagswerkzeuge im Rechtsklickmenü (Dienste), im Finder, bei iCloud-Drive-Dateien und in jeder anderen App: Pfad kopieren, Namen kopieren, Pfad mit ~ kopieren, Pfad für Terminal kopieren, Als file://-URL kopieren, Inhalt kopieren, SHA-256 kopieren, Neue Textdatei, Im Terminal öffnen, Symbolischen Link erstellen, Quarantäne entfernen, Ausblenden/Einblenden, Fotometadaten entfernen, In umgekehrter Reihenfolge zu Musik hinzufügen, Versteckte Dateien ein-/ausblenden. Schalte Werkzeuge ein oder aus und hol deine Favoriten auf die oberste Ebene.",
-          "More tools in Finder’s right-click menu": "Mehr Werkzeuge im Kontextmenü des Finder"
+          "More tools in Finder’s right-click menu": "Mehr Werkzeuge im Kontextmenü des Finder",
+          "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.": "17 Alltagswerkzeuge im Rechtsklickmenü (Dienste), im Finder, bei iCloud-Drive-Dateien und in jeder anderen App: Pfad kopieren, Namen kopieren, Pfad mit ~ kopieren, Pfad für Terminal kopieren, Als file://-URL kopieren, Inhalt kopieren, SHA-256 kopieren, Neue Textdatei, Im Terminal öffnen, Symbolischen Link erstellen, Quarantäne entfernen, Ausblenden/Einblenden, Fotometadaten entfernen, In umgekehrter Reihenfolge zu Musik hinzufügen, Versteckte Dateien ein-/ausblenden, ZIP bereinigen, Ordnersymbol sichern/wiederherstellen. Schalte Werkzeuge ein oder aus und hol deine Favoriten auf die oberste Ebene."
         },
         "es": {
-          "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.": "15 herramientas de uso diario en el menú del clic derecho (Servicios), en Finder, en los archivos de iCloud Drive y en cualquier otra app: Copiar ruta, Copiar nombre, Copiar ruta con ~, Copiar ruta para Terminal, Copiar como URL file://, Copiar contenido, Copiar SHA-256, Nuevo archivo de texto, Abrir en Terminal, Crear enlace simbólico, Quitar cuarentena, Ocultar/Mostrar, Quitar metadatos de fotos, Añadir a Música en orden inverso, Mostrar/ocultar archivos ocultos. Activa o desactiva cada una y marca tus favoritas para tenerlas en el primer nivel.",
-          "More tools in Finder’s right-click menu": "Más herramientas en el clic derecho de Finder"
+          "More tools in Finder’s right-click menu": "Más herramientas en el clic derecho de Finder",
+          "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.": "17 herramientas de uso diario en el menú del clic derecho (Servicios), en Finder, en los archivos de iCloud Drive y en cualquier otra app: Copiar ruta, Copiar nombre, Copiar ruta con ~, Copiar ruta para Terminal, Copiar como URL file://, Copiar contenido, Copiar SHA-256, Nuevo archivo de texto, Abrir en Terminal, Crear enlace simbólico, Quitar cuarentena, Ocultar/Mostrar, Quitar metadatos de fotos, Añadir a Música en orden inverso, Mostrar/ocultar archivos ocultos, Limpiar ZIP, Guardar/recuperar icono de carpeta. Activa o desactiva cada una y marca tus favoritas para tenerlas en el primer nivel."
         },
         "fr": {
-          "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.": "15 outils du quotidien dans le menu du clic droit (Services), dans le Finder, sur les fichiers iCloud Drive et dans toutes les autres apps : Copier le chemin, Copier le nom, Copier le chemin avec ~, Copier le chemin pour Terminal, Copier comme URL file://, Copier le contenu, Copier le SHA-256, Nouveau fichier texte, Ouvrir dans Terminal, Créer un lien symbolique, Retirer la quarantaine, Masquer/Afficher, Retirer les métadonnées des photos, Afficher/masquer les fichiers cachés. Activez ou désactivez chaque outil et mettez vos favoris au premier niveau.",
-          "More tools in Finder’s right-click menu": "Plus d’outils dans le clic droit du Finder"
+          "More tools in Finder’s right-click menu": "Plus d’outils dans le clic droit du Finder",
+          "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.": "17 outils du quotidien dans le menu du clic droit (Services), dans le Finder, sur les fichiers iCloud Drive et dans toutes les autres apps : Copier le chemin, Copier le nom, Copier le chemin avec ~, Copier le chemin pour Terminal, Copier comme URL file://, Copier le contenu, Copier le SHA-256, Nouveau fichier texte, Ouvrir dans Terminal, Créer un lien symbolique, Retirer la quarantaine, Masquer/Afficher, Retirer les métadonnées des photos, Afficher/masquer les fichiers cachés, Nettoyer le ZIP, Sauvegarder/restaurer l’icône du dossier. Activez ou désactivez chaque outil et mettez vos favoris au premier niveau."
         },
         "it": {
-          "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.": "15 strumenti quotidiani nel menu del clic destro (Servizi), nel Finder, sui file di iCloud Drive e in ogni altra app: Copia percorso, Copia nome, Copia percorso con ~, Copia percorso per Terminale, Copia come URL file://, Copia contenuto, Copia SHA-256, Nuovo file di testo, Apri nel Terminale, Crea link simbolico, Rimuovi quarantena, Nascondi/Mostra, Rimuovi metadati foto, Aggiungi a Musica in ordine inverso, Mostra/nascondi file nascosti. Attiva o disattiva ogni strumento e metti i preferiti al primo livello.",
-          "More tools in Finder’s right-click menu": "Più strumenti nel clic destro del Finder"
+          "More tools in Finder’s right-click menu": "Più strumenti nel clic destro del Finder",
+          "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.": "17 strumenti quotidiani nel menu del clic destro (Servizi), nel Finder, sui file di iCloud Drive e in ogni altra app: Copia percorso, Copia nome, Copia percorso con ~, Copia percorso per Terminale, Copia come URL file://, Copia contenuto, Copia SHA-256, Nuovo file di testo, Apri nel Terminale, Crea link simbolico, Rimuovi quarantena, Nascondi/Mostra, Rimuovi metadati foto, Aggiungi a Musica in ordine inverso, Mostra/nascondi file nascosti, Pulisci ZIP, Salva/ripristina icona cartella. Attiva o disattiva ogni strumento e metti i preferiti al primo livello."
         },
         "pt": {
-          "15 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files. Switch tools on or off and star your favorites to the top level.": "15 ferramentas do dia a dia no menu do clique direito (Serviços), no Finder, nos ficheiros do iCloud Drive e em qualquer outra app: Copiar caminho, Copiar nome, Copiar caminho com ~, Copiar caminho para o Terminal, Copiar como URL file://, Copiar conteúdo, Copiar SHA-256, Novo ficheiro de texto, Abrir no Terminal, Criar ligação simbólica, Remover quarentena, Ocultar/Mostrar, Remover metadados de fotos, Mostrar/ocultar ficheiros ocultos. Ative ou desative cada uma e ponha as favoritas no primeiro nível.",
-          "More tools in Finder’s right-click menu": "Mais ferramentas no clique direito do Finder"
+          "More tools in Finder’s right-click menu": "Mais ferramentas no clique direito do Finder",
+          "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.": "17 ferramentas do dia a dia no menu do clique direito (Serviços), no Finder, nos ficheiros do iCloud Drive e em qualquer outra app: Copiar caminho, Copiar nome, Copiar caminho com ~, Copiar caminho para o Terminal, Copiar como URL file://, Copiar conteúdo, Copiar SHA-256, Novo ficheiro de texto, Abrir no Terminal, Criar ligação simbólica, Remover quarentena, Ocultar/Mostrar, Remover metadados de fotos, Mostrar/ocultar ficheiros ocultos, Limpar ZIP, Guardar/restaurar ícone da pasta. Ative ou desative cada uma e ponha as favoritas no primeiro nível."
         }
       },
       "thumbnail": "thumbs/rightClick.png"
     },
     {
       "manifest": {
-        "minApp": "3.4",
-        "about": "Select an area of the screen and its text is copied, recognized on your Mac: from images, videos, PDFs, apps that don’t let you select it. QR codes and barcodes copy what they hold, and their links can open by themselves. And each new screenshot gets a name that says what it shows: Apple Intelligence reads it on your Mac — its text, what the picture is, the app in front — and replaces “Screenshot” and the date with a few words in your language (keep the date if you like). Copy recent captures again, and show or undo recent renames, from the menu. Identify Image tells you in a few words what the area you select shows, and copies it.",
-        "symbol": "lucide:scan-eye",
-        "sdk": 1,
         "title": "shotGrab",
-        "principalClass": "ShotGrab_1797442436.ShotGrabPlugin",
-        "summary": "Copy the text of any part of the screen, read QR codes, identify what an image shows, and give new screenshots a name that says what they show.",
-        "version": "1.01",
+        "about": "Select an area of the screen and its text is copied, recognized on your Mac: from images, videos, PDFs, apps that don’t let you select it. QR codes and barcodes copy what they hold, and their links can open by themselves. And each new screenshot gets a name that says what it shows: Apple Intelligence reads it on your Mac — its text, what the picture is, the app in front — and replaces “Screenshot” and the date with a few words in your language (keep the date if you like). Copy recent captures again, and show or undo recent renames, from the menu. Identify Image tells you in a few words what the area you select shows, and copies it.",
         "id": "shotGrab",
-        "kind": "swift"
+        "symbol": "lucide:scan-eye",
+        "minApp": "3.4",
+        "kind": "swift",
+        "version": "1.01",
+        "summary": "Copy the text of any part of the screen, read QR codes, identify what an image shows, and give new screenshots a name that says what they show.",
+        "sdk": 1,
+        "principalClass": "ShotGrab_1797716131.ShotGrabPlugin"
       },
       "url": "https://github.com/microbians/microtools/releases/download/shotGrab-1.01/shotGrab.microplugin.zip",
       "sha256": "1984a82f4723a33f50cc26b667e847ea63a0bc73dbd3aad7425e6a5d3e1f99f8",
@@ -781,16 +821,16 @@
     },
     {
       "manifest": {
-        "id": "smoothScroll",
-        "summary": "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.",
-        "principalClass": "SmoothScroll_1797442436.SmoothScrollPlugin",
-        "version": "1.01",
-        "symbol": "computermouse",
-        "title": "smoothScroll",
         "sdk": 1,
-        "kind": "swift",
+        "principalClass": "SmoothScroll_1797716131.SmoothScrollPlugin",
         "minApp": "3.4",
-        "about": "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are."
+        "id": "smoothScroll",
+        "symbol": "computermouse",
+        "version": "1.01",
+        "kind": "swift",
+        "summary": "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.",
+        "about": "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.",
+        "title": "smoothScroll"
       },
       "url": "https://github.com/microbians/microtools/releases/download/smoothScroll-1.01/smoothScroll.microplugin.zip",
       "sha256": "4d7780eebf94fb26f5d7faeab68d4a2f4393416d8cd1646c3d55281b1db4024c",
@@ -822,15 +862,15 @@
     {
       "manifest": {
         "about": "songCard shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
-        "id": "songCard",
-        "summary": "The song playing, with its cover, controls and lyrics.",
-        "version": "1.24",
         "kind": "swift",
+        "principalClass": "SongCard_1797716131.SongCardPlugin",
+        "summary": "The song playing, with its cover, controls and lyrics.",
         "minApp": "4.06",
-        "symbol": "music.note",
-        "principalClass": "SongCard_1797442436.SongCardPlugin",
         "sdk": 1,
-        "title": "songCard"
+        "version": "1.24",
+        "title": "songCard",
+        "id": "songCard",
+        "symbol": "music.note"
       },
       "url": "https://github.com/microbians/microtools/releases/download/songCard-1.24/songCard.microplugin.zip",
       "sha256": "5d87be671e15e7b1727a8407f88053c768bdf251828ffc61be3212b07d663588",
@@ -856,16 +896,16 @@
     },
     {
       "manifest": {
-        "version": "1.03",
-        "title": "typeDrop",
-        "symbol": "character.cursor.ibeam",
-        "about": "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.",
         "sdk": 1,
-        "principalClass": "TypeDrop_1797442436.TypeDropPlugin",
         "summary": "Snippets, emoji and GIFs typed in any app.",
-        "id": "typeDrop",
+        "about": "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.",
         "kind": "swift",
-        "minApp": "3.4"
+        "principalClass": "TypeDrop_1797716131.TypeDropPlugin",
+        "title": "typeDrop",
+        "id": "typeDrop",
+        "minApp": "3.4",
+        "version": "1.03",
+        "symbol": "character.cursor.ibeam"
       },
       "url": "https://github.com/microbians/microtools/releases/download/typeDrop-1.03/typeDrop.microplugin.zip",
       "sha256": "c06525b720d4f4ac8e78a98de6364fc052a0bbcf48b41dec0e42a0f9587dab92",
@@ -896,16 +936,16 @@
     },
     {
       "manifest": {
+        "kind": "swift",
         "about": "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.",
-        "principalClass": "WindowPlace_1797442436.WindowPlacePlugin",
-        "minApp": "3.4",
         "id": "windowPlace",
         "summary": "Puts a window back where you want it every time it opens.",
+        "minApp": "3.4",
         "title": "windowPlace",
-        "symbol": "macwindow.on.rectangle",
-        "kind": "swift",
+        "sdk": 1,
         "version": "1.01",
-        "sdk": 1
+        "principalClass": "WindowPlace_1797716131.WindowPlacePlugin",
+        "symbol": "macwindow.on.rectangle"
       },
       "url": "https://github.com/microbians/microtools/releases/download/windowPlace-1.01/windowPlace.microplugin.zip",
       "sha256": "50d2c84d67715bfa26db57e3f2cf079d8e8fcb523a30bd1be4f218f33cc03dff",
