@@ -55,30 +55,30 @@ mediaGrab.microplugin/
 
 | Plugin | What it does |
 | --- | --- |
-| hideOnStart | Hides the windows apps open at login. |
-| rightClick | 17 tools in the right-click menu, in Finder and every other app. |
-| audioSwitch | Audio devices, profiles and rules that switch them for you. |
-| mediaGrab | Video, MP3 or images from the page in your browser. |
-| midiLink | Bluetooth MIDI devices from the menu bar, and MIDI from one to another. |
-| shotGrab | Text, QR codes and what an image shows, from any part of the screen — and screenshots named by what they show. |
-| colorPick | Pick any color on screen, named and copied in the format you need, or a palette from an image. |
-| keepAwake | Keeps your Mac awake for a while, until you turn it off, or while a rule holds. |
-| deskClean | A clean desktop for screen sharing, recording or focus. |
-| batteryCare | Your Mac's and your Bluetooth devices' battery, from the menu bar. |
-| macTweaks | The Mac's hidden settings and repairs, without Terminal. |
-| habitTrack | Habits to do a few times a day or a week, marked from the menu bar with one click. |
-| typeDrop | Snippets, emoji and GIFs typed in any app. |
-| autoMount | Mounts your network disks and cloud servers at login, and again whenever they are back on the network. |
-| openPorts | Lists the servers running on your Mac, with their ports, project and uptime, and stops them. |
-| focusDim | Dims the windows behind the one you are working in. |
-| smoothScroll | Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction. |
-| appSweep | Finds the files a deleted app left behind, and moves them to the Trash. |
-| imageLink | Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut. |
-| songCard | The song playing, with its cover, controls and lyrics. |
-| cableSpeed | Shows how fast each cable you plug in really is, and lists every port in use with its speed. |
-| windowPlace | Puts a window back where you want it every time it opens. |
-| libraryMove | Moves big libraries to an external drive, safely. |
-| macClean | Frees the space builds, caches, old versions and agents’ worktrees take. |
-| fileConvert | Convert files from the right-click menu: images, PDF, comics, audio, video and documents. |
+| Hide on Start | Hides the windows apps open at login. |
+| Right Click | 17 tools in the right-click menu, in Finder and every other app. |
+| Audio Switch | Audio devices, profiles and rules that switch them for you. |
+| Media Grab | Video, MP3 or images from the page in your browser. |
+| MIDI Link | Bluetooth MIDI devices from the menu bar, and MIDI from one to another. |
+| Shot Grab | Text, QR codes and what an image shows, from any part of the screen — and screenshots named by what they show. |
+| Color Pick | Pick any color on screen, named and copied in the format you need, or a palette from an image. |
+| Keep Awake | Keeps your Mac awake for a while, until you turn it off, or while a rule holds. |
+| Desk Clean | A clean desktop for screen sharing, recording or focus. |
+| Battery Care | Your Mac's and your Bluetooth devices' battery, from the menu bar. |
+| Mac Tweaks | The Mac's hidden settings and repairs, without Terminal. |
+| Habit Track | Habits to do a few times a day or a week, marked from the menu bar with one click. |
+| Type Drop | Snippets, emoji and GIFs typed in any app. |
+| Auto Mount | Mounts your network disks and cloud servers at login, and again whenever they are back on the network. |
+| Open Ports | Lists the servers running on your Mac, with their ports, project and uptime, and stops them. |
+| Focus Dim | Dims the windows behind the one you are working in. |
+| Smooth Scroll | Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction. |
+| App Sweep | Finds the files a deleted app left behind, and moves them to the Trash. |
+| Image Link | Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut. |
+| Song Card | The song playing, with its cover, controls and lyrics. |
+| Cable Speed | Shows how fast each cable you plug in really is, and lists every port in use with its speed. |
+| Window Place | Puts a window back where you want it every time it opens. |
+| Library Move | Moves big libraries to an external drive, safely. |
+| Mac Clean | Frees the space builds, caches, old versions and agents’ worktrees take. |
+| File Convert | Convert files from the right-click menu: images, PDF, comics, audio, video and documents. |
 
 Made by [microbians](https://microbians.com).
