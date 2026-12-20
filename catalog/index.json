@@ -7,60 +7,60 @@
   "plugins": [
     {
       "manifest": {
-        "about": "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.",
         "symbol": "xmark.bin",
-        "principalClass": "AppSweep_1797716131.AppSweepPlugin",
-        "minApp": "4.12",
-        "summary": "Finds the files a deleted app left behind, and moves them to the Trash.",
-        "sdk": 1,
-        "version": "1.04",
-        "kind": "swift",
         "id": "appSweep",
-        "title": "appSweep"
+        "summary": "Finds the files a deleted app left behind, and moves them to the Trash.",
+        "kind": "swift",
+        "about": "Delete an app from Applications and App Sweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.",
+        "principalClass": "AppSweep_1797790256.AppSweepPlugin",
+        "title": "App Sweep",
+        "version": "1.05",
+        "sdk": 1,
+        "minApp": "4.12"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/appSweep-1.04/appSweep.microplugin.zip",
-      "sha256": "ae8efbe270b66e278cc81fa901b2e121b7d6869c7cf1075bcfc71bd9a11879a6",
-      "size": 313889,
+      "url": "https://github.com/microbians/microtools/releases/download/appSweep-1.05/appSweep.microplugin.zip",
+      "sha256": "0c78d931f31100cf072418414592de83d3e4fb891d065e76e496e907908b1622",
+      "size": 314269,
       "strings": {
         "de": {
           "Finds the files a deleted app left behind, and moves them to the Trash.": "Findet die Dateien, die eine gelöschte App zurücklässt, und legt sie in den Papierkorb.",
-          "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Lösche eine App aus Programme und appSweep zeigt, was sie zurückgelassen hat: Einstellungen, Caches, Container, gespeicherten Zustand, Anmeldeobjekte und Installationsbelege. Hake an, was weg soll, und alles kommt in den Papierkorb – so geht nichts aus Versehen verloren. Deinstalliere eine noch installierte App genauso, samt App."
+          "Delete an app from Applications and App Sweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Lösche eine App aus Programme und App Sweep zeigt, was sie zurückgelassen hat: Einstellungen, Caches, Container, gespeicherten Zustand, Anmeldeobjekte und Installationsbelege. Hake an, was weg soll, und alles kommt in den Papierkorb – so geht nichts aus Versehen verloren. Deinstalliere eine noch installierte App genauso, samt App."
         },
         "es": {
           "Finds the files a deleted app left behind, and moves them to the Trash.": "Encuentra los archivos que deja una app borrada y los mueve a la Papelera.",
-          "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Borra una app de Aplicaciones y appSweep te muestra lo que ha dejado: ajustes, cachés, contenedores, estado guardado, ítems de inicio y recibos de instalación. Marca lo que quieras quitar y todo va a la Papelera, así no se pierde nada por error. Desinstala igual una app que siga instalada, incluida la app."
+          "Delete an app from Applications and App Sweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Borra una app de Aplicaciones y App Sweep te muestra lo que ha dejado: ajustes, cachés, contenedores, estado guardado, ítems de inicio y recibos de instalación. Marca lo que quieras quitar y todo va a la Papelera, así no se pierde nada por error. Desinstala igual una app que siga instalada, incluida la app."
         },
         "fr": {
           "Finds the files a deleted app left behind, and moves them to the Trash.": "Trouve les fichiers laissés par une app supprimée et les met à la Corbeille.",
-          "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Supprimez une app d’Applications et appSweep montre ce qu’elle a laissé : réglages, caches, conteneurs, état enregistré, éléments d’ouverture et reçus d’installation. Cochez ce qu’il faut retirer et tout part à la Corbeille, rien n’est perdu par erreur. Désinstallez de la même façon une app encore installée, l’app comprise."
+          "Delete an app from Applications and App Sweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Supprimez une app d’Applications et App Sweep montre ce qu’elle a laissé : réglages, caches, conteneurs, état enregistré, éléments d’ouverture et reçus d’installation. Cochez ce qu’il faut retirer et tout part à la Corbeille, rien n’est perdu par erreur. Désinstallez de la même façon une app encore installée, l’app comprise."
         },
         "it": {
           "Finds the files a deleted app left behind, and moves them to the Trash.": "Trova i file lasciati da un’app eliminata e li sposta nel Cestino.",
-          "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Elimina un’app da Applicazioni e appSweep mostra cosa ha lasciato: impostazioni, cache, contenitori, stato salvato, elementi di login e ricevute di installazione. Spunta cosa rimuovere e tutto va nel Cestino, così non si perde nulla per errore. Disinstalla allo stesso modo un’app ancora installata, app compresa."
+          "Delete an app from Applications and App Sweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Elimina un’app da Applicazioni e App Sweep mostra cosa ha lasciato: impostazioni, cache, contenitori, stato salvato, elementi di login e ricevute di installazione. Spunta cosa rimuovere e tutto va nel Cestino, così non si perde nulla per errore. Disinstalla allo stesso modo un’app ancora installata, app compresa."
         },
         "pt": {
           "Finds the files a deleted app left behind, and moves them to the Trash.": "Encontra os arquivos que uma app apagada deixou e move-os para o Lixo.",
-          "Delete an app from Applications and appSweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Apague uma app de Aplicativos e o appSweep mostra o que ela deixou: ajustes, caches, contêineres, estado salvo, itens de início e recibos de instalação. Marque o que remover e tudo vai para o Lixo, assim nada se perde por engano. Desinstale da mesma forma uma app ainda instalada, incluindo a app."
+          "Delete an app from Applications and App Sweep shows what it left behind: settings, caches, containers, saved state, login items and install receipts. Tick what to remove and it all goes to the Trash, so nothing is lost by mistake. Uninstall an app still installed the same way, the app included.": "Apague uma app de Aplicativos e o App Sweep mostra o que ela deixou: ajustes, caches, contêineres, estado salvo, itens de início e recibos de instalação. Marque o que remover e tudo vai para o Lixo, assim nada se perde por engano. Desinstale da mesma forma uma app ainda instalada, incluindo a app."
         }
       },
       "thumbnail": "thumbs/appSweep.png"
     },
     {
       "manifest": {
-        "kind": "swift",
-        "title": "audioSwitch",
-        "version": "1.1",
-        "principalClass": "AudioSwitch_1797716131.AudioSwitchPlugin",
-        "symbol": "speaker.wave.2",
-        "id": "audioSwitch",
         "minApp": "4.11",
+        "about": "Pick the output and input from the menu bar; rename devices, give them an icon, set volumes, hide the ones you never use and give each a keyboard shortcut. Profiles set output, input, levels and microphone mute in one click or shortcut. Rules switch profiles by themselves when an app is open or in front, a web page is open, the camera or microphone is in use, or a device is connected, and restore the previous settings when it ends.",
+        "id": "audioSwitch",
+        "kind": "swift",
+        "version": "1.11",
         "summary": "Audio devices, profiles and rules that switch them for you.",
         "sdk": 1,
-        "about": "Pick the output and input from the menu bar; rename devices, give them an icon, set volumes, hide the ones you never use and give each a keyboard shortcut. Profiles set output, input, levels and microphone mute in one click or shortcut. Rules switch profiles by themselves when an app is open or in front, a web page is open, the camera or microphone is in use, or a device is connected, and restore the previous settings when it ends."
+        "symbol": "speaker.wave.2",
+        "title": "Audio Switch",
+        "principalClass": "AudioSwitch_1797790256.AudioSwitchPlugin"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/audioSwitch-1.1/audioSwitch.microplugin.zip",
-      "sha256": "5ec0feb72adff3f66d61867fd2375d3808782353bf6437d0ec747db1e11a3294",
-      "size": 335138,
+      "url": "https://github.com/microbians/microtools/releases/download/audioSwitch-1.11/audioSwitch.microplugin.zip",
+      "sha256": "f6e4a8f782120b857ac784a099191092ce5ab38ac9701f7c80e1edf59d1cec52",
+      "size": 335632,
       "strings": {
         "de": {
           "Audio devices, profiles and rules that switch them for you.": "Audiogeräte, Profile und Regeln, die für dich umschalten.",
@@ -87,39 +87,39 @@
     },
     {
       "manifest": {
-        "version": "1.01",
-        "symbol": "externaldrive.connected.to.line.below",
         "sdk": 1,
-        "principalClass": "AutoMount_1797716131.AutoMountPlugin",
-        "about": "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.",
-        "kind": "swift",
+        "symbol": "externaldrive.connected.to.line.below",
+        "version": "1.02",
+        "title": "Auto Mount",
+        "principalClass": "AutoMount_1797790256.AutoMountPlugin",
+        "about": "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and Auto Mount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.",
         "minApp": "3.4",
-        "title": "autoMount",
+        "kind": "swift",
         "summary": "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.",
         "id": "autoMount"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/autoMount-1.01/autoMount.microplugin.zip",
-      "sha256": "1c42c5c58d04d4f7896482fc5161dabc3f8dfbc9f9d8cff18ea8acec3f80c00a",
-      "size": 224098,
+      "url": "https://github.com/microbians/microtools/releases/download/autoMount-1.02/autoMount.microplugin.zip",
+      "sha256": "b83de0e4b903507dad9cb152072f061630e797371813d3d837fb95bd284a2021",
+      "size": 224775,
       "strings": {
         "de": {
-          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Wähle Netzwerkvolumes (ein NAS, die Festplatte eines anderen Mac, einen WebDAV-Cloud-Server) und autoMount aktiviert sie, wenn microTools bei der Anmeldung startet, prüft dann jede Minute und aktiviert sie erneut, wenn sie wieder im Netzwerk sind. Jedes Volume wird immer nur einmal aktiviert, unter /Volumes/<Name>: Kopien wie <Name>-1 werden deaktiviert, damit Links und Apps, die dorthin zeigen, weiter funktionieren. Passwörter kommen aus dem Schlüsselbund.",
+          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and Auto Mount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Wähle Netzwerkvolumes (ein NAS, die Festplatte eines anderen Mac, einen WebDAV-Cloud-Server) und Auto Mount aktiviert sie, wenn microTools bei der Anmeldung startet, prüft dann jede Minute und aktiviert sie erneut, wenn sie wieder im Netzwerk sind. Jedes Volume wird immer nur einmal aktiviert, unter /Volumes/<Name>: Kopien wie <Name>-1 werden deaktiviert, damit Links und Apps, die dorthin zeigen, weiter funktionieren. Passwörter kommen aus dem Schlüsselbund.",
           "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.": "Aktiviert deine Netzwerkvolumes und Cloud-Server bei der Anmeldung und erneut, sobald sie wieder im Netzwerk sind."
         },
         "es": {
-          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Elige volúmenes de red (un NAS, el disco de otro Mac, un servidor WebDAV en la nube) y autoMount los monta cuando microTools se abre al iniciar sesión; después comprueba cada minuto y los vuelve a montar cuando regresan a la red. Cada volumen se monta siempre una sola vez, en /Volumes/<nombre>: las copias como <nombre>-1 se desmontan, así los enlaces y las apps que apuntan ahí siguen funcionando. Las contraseñas salen del llavero.",
+          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and Auto Mount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Elige volúmenes de red (un NAS, el disco de otro Mac, un servidor WebDAV en la nube) y Auto Mount los monta cuando microTools se abre al iniciar sesión; después comprueba cada minuto y los vuelve a montar cuando regresan a la red. Cada volumen se monta siempre una sola vez, en /Volumes/<nombre>: las copias como <nombre>-1 se desmontan, así los enlaces y las apps que apuntan ahí siguen funcionando. Las contraseñas salen del llavero.",
           "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.": "Monta tus discos de red y servidores en la nube al iniciar sesión, y otra vez cada vez que vuelven a estar en la red."
         },
         "fr": {
-          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Choisissez des volumes réseau (un NAS, le disque d’un autre Mac, un serveur cloud WebDAV) et autoMount les monte quand microTools s’ouvre à l’ouverture de session, puis vérifie chaque minute et les remonte quand ils reviennent sur le réseau. Chaque volume est toujours monté une seule fois, dans /Volumes/<nom> : les copies comme <nom>-1 sont démontées, ainsi les liens et les apps qui y pointent continuent de fonctionner. Les mots de passe viennent du trousseau.",
+          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and Auto Mount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Choisissez des volumes réseau (un NAS, le disque d’un autre Mac, un serveur cloud WebDAV) et Auto Mount les monte quand microTools s’ouvre à l’ouverture de session, puis vérifie chaque minute et les remonte quand ils reviennent sur le réseau. Chaque volume est toujours monté une seule fois, dans /Volumes/<nom> : les copies comme <nom>-1 sont démontées, ainsi les liens et les apps qui y pointent continuent de fonctionner. Les mots de passe viennent du trousseau.",
           "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.": "Monte vos disques réseau et serveurs cloud à l’ouverture de session, puis à nouveau dès qu’ils reviennent sur le réseau."
         },
         "it": {
-          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Scegli dei volumi di rete (un NAS, il disco di un altro Mac, un server cloud WebDAV) e autoMount li monta quando microTools si apre all’accesso, poi controlla ogni minuto e li rimonta quando tornano in rete. Ogni volume viene sempre montato una sola volta, in /Volumes/<nome>: le copie come <nome>-1 vengono smontate, così i link e le app che puntano lì continuano a funzionare. Le password vengono dal portachiavi.",
+          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and Auto Mount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Scegli dei volumi di rete (un NAS, il disco di un altro Mac, un server cloud WebDAV) e Auto Mount li monta quando microTools si apre all’accesso, poi controlla ogni minuto e li rimonta quando tornano in rete. Ogni volume viene sempre montato una sola volta, in /Volumes/<nome>: le copie come <nome>-1 vengono smontate, così i link e le app che puntano lì continuano a funzionare. Le password vengono dal portachiavi.",
           "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.": "Monta i tuoi dischi di rete e server cloud all’accesso, e di nuovo ogni volta che tornano in rete."
         },
         "pt": {
-          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and autoMount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Escolha volumes de rede (um NAS, o disco de outro Mac, um servidor WebDAV na nuvem) e o autoMount monta-os quando o microTools abre ao iniciar sessão; depois verifica a cada minuto e volta a montá-los quando regressam à rede. Cada volume é sempre montado uma única vez, em /Volumes/<nome>: as cópias como <nome>-1 são desmontadas, para que os links e as apps que apontam para lá continuem a funcionar. As palavras-passe vêm do porta-chaves.",
+          "Choose network volumes (a NAS, another Mac's disk, a WebDAV cloud server) and Auto Mount mounts them when microTools starts at login, then checks every minute and mounts them again when they come back on the network. Each volume is always mounted once, at /Volumes/<name>: copies such as <name>-1 are unmounted, so links and apps that point there keep working. Passwords come from the keychain.": "Escolha volumes de rede (um NAS, o disco de outro Mac, um servidor WebDAV na nuvem) e o Auto Mount monta-os quando o microTools abre ao iniciar sessão; depois verifica a cada minuto e volta a montá-los quando regressam à rede. Cada volume é sempre montado uma única vez, em /Volumes/<nome>: as cópias como <nome>-1 são desmontadas, para que os links e as apps que apontam para lá continuem a funcionar. As palavras-passe vêm do porta-chaves.",
           "Mounts your network disks and cloud servers at login, and again whenever they are back on the network.": "Monta os seus discos de rede e servidores na nuvem ao iniciar sessão, e de novo sempre que voltam à rede."
         }
       },
@@ -127,20 +127,20 @@
     },
     {
       "manifest": {
+        "title": "Battery Care",
+        "minApp": "3.1",
+        "summary": "Your Mac’s and your Bluetooth devices’ battery, from the menu bar.",
+        "symbol": "battery.75percent",
         "about": "Tells you when your Mac has charged up to your limit (80 % by default), so you can unplug it and keep the battery healthy, and when it runs low. Lists the battery of your keyboard, mouse, trackpad and AirPods in the menu, and tells you when one of them gets low, with a threshold of its own for each device.",
-        "principalClass": "BatteryCare_1797716131.BatteryCarePlugin",
-        "title": "batteryCare",
-        "version": "1.0",
         "sdk": 1,
         "kind": "swift",
-        "symbol": "battery.75percent",
-        "id": "batteryCare",
-        "summary": "Your Mac’s and your Bluetooth devices’ battery, from the menu bar.",
-        "minApp": "3.1"
+        "principalClass": "BatteryCare_1797790256.BatteryCarePlugin",
+        "version": "1.01",
+        "id": "batteryCare"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/batteryCare-1.0/batteryCare.microplugin.zip",
-      "sha256": "5f37f7a6532be18d3a3d9e0f2b71a86135327e6c08ed3ff35ac7beb7e6dac1a7",
-      "size": 137538,
+      "url": "https://github.com/microbians/microtools/releases/download/batteryCare-1.01/batteryCare.microplugin.zip",
+      "sha256": "7f4433579b6bf6a2c5091be52658730d59ca50df0cf8e962528ef62e3ab1c1f3",
+      "size": 262744,
       "strings": {
         "de": {
           "Your Mac’s and your Bluetooth devices’ battery, from the menu bar.": "Die Batterie deines Mac und deiner Bluetooth-Geräte, in der Menüleiste.",
@@ -167,39 +167,39 @@
     },
     {
       "manifest": {
-        "kind": "swift",
-        "about": "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.",
-        "minApp": "4.06",
-        "title": "cableSpeed",
         "symbol": "cable.connector",
-        "sdk": 1,
-        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed.",
-        "principalClass": "CableSpeed_1797716131.CableSpeedPlugin",
+        "kind": "swift",
         "id": "cableSpeed",
-        "version": "1.01"
+        "principalClass": "CableSpeed_1797790256.CableSpeedPlugin",
+        "version": "1.02",
+        "title": "Cable Speed",
+        "minApp": "4.06",
+        "sdk": 1,
+        "about": "Plug in a cable and Cable Speed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.",
+        "summary": "Shows how fast each cable you plug in really is, and lists every port in use with its speed."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/cableSpeed-1.01/cableSpeed.microplugin.zip",
-      "sha256": "ac7436be7ae05f403f78e899bf9fc438522c0490726d63d35f1f7cf3d548325f",
-      "size": 200445,
+      "url": "https://github.com/microbians/microtools/releases/download/cableSpeed-1.02/cableSpeed.microplugin.zip",
+      "sha256": "de908c5488eac8b6ade33eb3f4f577b9f18fb87784fcf671ae2b2de3bf5f4d65",
+      "size": 201437,
       "strings": {
         "de": {
-          "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Steck ein Kabel ein und cableSpeed zeigt, wie schnell die Verbindung wirklich läuft: Thunderbolt, USB oder Video, in Gbit/s, und an welchem Anschluss. Es warnt, wenn ein Kabel ein USB‑3‑Gerät auf USB‑2‑Geschwindigkeit bremst, und sagt, wie lange 100 GB zum Kopieren auf ein Laufwerk brauchen. Das Menü listet jeden belegten Anschluss mit seiner Geschwindigkeit, die Geräte hinter jedem Hub oder Dock und wirft seine Laufwerke aus.",
+          "Plug in a cable and Cable Speed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Steck ein Kabel ein und Cable Speed zeigt, wie schnell die Verbindung wirklich läuft: Thunderbolt, USB oder Video, in Gbit/s, und an welchem Anschluss. Es warnt, wenn ein Kabel ein USB‑3‑Gerät auf USB‑2‑Geschwindigkeit bremst, und sagt, wie lange 100 GB zum Kopieren auf ein Laufwerk brauchen. Das Menü listet jeden belegten Anschluss mit seiner Geschwindigkeit, die Geräte hinter jedem Hub oder Dock und wirft seine Laufwerke aus.",
           "Shows how fast each cable you plug in really is, and lists every port in use with its speed.": "Zeigt, wie schnell jedes eingesteckte Kabel wirklich ist, und listet jeden belegten Anschluss mit seiner Geschwindigkeit."
         },
         "es": {
-          "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Enchufa un cable y cableSpeed te dice a qué velocidad va de verdad la conexión: Thunderbolt, USB o vídeo, en Gb/s, y en qué puerto. Te avisa cuando un cable deja un dispositivo USB 3 a velocidad USB 2 y te dice cuánto tardan 100 GB en copiarse a un disco. El menú lista cada puerto en uso con su velocidad, los dispositivos detrás de cada hub o dock, y expulsa sus discos.",
+          "Plug in a cable and Cable Speed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Enchufa un cable y Cable Speed te dice a qué velocidad va de verdad la conexión: Thunderbolt, USB o vídeo, en Gb/s, y en qué puerto. Te avisa cuando un cable deja un dispositivo USB 3 a velocidad USB 2 y te dice cuánto tardan 100 GB en copiarse a un disco. El menú lista cada puerto en uso con su velocidad, los dispositivos detrás de cada hub o dock, y expulsa sus discos.",
           "Shows how fast each cable you plug in really is, and lists every port in use with its speed.": "Muestra la velocidad real de cada cable que enchufas y lista cada puerto en uso con su velocidad."
         },
         "fr": {
-          "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Branchez un câble et cableSpeed vous indique la vitesse réelle de la liaison : Thunderbolt, USB ou vidéo, en Gb/s, et sur quel port. Il vous prévient quand un câble limite un appareil USB 3 à la vitesse USB 2 et indique combien de temps prend la copie de 100 Go vers un disque. Le menu liste chaque port utilisé avec sa vitesse, les appareils derrière chaque hub ou dock, et éjecte ses disques.",
+          "Plug in a cable and Cable Speed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Branchez un câble et Cable Speed vous indique la vitesse réelle de la liaison : Thunderbolt, USB ou vidéo, en Gb/s, et sur quel port. Il vous prévient quand un câble limite un appareil USB 3 à la vitesse USB 2 et indique combien de temps prend la copie de 100 Go vers un disque. Le menu liste chaque port utilisé avec sa vitesse, les appareils derrière chaque hub ou dock, et éjecte ses disques.",
           "Shows how fast each cable you plug in really is, and lists every port in use with its speed.": "Affiche la vitesse réelle de chaque câble branché et liste chaque port utilisé avec sa vitesse."
         },
         "it": {
-          "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Collega un cavo e cableSpeed ti dice a che velocità va davvero il collegamento: Thunderbolt, USB o video, in Gb/s, e su quale porta. Ti avvisa quando un cavo tiene un dispositivo USB 3 a velocità USB 2 e ti dice quanto ci vuole a copiare 100 GB su un disco. Il menu elenca ogni porta in uso con la sua velocità, i dispositivi dietro ogni hub o dock, ed espelle i suoi dischi.",
+          "Plug in a cable and Cable Speed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Collega un cavo e Cable Speed ti dice a che velocità va davvero il collegamento: Thunderbolt, USB o video, in Gb/s, e su quale porta. Ti avvisa quando un cavo tiene un dispositivo USB 3 a velocità USB 2 e ti dice quanto ci vuole a copiare 100 GB su un disco. Il menu elenca ogni porta in uso con la sua velocità, i dispositivi dietro ogni hub o dock, ed espelle i suoi dischi.",
           "Shows how fast each cable you plug in really is, and lists every port in use with its speed.": "Mostra la velocità reale di ogni cavo che colleghi ed elenca ogni porta in uso con la sua velocità."
         },
         "pt": {
-          "Plug in a cable and cableSpeed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Ligue um cabo e o cableSpeed diz-lhe a que velocidade a ligação corre de verdade: Thunderbolt, USB ou vídeo, em Gb/s, e em que porta. Avisa quando um cabo prende um dispositivo USB 3 à velocidade USB 2 e diz quanto tempo demoram 100 GB a copiar para um disco. O menu lista cada porta em uso com a sua velocidade, os dispositivos atrás de cada hub ou dock, e ejeta os seus discos.",
+          "Plug in a cable and Cable Speed tells you how fast the link really runs: Thunderbolt, USB or video, in Gb/s, and on which port. It warns you when a cable holds a USB 3 device at USB 2 speed and tells you how long 100 GB take to copy to a drive. The menu lists every port in use with its speed, the devices behind each hub or dock, and ejects its drives.": "Ligue um cabo e o Cable Speed diz-lhe a que velocidade a ligação corre de verdade: Thunderbolt, USB ou vídeo, em Gb/s, e em que porta. Avisa quando um cabo prende um dispositivo USB 3 à velocidade USB 2 e diz quanto tempo demoram 100 GB a copiar para um disco. O menu lista cada porta em uso com a sua velocidade, os dispositivos atrás de cada hub ou dock, e ejeta os seus discos.",
           "Shows how fast each cable you plug in really is, and lists every port in use with its speed.": "Mostra a velocidade real de cada cabo que liga e lista cada porta em uso com a sua velocidade."
         }
       },
@@ -207,20 +207,20 @@
     },
     {
       "manifest": {
-        "summary": "Pick any color on screen, named and copied in the format you need, or a palette from an image.",
-        "sdk": 1,
-        "id": "colorPick",
-        "kind": "swift",
-        "version": "1.03",
-        "minApp": "3.4",
         "symbol": "eyedropper",
-        "title": "colorPick",
+        "id": "colorPick",
+        "title": "Color Pick",
+        "sdk": 1,
+        "principalClass": "ColorPick_1797790256.ColorPickPlugin",
+        "summary": "Pick any color on screen, named and copied in the format you need, or a palette from an image.",
         "about": "Picks a color anywhere on screen from the menu bar or a keyboard shortcut, gives it a name and copies it as HEX, RGB, HSL, OKLCH or Swift code. The last colors stay in the menu to copy again. Keep colors in named palettes and copy a whole palette as CSS variables, JSON or a list. Make a palette from an area of the screen or an image file: its main colors, named by Apple Intelligence.",
-        "principalClass": "ColorPick_1797716131.ColorPickPlugin"
+        "minApp": "3.4",
+        "version": "1.04",
+        "kind": "swift"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/colorPick-1.03/colorPick.microplugin.zip",
-      "sha256": "a9fda2e3aeb5ed19c74822c98fade7eac9b7515d5323bafc253054d71fa08cd3",
-      "size": 188907,
+      "url": "https://github.com/microbians/microtools/releases/download/colorPick-1.04/colorPick.microplugin.zip",
+      "sha256": "80ad9571e631383c58574dbda085cf68f8f598eb5565d52e06b698032a86e1cc",
+      "size": 294044,
       "strings": {
         "de": {
           "Pick any color on screen, named and copied in the format you need, or a palette from an image.": "Nimm jede Farbe auf dem Bildschirm auf, benannt und im gewünschten Format kopiert, oder eine Palette aus einem Bild.",
@@ -247,20 +247,20 @@
     },
     {
       "manifest": {
-        "id": "deskClean",
-        "minApp": "4.0",
         "summary": "A clean desktop for screen sharing, recording or focus.",
+        "version": "1.02",
+        "principalClass": "DeskClean_1797790256.DeskCleanPlugin",
+        "minApp": "4.0",
         "about": "Hides the desktop icons and widgets with one click or a keyboard shortcut, without restarting Finder: your wallpaper covers them. Rules hide them by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, or an external display is connected, and bring them back when it ends. It can also turn on Do Not Disturb through a shortcut of the Shortcuts app. Everything comes back when you switch it off or quit.",
-        "title": "deskClean",
         "sdk": 1,
+        "id": "deskClean",
         "symbol": "macwindow.on.rectangle",
-        "version": "1.01",
         "kind": "swift",
-        "principalClass": "DeskClean_1797716131.DeskCleanPlugin"
+        "title": "Desk Clean"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/deskClean-1.01/deskClean.microplugin.zip",
-      "sha256": "4249e63d58ac0aabdb5aabab0ef994f3a1ed0e1554c59dd802ee6a522cdd41cc",
-      "size": 211540,
+      "url": "https://github.com/microbians/microtools/releases/download/deskClean-1.02/deskClean.microplugin.zip",
+      "sha256": "8fb8a97cdf99767d609d7c536f254f1e284760706954d2c6743e6278c8c12ebd",
+      "size": 212942,
       "strings": {
         "de": {
           "A clean desktop for screen sharing, recording or focus.": "Ein aufgeräumter Schreibtisch für Bildschirmfreigabe, Aufnahmen oder Fokus.",
@@ -287,79 +287,79 @@
     },
     {
       "manifest": {
+        "title": "File Convert",
         "summary": "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.",
-        "minApp": "4.15",
         "sdk": 1,
-        "kind": "swift",
-        "principalClass": "FileConvert_1797716776.FileConvertPlugin",
-        "version": "1.0",
+        "minApp": "4.15",
+        "principalClass": "FileConvert_1797790404.FileConvertPlugin",
+        "version": "1.01",
         "id": "fileConvert",
-        "about": "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.",
         "symbol": "arrow.triangle.2.circlepath",
-        "title": "fileConvert"
+        "kind": "swift",
+        "about": "Right-click files › microTools › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/fileConvert-1.0/fileConvert.microplugin.zip",
-      "sha256": "0f774d6f901ada0314e5b45da6614e27dd1f1531b36a088c938f1af386c84093",
-      "size": 255052,
+      "url": "https://github.com/microbians/microtools/releases/download/fileConvert-1.01/fileConvert.microplugin.zip",
+      "sha256": "f73cfb334121cf29b1b1006b49311bdfd2ef4888fea4e29ed84b4cd003dab075",
+      "size": 255241,
       "strings": {
         "de": {
-          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Dateien per Rechtsklick umwandeln: Bilder, PDF, Comics, Audio, Video und Dokumente.",
-          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Rechtsklick auf Dateien › Dienste › Umwandeln → zeigt, was aus ihnen werden kann, und die neuen Dateien erscheinen daneben; ohne Fenster. Bilder (auch RAW-Fotos) in JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF und mehr; PDFs in Bilder, Text, ein kleineres PDF, PDF/A oder einen CBZ-Comic; CBR-, CBZ- und CB7-Comics untereinander oder in PDF; Audio in M4A, WAV, AIFF, FLAC, MP3, Ogg oder Opus; Video in MP4, MOV, MKV, WebM, animiertes GIF oder nur den Ton; Dokumente zwischen Word, RTF, HTML, OpenDocument, Markdown und EPUB. Kann es kein Werkzeug allein, werden Schritte verkettet (Markdown → Word → PDF). Das Grundlegende macht macOS; die kostenlosen FFmpeg und Pandoc werden in festen, geprüften Versionen geladen, wenn eine Umwandlung sie zum ersten Mal braucht; mit LibreOffice werden Office- und iWork-Dateien in PDF und untereinander umgewandelt, mit calibre E-Books (EPUB, Kindle) und mit Ghostscript PDF/A."
+          "Right-click files › microTools › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Rechtsklick auf Dateien › microTools › Umwandeln → zeigt, was aus ihnen werden kann, und die neuen Dateien erscheinen daneben; ohne Fenster. Bilder (auch RAW-Fotos) in JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF und mehr; PDFs in Bilder, Text, ein kleineres PDF, PDF/A oder einen CBZ-Comic; CBR-, CBZ- und CB7-Comics untereinander oder in PDF; Audio in M4A, WAV, AIFF, FLAC, MP3, Ogg oder Opus; Video in MP4, MOV, MKV, WebM, animiertes GIF oder nur den Ton; Dokumente zwischen Word, RTF, HTML, OpenDocument, Markdown und EPUB. Kann es kein Werkzeug allein, werden Schritte verkettet (Markdown → Word → PDF). Das Grundlegende macht macOS; die kostenlosen FFmpeg und Pandoc werden in festen, geprüften Versionen geladen, wenn eine Umwandlung sie zum ersten Mal braucht; mit LibreOffice werden Office- und iWork-Dateien in PDF und untereinander umgewandelt, mit calibre E-Books (EPUB, Kindle) und mit Ghostscript PDF/A.",
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Dateien per Rechtsklick umwandeln: Bilder, PDF, Comics, Audio, Video und Dokumente."
         },
         "es": {
-          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Convierte archivos desde el clic derecho: imágenes, PDF, cómics, audio, vídeo y documentos.",
-          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic derecho en los archivos › Servicios › Convertir → muestra en qué se pueden convertir, y los archivos nuevos aparecen a su lado; sin ventanas. Imágenes (también fotos RAW) a JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF y más; PDF a imágenes, texto, un PDF más pequeño, PDF/A o un cómic CBZ; cómics CBR, CBZ y CB7 entre sí o a PDF; audio a M4A, WAV, AIFF, FLAC, MP3, Ogg u Opus; vídeo a MP4, MOV, MKV, WebM, GIF animado o solo su sonido; documentos entre Word, RTF, HTML, OpenDocument, Markdown y EPUB. Cuando ninguna herramienta lo hace sola, se encadenan pasos (Markdown → Word → PDF). macOS hace lo básico; FFmpeg y Pandoc, gratuitos, se descargan en versiones fijas y comprobadas la primera vez que una conversión los necesita; con LibreOffice instalado, los archivos de Office e iWork se convierten a PDF y entre sí; con calibre, libros electrónicos (EPUB, Kindle), y con Ghostscript, PDF/A."
+          "Right-click files › microTools › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic derecho en los archivos › microTools › Convertir → muestra en qué se pueden convertir, y los archivos nuevos aparecen a su lado; sin ventanas. Imágenes (también fotos RAW) a JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF y más; PDF a imágenes, texto, un PDF más pequeño, PDF/A o un cómic CBZ; cómics CBR, CBZ y CB7 entre sí o a PDF; audio a M4A, WAV, AIFF, FLAC, MP3, Ogg u Opus; vídeo a MP4, MOV, MKV, WebM, GIF animado o solo su sonido; documentos entre Word, RTF, HTML, OpenDocument, Markdown y EPUB. Cuando ninguna herramienta lo hace sola, se encadenan pasos (Markdown → Word → PDF). macOS hace lo básico; FFmpeg y Pandoc, gratuitos, se descargan en versiones fijas y comprobadas la primera vez que una conversión los necesita; con LibreOffice instalado, los archivos de Office e iWork se convierten a PDF y entre sí; con calibre, libros electrónicos (EPUB, Kindle), y con Ghostscript, PDF/A.",
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Convierte archivos desde el clic derecho: imágenes, PDF, cómics, audio, vídeo y documentos."
         },
         "fr": {
-          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Convertissez des fichiers depuis le clic droit : images, PDF, bandes dessinées, audio, vidéo et documents.",
-          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic droit sur les fichiers › Services › Convertir → montre ce qu’ils peuvent devenir, et les nouveaux fichiers apparaissent à côté ; sans fenêtre. Images (photos RAW aussi) en JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF et plus ; PDF en images, texte, PDF plus léger, PDF/A ou BD CBZ ; BD CBR, CBZ et CB7 entre elles ou en PDF ; audio en M4A, WAV, AIFF, FLAC, MP3, Ogg ou Opus ; vidéo en MP4, MOV, MKV, WebM, GIF animé ou seulement son son ; documents entre Word, RTF, HTML, OpenDocument, Markdown et EPUB. Quand aucun outil ne le fait seul, les étapes s’enchaînent (Markdown → Word → PDF). macOS fait l’essentiel ; FFmpeg et Pandoc, gratuits, sont téléchargés en versions fixes et vérifiées la première fois qu’une conversion en a besoin ; avec LibreOffice, les fichiers Office et iWork se convertissent en PDF et entre eux ; avec calibre, les livres numériques (EPUB, Kindle), et avec Ghostscript, le PDF/A."
+          "Right-click files › microTools › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic droit sur les fichiers › microTools › Convertir → montre ce qu’ils peuvent devenir, et les nouveaux fichiers apparaissent à côté ; sans fenêtre. Images (photos RAW aussi) en JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF et plus ; PDF en images, texte, PDF plus léger, PDF/A ou BD CBZ ; BD CBR, CBZ et CB7 entre elles ou en PDF ; audio en M4A, WAV, AIFF, FLAC, MP3, Ogg ou Opus ; vidéo en MP4, MOV, MKV, WebM, GIF animé ou seulement son son ; documents entre Word, RTF, HTML, OpenDocument, Markdown et EPUB. Quand aucun outil ne le fait seul, les étapes s’enchaînent (Markdown → Word → PDF). macOS fait l’essentiel ; FFmpeg et Pandoc, gratuits, sont téléchargés en versions fixes et vérifiées la première fois qu’une conversion en a besoin ; avec LibreOffice, les fichiers Office et iWork se convertissent en PDF et entre eux ; avec calibre, les livres numériques (EPUB, Kindle), et avec Ghostscript, le PDF/A.",
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Convertissez des fichiers depuis le clic droit : images, PDF, bandes dessinées, audio, vidéo et documents."
         },
         "it": {
-          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Converti file dal clic destro: immagini, PDF, fumetti, audio, video e documenti.",
-          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic destro sui file › Servizi › Converti → mostra in cosa possono diventare, e i nuovi file compaiono accanto; nessuna finestra. Immagini (anche foto RAW) in JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF e altro; PDF in immagini, testo, PDF più leggero, PDF/A o fumetto CBZ; fumetti CBR, CBZ e CB7 tra loro o in PDF; audio in M4A, WAV, AIFF, FLAC, MP3, Ogg o Opus; video in MP4, MOV, MKV, WebM, GIF animata o solo il suono; documenti tra Word, RTF, HTML, OpenDocument, Markdown ed EPUB. Quando nessuno strumento lo fa da solo, i passaggi si concatenano (Markdown → Word → PDF). macOS fa le cose di base; FFmpeg e Pandoc, gratuiti, vengono scaricati in versioni fisse e verificate la prima volta che servono; con LibreOffice, i file Office e iWork si convertono in PDF e tra loro; con calibre, gli e-book (EPUB, Kindle), e con Ghostscript, il PDF/A."
+          "Right-click files › microTools › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clic destro sui file › microTools › Converti → mostra in cosa possono diventare, e i nuovi file compaiono accanto; nessuna finestra. Immagini (anche foto RAW) in JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF e altro; PDF in immagini, testo, PDF più leggero, PDF/A o fumetto CBZ; fumetti CBR, CBZ e CB7 tra loro o in PDF; audio in M4A, WAV, AIFF, FLAC, MP3, Ogg o Opus; video in MP4, MOV, MKV, WebM, GIF animata o solo il suono; documenti tra Word, RTF, HTML, OpenDocument, Markdown ed EPUB. Quando nessuno strumento lo fa da solo, i passaggi si concatenano (Markdown → Word → PDF). macOS fa le cose di base; FFmpeg e Pandoc, gratuiti, vengono scaricati in versioni fisse e verificate la prima volta che servono; con LibreOffice, i file Office e iWork si convertono in PDF e tra loro; con calibre, gli e-book (EPUB, Kindle), e con Ghostscript, il PDF/A.",
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Converti file dal clic destro: immagini, PDF, fumetti, audio, video e documenti."
         },
         "pt": {
-          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Converta ficheiros a partir do clique direito: imagens, PDF, banda desenhada, áudio, vídeo e documentos.",
-          "Right-click files › Services › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clique direito nos ficheiros › Serviços › Converter → mostra em que se podem converter, e os ficheiros novos aparecem ao lado; sem janelas. Imagens (também fotos RAW) para JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF e mais; PDF para imagens, texto, um PDF mais pequeno, PDF/A ou BD em CBZ; BD em CBR, CBZ e CB7 entre si ou para PDF; áudio para M4A, WAV, AIFF, FLAC, MP3, Ogg ou Opus; vídeo para MP4, MOV, MKV, WebM, GIF animado ou só o som; documentos entre Word, RTF, HTML, OpenDocument, Markdown e EPUB. Quando nenhuma ferramenta o faz sozinha, encadeiam-se passos (Markdown → Word → PDF). O macOS faz o básico; o FFmpeg e o Pandoc, gratuitos, são descarregados em versões fixas e verificadas na primeira vez que são precisos; com o LibreOffice, os ficheiros do Office e do iWork convertem-se para PDF e entre si; com o calibre, livros eletrónicos (EPUB, Kindle), e com o Ghostscript, PDF/A."
+          "Right-click files › microTools › Convert → shows what they can become, and the new files appear beside them; no window. Images (RAW photos too) to JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF and more; PDFs to pictures, text, a smaller PDF, PDF/A or a CBZ comic; CBR, CBZ and CB7 comics to each other or PDF; audio to M4A, WAV, AIFF, FLAC, MP3, Ogg or Opus; video to MP4, MOV, MKV, WebM, animated GIF or its sound alone; documents between Word, RTF, HTML, OpenDocument, Markdown and EPUB. When no single tool does it, steps are chained (Markdown → Word → PDF). macOS does the basics; the free FFmpeg and Pandoc are downloaded, at fixed and checked versions, the first time a conversion needs them; with LibreOffice installed, Office and iWork files convert to PDF and between each other, with calibre, e-books (EPUB, Kindle), and with Ghostscript, PDF/A.": "Clique direito nos ficheiros › microTools › Converter → mostra em que se podem converter, e os ficheiros novos aparecem ao lado; sem janelas. Imagens (também fotos RAW) para JPEG, PNG, HEIC, AVIF, WebP, TIFF, ICO, ICNS, PDF e mais; PDF para imagens, texto, um PDF mais pequeno, PDF/A ou BD em CBZ; BD em CBR, CBZ e CB7 entre si ou para PDF; áudio para M4A, WAV, AIFF, FLAC, MP3, Ogg ou Opus; vídeo para MP4, MOV, MKV, WebM, GIF animado ou só o som; documentos entre Word, RTF, HTML, OpenDocument, Markdown e EPUB. Quando nenhuma ferramenta o faz sozinha, encadeiam-se passos (Markdown → Word → PDF). O macOS faz o básico; o FFmpeg e o Pandoc, gratuitos, são descarregados em versões fixas e verificadas na primeira vez que são precisos; com o LibreOffice, os ficheiros do Office e do iWork convertem-se para PDF e entre si; com o calibre, livros eletrónicos (EPUB, Kindle), e com o Ghostscript, PDF/A.",
+          "Convert files from the right-click menu: images, PDF, comics, audio, video and documents.": "Converta ficheiros a partir do clique direito: imagens, PDF, banda desenhada, áudio, vídeo e documentos."
         }
       },
       "thumbnail": "thumbs/fileConvert.png"
     },
     {
       "manifest": {
-        "kind": "swift",
+        "principalClass": "FocusDim_1797790256.FocusDimPlugin",
+        "about": "Focus Dim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.",
         "sdk": 1,
-        "version": "1.01",
-        "summary": "Dims the windows behind the one you are working in.",
-        "about": "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.",
-        "minApp": "3.4",
-        "id": "focusDim",
-        "title": "focusDim",
+        "version": "1.02",
         "symbol": "square.2.layers.3d.top.filled",
-        "principalClass": "FocusDim_1797716131.FocusDimPlugin"
+        "title": "Focus Dim",
+        "summary": "Dims the windows behind the one you are working in.",
+        "id": "focusDim",
+        "kind": "swift",
+        "minApp": "3.4"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/focusDim-1.01/focusDim.microplugin.zip",
-      "sha256": "b81c37ce09ca7e62c397d0f2d975db58e735c630f23c80f8e0b3f784e57a9dd6",
-      "size": 117459,
+      "url": "https://github.com/microbians/microtools/releases/download/focusDim-1.02/focusDim.microplugin.zip",
+      "sha256": "c0c95f3cf3ae4ee93b664358b0483f78059f8ead5ebbe01f09e5ab94e8ad3578",
+      "size": 118290,
       "strings": {
         "de": {
-          "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "focusDim dunkelt jedes Fenster hinter dem vordersten ab, auf allen Bildschirmen, damit das Fenster, in dem du arbeitest, hervorsticht. Wähle die Stärke; Klicks erreichen die abgedunkelten Fenster weiterhin.",
+          "Focus Dim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "Focus Dim dunkelt jedes Fenster hinter dem vordersten ab, auf allen Bildschirmen, damit das Fenster, in dem du arbeitest, hervorsticht. Wähle die Stärke; Klicks erreichen die abgedunkelten Fenster weiterhin.",
           "Dims the windows behind the one you are working in.": "Dunkelt die Fenster hinter dem ab, in dem du arbeitest."
         },
         "es": {
-          "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "focusDim oscurece cada ventana que queda detrás de la que está al frente, en todas las pantallas, para que destaque la ventana en la que trabajas. Elige cuánto; los clics siguen llegando a las ventanas oscurecidas.",
+          "Focus Dim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "Focus Dim oscurece cada ventana que queda detrás de la que está al frente, en todas las pantallas, para que destaque la ventana en la que trabajas. Elige cuánto; los clics siguen llegando a las ventanas oscurecidas.",
           "Dims the windows behind the one you are working in.": "Oscurece las ventanas que quedan detrás de la que estás usando."
         },
         "fr": {
-          "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "focusDim assombrit chaque fenêtre derrière celle au premier plan, sur tous les écrans, pour faire ressortir la fenêtre où vous travaillez. Choisissez l’intensité ; les clics atteignent toujours les fenêtres assombries.",
+          "Focus Dim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "Focus Dim assombrit chaque fenêtre derrière celle au premier plan, sur tous les écrans, pour faire ressortir la fenêtre où vous travaillez. Choisissez l’intensité ; les clics atteignent toujours les fenêtres assombries.",
           "Dims the windows behind the one you are working in.": "Assombrit les fenêtres derrière celle où vous travaillez."
         },
         "it": {
-          "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "focusDim scurisce ogni finestra dietro quella in primo piano, su tutti gli schermi, così la finestra in cui lavori risalta. Scegli quanto; i clic arrivano comunque alle finestre scurite.",
+          "Focus Dim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "Focus Dim scurisce ogni finestra dietro quella in primo piano, su tutti gli schermi, così la finestra in cui lavori risalta. Scegli quanto; i clic arrivano comunque alle finestre scurite.",
           "Dims the windows behind the one you are working in.": "Scurisce le finestre dietro quella in cui stai lavorando."
         },
         "pt": {
-          "focusDim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "focusDim escurece cada janela atrás da que está à frente, em todas as telas, para destacar a janela em que você trabalha. Escolha a intensidade; os cliques continuam chegando às janelas escurecidas.",
+          "Focus Dim darkens every window behind the one in front, on every screen, so the window you are working in stands out. Choose how dark; clicks still go through to the dimmed windows.": "Focus Dim escurece cada janela atrás da que está à frente, em todas as telas, para destacar a janela em que você trabalha. Escolha a intensidade; os cliques continuam chegando às janelas escurecidas.",
           "Dims the windows behind the one you are working in.": "Escurece as janelas atrás daquela em que você está trabalhando."
         }
       },
@@ -367,20 +367,20 @@
     },
     {
       "manifest": {
-        "summary": "Habits to do a few times a day or a week, marked from the menu bar with one click.",
-        "title": "habitTrack",
-        "about": "Keep track of the things you want to do several times a day or a week: drink 8 glasses of water a day, draw 5 times a week. Each habit has its own icon and color. One click in the menu bar marks one more, and the icon’s ring shows how much of today is done. Each habit keeps its history and streak, and can remind you at a time of day while it is not done.",
-        "principalClass": "HabitTrack_1797716131.HabitTrackPlugin",
-        "kind": "swift",
         "symbol": "checkmark.circle",
-        "sdk": 1,
         "id": "habitTrack",
-        "version": "1.0",
-        "minApp": "3.1"
+        "sdk": 1,
+        "about": "Keep track of the things you want to do several times a day or a week: drink 8 glasses of water a day, draw 5 times a week. Each habit has its own icon and color. One click in the menu bar marks one more, and the icon’s ring shows how much of today is done. Each habit keeps its history and streak, and can remind you at a time of day while it is not done.",
+        "kind": "swift",
+        "version": "1.01",
+        "minApp": "3.1",
+        "summary": "Habits to do a few times a day or a week, marked from the menu bar with one click.",
+        "title": "Habit Track",
+        "principalClass": "HabitTrack_1797790256.HabitTrackPlugin"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/habitTrack-1.0/habitTrack.microplugin.zip",
-      "sha256": "716c8459fc51f1c170a7c0665195b6966fe147d3d1945d70987f8abca76ac765",
-      "size": 133383,
+      "url": "https://github.com/microbians/microtools/releases/download/habitTrack-1.01/habitTrack.microplugin.zip",
+      "sha256": "10257665bc62f1f4f0fa4976b3e7436a55131211037f907c93bce38be6da084c",
+      "size": 218277,
       "strings": {
         "de": {
           "Habits to do a few times a day or a week, marked from the menu bar with one click.": "Gewohnheiten, die du ein paar Mal am Tag oder in der Woche machst, mit einem Klick in der Menüleiste abgehakt.",
@@ -407,20 +407,20 @@
     },
     {
       "manifest": {
-        "version": "1.01",
-        "principalClass": "HideOnStart_1797716131.HideOnStartPlugin",
-        "about": "Pick the apps that open windows every time your Mac starts: sync helpers, updaters, chat apps. At login, their windows are hidden as they show up, for the time you choose (30 seconds to 10 minutes). Apps without a Dock icon get their windows closed (needs Accessibility). Its menu bar icon can show only while it watches.",
-        "title": "hideOnStart",
-        "id": "hideOnStart",
-        "minApp": "3.0",
         "sdk": 1,
+        "minApp": "3.0",
+        "version": "1.02",
+        "id": "hideOnStart",
+        "principalClass": "HideOnStart_1797790256.HideOnStartPlugin",
         "kind": "swift",
+        "about": "Pick the apps that open windows every time your Mac starts: sync helpers, updaters, chat apps. At login, their windows are hidden as they show up, for the time you choose (30 seconds to 10 minutes). Apps without a Dock icon get their windows closed (needs Accessibility). Its menu bar icon can show only while it watches.",
         "symbol": "eye.slash",
-        "summary": "Hides the windows apps open at login."
+        "summary": "Hides the windows apps open at login.",
+        "title": "Hide on Start"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/hideOnStart-1.01/hideOnStart.microplugin.zip",
-      "sha256": "3bc604d2f37a4de00fb305d9fc4909143c62b500ceaedb5fc060dc2a8e1fdf78",
-      "size": 95034,
+      "url": "https://github.com/microbians/microtools/releases/download/hideOnStart-1.02/hideOnStart.microplugin.zip",
+      "sha256": "12e6bc6858d2a29604b092873fe93c8bd538062a8ca35df75d87421980771436",
+      "size": 207481,
       "strings": {
         "de": {
           "Pick the apps that open windows every time your Mac starts: sync helpers, updaters, chat apps. At login, their windows are hidden as they show up, for the time you choose (30 seconds to 10 minutes). Apps without a Dock icon get their windows closed (needs Accessibility). Its menu bar icon can show only while it watches.": "Wähle die Apps, die bei jedem Start deines Mac Fenster öffnen: Sync-Helfer, Updater, Chat-Apps. Bei der Anmeldung werden ihre Fenster beim Erscheinen ausgeblendet, so lange du willst (30 Sekunden bis 10 Minuten). Apps ohne Dock-Symbol werden ihre Fenster geschlossen (benötigt Bedienungshilfen). Das Menüleistensymbol kann nur während der Überwachung erscheinen.",
@@ -447,60 +447,100 @@
     },
     {
       "manifest": {
-        "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
-        "about": "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.",
-        "title": "imageLink",
-        "version": "1.01",
-        "principalClass": "ImageLink_1797716131.ImageLinkPlugin",
-        "minApp": "3.6",
-        "id": "imageLink",
+        "principalClass": "ImageGrid_1797790404.ImageGridPlugin",
+        "minApp": "4.17",
+        "symbol": "square.grid.2x2",
+        "summary": "Turn several images into one: a grid, justified rows, masonry or a strip.",
         "sdk": 1,
-        "symbol": "icloud.and.arrow.up",
-        "kind": "swift"
+        "version": "1.0",
+        "about": "Select images in Finder and right-click › microTools › Make Image Grid… (on iCloud Drive: Quick Actions), and they are laid out as one picture: a grid, justified rows, masonry columns, a horizontal or vertical strip, one featured image beside the rest, a contact sheet with each file’s name and a title, or a collage of turned prints. The preview is the picture itself: drag an image onto another to change the order, sort by name or date, drag the gaps to make a column or row bigger, remove one with ×, or drop more files on it. Choose rounded corners, the background color (transparent too), the space between images and the margin around them, the size and PNG or JPEG.",
+        "kind": "swift",
+        "id": "imageGrid",
+        "title": "Image Grid"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.01/imageLink.microplugin.zip",
-      "sha256": "177c7b29795fa8e0988c6c5239c50af928d9953826d9a095e3ff69f99f104a92",
-      "size": 213552,
+      "url": "https://github.com/microbians/microtools/releases/download/imageGrid-1.0/imageGrid.microplugin.zip",
+      "sha256": "1383aad840ae59a7c11a9fd1afbd4ea2adbc888415e17ac772864df9ec6a37ec",
+      "size": 284608,
+      "strings": {
+        "de": {
+          "Turn several images into one: a grid, justified rows, masonry or a strip.": "Mehrere Bilder in einem: Raster, bündige Reihen, Mauerwerk oder Streifen.",
+          "Select images in Finder and right-click › microTools › Make Image Grid… (on iCloud Drive: Quick Actions), and they are laid out as one picture: a grid, justified rows, masonry columns, a horizontal or vertical strip, one featured image beside the rest, a contact sheet with each file’s name and a title, or a collage of turned prints. The preview is the picture itself: drag an image onto another to change the order, sort by name or date, drag the gaps to make a column or row bigger, remove one with ×, or drop more files on it. Choose rounded corners, the background color (transparent too), the space between images and the margin around them, the size and PNG or JPEG.": "Wähle Bilder im Finder aus und klicke mit der rechten Maustaste › microTools › Bildraster erstellen … (in iCloud Drive: Schnellaktionen), dann werden sie zu einem Bild angeordnet: ein Raster, Blocksatz-Zeilen, Mosaik-Spalten, ein waagerechter oder senkrechter Streifen, ein hervorgehobenes Bild neben den anderen, ein Kontaktabzug mit dem Namen jeder Datei und einem Titel oder eine Collage gedrehter Abzüge. Die Vorschau ist das Bild selbst: Ziehe ein Bild auf ein anderes, um die Reihenfolge zu ändern, sortiere nach Name oder Datum, ziehe die Lücken, um eine Spalte oder Zeile zu vergrößern, entferne eines mit × oder lege weitere Dateien darauf ab. Wähle abgerundete Ecken, die Hintergrundfarbe (auch transparent), den Abstand zwischen den Bildern und den Rand, die Größe sowie PNG oder JPEG."
+        },
+        "es": {
+          "Turn several images into one: a grid, justified rows, masonry or a strip.": "Varias imágenes en una: cuadrícula, filas justificadas, mosaico o tira.",
+          "Select images in Finder and right-click › microTools › Make Image Grid… (on iCloud Drive: Quick Actions), and they are laid out as one picture: a grid, justified rows, masonry columns, a horizontal or vertical strip, one featured image beside the rest, a contact sheet with each file’s name and a title, or a collage of turned prints. The preview is the picture itself: drag an image onto another to change the order, sort by name or date, drag the gaps to make a column or row bigger, remove one with ×, or drop more files on it. Choose rounded corners, the background color (transparent too), the space between images and the margin around them, the size and PNG or JPEG.": "Selecciona imágenes en el Finder y haz clic derecho › microTools › Crear cuadrícula de imágenes… (en iCloud Drive: Acciones rápidas), y se colocan en una sola imagen: una cuadrícula, filas justificadas, columnas tipo mosaico, una tira horizontal o vertical, una imagen destacada junto a las demás, una hoja de contactos con el nombre de cada archivo y un título, o un collage de fotos giradas. La vista previa es la propia imagen: arrastra una imagen sobre otra para cambiar el orden, ordena por nombre o fecha, arrastra los huecos para agrandar una columna o fila, quita una con × o suelta más archivos encima. Elige esquinas redondeadas, el color de fondo (también transparente), el espacio entre imágenes y el margen alrededor, el tamaño y PNG o JPEG."
+        },
+        "fr": {
+          "Turn several images into one: a grid, justified rows, masonry or a strip.": "Plusieurs images en une : grille, rangées justifiées, mosaïque ou bande.",
+          "Select images in Finder and right-click › microTools › Make Image Grid… (on iCloud Drive: Quick Actions), and they are laid out as one picture: a grid, justified rows, masonry columns, a horizontal or vertical strip, one featured image beside the rest, a contact sheet with each file’s name and a title, or a collage of turned prints. The preview is the picture itself: drag an image onto another to change the order, sort by name or date, drag the gaps to make a column or row bigger, remove one with ×, or drop more files on it. Choose rounded corners, the background color (transparent too), the space between images and the margin around them, the size and PNG or JPEG.": "Sélectionnez des images dans le Finder et faites un clic droit › microTools › Créer une grille d’images… (sur iCloud Drive : Actions rapides) : elles sont disposées en une seule image : une grille, des rangées justifiées, des colonnes en mosaïque, une bande horizontale ou verticale, une image mise en avant à côté des autres, une planche contact avec le nom de chaque fichier et un titre, ou un collage de tirages inclinés. L’aperçu est l’image elle-même : faites glisser une image sur une autre pour changer l’ordre, triez par nom ou par date, faites glisser les espaces pour agrandir une colonne ou une rangée, retirez-en une avec × ou déposez d’autres fichiers dessus. Choisissez les coins arrondis, la couleur de fond (transparente aussi), l’espace entre les images et la marge autour, la taille et PNG ou JPEG."
+        },
+        "it": {
+          "Turn several images into one: a grid, justified rows, masonry or a strip.": "Più immagini in una: griglia, righe giustificate, mosaico o striscia.",
+          "Select images in Finder and right-click › microTools › Make Image Grid… (on iCloud Drive: Quick Actions), and they are laid out as one picture: a grid, justified rows, masonry columns, a horizontal or vertical strip, one featured image beside the rest, a contact sheet with each file’s name and a title, or a collage of turned prints. The preview is the picture itself: drag an image onto another to change the order, sort by name or date, drag the gaps to make a column or row bigger, remove one with ×, or drop more files on it. Choose rounded corners, the background color (transparent too), the space between images and the margin around them, the size and PNG or JPEG.": "Seleziona le immagini nel Finder e fai clic destro › microTools › Crea griglia di immagini… (su iCloud Drive: Azioni rapide): vengono disposte in un’unica immagine: una griglia, righe giustificate, colonne a mosaico, una striscia orizzontale o verticale, un’immagine in evidenza accanto alle altre, un provino con il nome di ogni file e un titolo, o un collage di stampe ruotate. L’anteprima è l’immagine stessa: trascina un’immagine su un’altra per cambiare l’ordine, ordina per nome o data, trascina gli spazi per allargare una colonna o una riga, togline una con × o trascinaci sopra altri file. Scegli angoli arrotondati, il colore di sfondo (anche trasparente), lo spazio tra le immagini e il margine intorno, la dimensione e PNG o JPEG."
+        },
+        "pt": {
+          "Turn several images into one: a grid, justified rows, masonry or a strip.": "Várias imagens numa só: grelha, linhas justificadas, mosaico ou faixa.",
+          "Select images in Finder and right-click › microTools › Make Image Grid… (on iCloud Drive: Quick Actions), and they are laid out as one picture: a grid, justified rows, masonry columns, a horizontal or vertical strip, one featured image beside the rest, a contact sheet with each file’s name and a title, or a collage of turned prints. The preview is the picture itself: drag an image onto another to change the order, sort by name or date, drag the gaps to make a column or row bigger, remove one with ×, or drop more files on it. Choose rounded corners, the background color (transparent too), the space between images and the margin around them, the size and PNG or JPEG.": "Selecione imagens no Finder e clique direito › microTools › Criar grelha de imagens… (no iCloud Drive: Ações rápidas), e ficam dispostas numa só imagem: uma grelha, linhas justificadas, colunas em mosaico, uma faixa horizontal ou vertical, uma imagem em destaque ao lado das outras, uma folha de contactos com o nome de cada ficheiro e um título, ou uma colagem de fotos rodadas. A pré-visualização é a própria imagem: arraste uma imagem para cima de outra para mudar a ordem, ordene por nome ou data, arraste os espaços para alargar uma coluna ou linha, remova uma com × ou largue mais ficheiros em cima. Escolha cantos arredondados, a cor de fundo (também transparente), o espaço entre imagens e a margem à volta, o tamanho e PNG ou JPEG."
+        }
+      },
+      "thumbnail": "thumbs/imageGrid.png"
+    },
+    {
+      "manifest": {
+        "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
+        "version": "1.03",
+        "title": "Image Link",
+        "sdk": 1,
+        "id": "imageLink",
+        "about": "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.",
+        "kind": "swift",
+        "principalClass": "ImageLink_1797790256.ImageLinkPlugin",
+        "minApp": "4.17",
+        "symbol": "icloud.and.arrow.up"
+      },
+      "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.03/imageLink.microplugin.zip",
+      "sha256": "14382212f0bb48aaee552837251139143216cd64a9a1e19882f9c72c25939b16",
+      "size": 215154,
       "strings": {
         "de": {
           "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Lädt ein Bild hoch und kopiert seinen Link – über das Kontextmenü des Finder, die Zwischenablage oder einen Kurzbefehl.",
-          "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Klicke im Finder mit der rechten Maustaste auf Bilder und wähle „Bild hochladen“, oder lade Kopiertes per Tastaturkurzbefehl hoch: Das Bild geht zu Catbox (ohne Konto) oder ImgBB (mit deinem kostenlosen Schlüssel) und sein Link wird kopiert, als Link, Markdown oder HTML. Die letzten Uploads bleiben im Menü, um den Link erneut zu kopieren oder sie zu öffnen."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Klicke im Finder mit der rechten Maustaste auf Bilder und wähle „Bild hochladen“, lege sie auf seinem Symbol in der Menüleiste ab, oder lade Kopiertes per Tastaturkurzbefehl hoch: Das Bild geht zu Catbox (ohne Konto) oder ImgBB (mit deinem kostenlosen Schlüssel) und sein Link wird kopiert, als Link, Markdown oder HTML. Die letzten Uploads bleiben im Menü, um den Link erneut zu kopieren oder sie zu öffnen."
         },
         "es": {
           "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Sube una imagen y copia su enlace, desde el clic derecho de Finder, el portapapeles o un atajo.",
-          "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Haz clic derecho en imágenes en Finder y elige Subir imagen, o sube lo que hayas copiado con un atajo de teclado: la imagen va a Catbox (sin cuenta) o a ImgBB (con tu clave gratuita) y se copia su enlace, como enlace, Markdown o HTML. Las últimas subidas quedan en el menú para copiar su enlace otra vez o abrirlas."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Haz clic derecho en imágenes en Finder y elige Subir imagen, suéltalas sobre su icono de la barra de menús, o sube lo que hayas copiado con un atajo de teclado: la imagen va a Catbox (sin cuenta) o a ImgBB (con tu clave gratuita) y se copia su enlace, como enlace, Markdown o HTML. Las últimas subidas quedan en el menú para copiar su enlace otra vez o abrirlas."
         },
         "fr": {
           "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Envoie une image et copie son lien, depuis le clic droit du Finder, le presse-papiers ou un raccourci.",
-          "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Faites un clic droit sur des images dans le Finder et choisissez Envoyer l’image, ou envoyez ce que vous avez copié avec un raccourci clavier : l’image part sur Catbox (sans compte) ou ImgBB (avec votre clé gratuite) et son lien est copié, en lien simple, Markdown ou HTML. Les derniers envois restent dans le menu pour recopier leur lien ou les ouvrir."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Faites un clic droit sur des images dans le Finder et choisissez Envoyer l’image, déposez-les sur son icône de la barre des menus, ou envoyez ce que vous avez copié avec un raccourci clavier : l’image part sur Catbox (sans compte) ou ImgBB (avec votre clé gratuite) et son lien est copié, en lien simple, Markdown ou HTML. Les derniers envois restent dans le menu pour recopier leur lien ou les ouvrir."
         },
         "it": {
           "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Carica un’immagine e ne copia il link, dal clic destro del Finder, dagli appunti o con una scorciatoia.",
-          "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Fai clic destro sulle immagini nel Finder e scegli Carica immagine, oppure carica ciò che hai copiato con una scorciatoia: l’immagine va su Catbox (senza account) o ImgBB (con la tua chiave gratuita) e il suo link viene copiato, come link, Markdown o HTML. Gli ultimi caricamenti restano nel menu per copiarne di nuovo il link o aprirli."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Fai clic destro sulle immagini nel Finder e scegli Carica immagine, trascinale sulla sua icona nella barra dei menu, oppure carica ciò che hai copiato con una scorciatoia: l’immagine va su Catbox (senza account) o ImgBB (con la tua chiave gratuita) e il suo link viene copiato, come link, Markdown o HTML. Gli ultimi caricamenti restano nel menu per copiarne di nuovo il link o aprirli."
         },
         "pt": {
           "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Envia uma imagem e copia o link, a partir do clique direito do Finder, da área de transferência ou de um atalho.",
-          "Right-click images in Finder and choose Upload Image, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Clique com o botão direito em imagens no Finder e escolha Enviar imagem, ou envie o que copiou com um atalho de teclado: a imagem vai para o Catbox (sem conta) ou o ImgBB (com a sua chave gratuita) e o link é copiado, como link, Markdown ou HTML. Os últimos envios ficam no menu para copiar o link de novo ou abri-los."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Clique com o botão direito em imagens no Finder e escolha Enviar imagem, largue-as sobre o seu ícone na barra de menus, ou envie o que copiou com um atalho de teclado: a imagem vai para o Catbox (sem conta) ou o ImgBB (com a sua chave gratuita) e o link é copiado, como link, Markdown ou HTML. Os últimos envios ficam no menu para copiar o link de novo ou abri-los."
         }
       },
       "thumbnail": "thumbs/imageLink.png"
     },
     {
       "manifest": {
-        "title": "keepAwake",
-        "symbol": "cup.and.saucer",
-        "kind": "swift",
-        "principalClass": "KeepAwake_1797716131.KeepAwakePlugin",
-        "about": "Keeps your Mac from sleeping for 15 minutes, an hour, a few hours or until you turn it off, from the menu bar or with a shortcut; the icon shows the time left. Rules keep it awake by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, it runs on battery or an external display is connected. Optionally keeps the display on too, and lets the Mac sleep when the battery runs low.",
-        "version": "1.0",
+        "version": "1.01",
         "id": "keepAwake",
+        "kind": "swift",
+        "title": "Keep Awake",
+        "symbol": "cup.and.saucer",
         "minApp": "3.1",
+        "principalClass": "KeepAwake_1797790256.KeepAwakePlugin",
         "sdk": 1,
+        "about": "Keeps your Mac from sleeping for 15 minutes, an hour, a few hours or until you turn it off, from the menu bar or with a shortcut; the icon shows the time left. Rules keep it awake by themselves while an app is open or in front, a web page is open, the camera or microphone is in use, it runs on battery or an external display is connected. Optionally keeps the display on too, and lets the Mac sleep when the battery runs low.",
         "summary": "Keeps your Mac awake for a while, until you turn it off, or while a rule holds."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/keepAwake-1.0/keepAwake.microplugin.zip",
-      "sha256": "e1d13539160b4b0fbfd304e8c372f7d6c7e7afddac12a39134a99f0c8dd52f9e",
-      "size": 83447,
+      "url": "https://github.com/microbians/microtools/releases/download/keepAwake-1.01/keepAwake.microplugin.zip",
+      "sha256": "eb26f070265f9b62ba275aa9aa2e3f21a5fc2ed4718878e1ba7efc7b4289cc99",
+      "size": 177730,
       "strings": {
         "de": {
           "Keeps your Mac awake for a while, until you turn it off, or while a rule holds.": "Hält deinen Mac eine Weile wach, bis du es ausschaltest, oder solange eine Regel gilt.",
@@ -527,20 +567,20 @@
     },
     {
       "manifest": {
-        "id": "libraryMove",
-        "kind": "swift",
-        "sdk": 1,
-        "summary": "Moves big libraries to an external drive, safely.",
-        "minApp": "4.12",
-        "title": "libraryMove",
-        "version": "1.0",
         "symbol": "externaldrive.badge.plus",
+        "summary": "Moves big libraries to an external drive, safely.",
+        "title": "Library Move",
         "about": "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.",
-        "principalClass": "LibraryMove_1797716131.LibraryMovePlugin"
+        "principalClass": "LibraryMove_1797790256.LibraryMovePlugin",
+        "id": "libraryMove",
+        "minApp": "4.12",
+        "version": "1.01",
+        "kind": "swift",
+        "sdk": 1
       },
-      "url": "https://github.com/microbians/microtools/releases/download/libraryMove-1.0/libraryMove.microplugin.zip",
-      "sha256": "a34cf8eda235bd2477521e72916b86f58a87ccfe07ce233edec927ed134bbeb2",
-      "size": 252289,
+      "url": "https://github.com/microbians/microtools/releases/download/libraryMove-1.01/libraryMove.microplugin.zip",
+      "sha256": "ed5849c7a5d769668853abeb5d5e2ff21cebfd03a2551ab1640c037f8283405e",
+      "size": 252943,
       "strings": {
         "de": {
           "Moves your Photos library, your Music folder, the GarageBand and Logic sound library and the sample libraries of your audio plug-ins to an external drive, one step at a time: it checks the drive and the space, copies, compares every file with the original, and only then points the app to the copy. The original stays until you say the app works with the copy; then it goes to the Trash. Each move can be undone.": "Zieht deine Fotos-Mediathek, deinen Musikordner, die Soundbibliothek von GarageBand und Logic und die Sample-Bibliotheken deiner Audio-Plug-ins Schritt für Schritt auf ein externes Laufwerk um: Es prüft Laufwerk und Platz, kopiert, vergleicht jede Datei mit dem Original und lässt erst dann die App die Kopie nutzen. Das Original bleibt, bis du bestätigst, dass die App mit der Kopie funktioniert; dann kommt es in den Papierkorb. Jeder Umzug lässt sich widerrufen.",
@@ -567,39 +607,39 @@
     },
     {
       "manifest": {
-        "principalClass": "MacClean_1797716131.MacCleanPlugin",
         "symbol": "bubbles.and.sparkles",
+        "version": "1.01",
+        "kind": "swift",
         "summary": "Frees the space builds, caches, old versions and agents’ worktrees take.",
-        "sdk": 1,
+        "principalClass": "MacClean_1797790256.MacCleanPlugin",
         "about": "Scans the places dev tools fill (build output, dependencies, package caches, Xcode’s DerivedData and simulators’ files, old toolchain versions, AI tools’ caches) and the worktrees coding agents leave behind. What nothing is using is ticked; what is in use, running or needs a look is not. Everything goes to the Trash; a worktree’s uncommitted work is stashed, its detached commits kept on a branch and its .env files copied first. Rules from poo by Mo Rajabi (MIT).",
-        "title": "macClean",
-        "minApp": "4.13",
+        "sdk": 1,
+        "title": "Mac Clean",
         "id": "macClean",
-        "version": "1.0",
-        "kind": "swift"
+        "minApp": "4.13"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/macClean-1.0/macClean.microplugin.zip",
-      "sha256": "8c739b834a1cf833123e080824d9a8d7cd1baa96a5c7c566e42be4d298d09c65",
-      "size": 440922,
+      "url": "https://github.com/microbians/microtools/releases/download/macClean-1.01/macClean.microplugin.zip",
+      "sha256": "0349128e7b47ae19cef69d6db7ca571910ec0c6ff7e4256b6042d65b0325e5dd",
+      "size": 441408,
       "strings": {},
       "thumbnail": "thumbs/macClean.png"
     },
     {
       "manifest": {
-        "kind": "swift",
+        "title": "Mac Tweaks",
         "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
-        "principalClass": "MacTweaks_1797716131.MacTweaksPlugin",
+        "principalClass": "MacTweaks_1797790256.MacTweaksPlugin",
+        "sdk": 1,
         "id": "macTweaks",
-        "summary": "The Mac’s hidden settings and repairs, without Terminal.",
-        "version": "1.2",
-        "title": "macTweaks",
+        "version": "1.21",
         "minApp": "4.12",
+        "kind": "swift",
         "symbol": "wrench.and.screwdriver",
-        "sdk": 1
+        "summary": "The Mac’s hidden settings and repairs, without Terminal."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.2/macTweaks.microplugin.zip",
-      "sha256": "b3d54bb3f03e7528f4c8eab00432602de50573900d077899ea0da9d696a92073",
-      "size": 325577,
+      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.21/macTweaks.microplugin.zip",
+      "sha256": "b0f7d7a3bbd3ad28345ec3dd28086fe4028d9e5d5a143edfef19a77c60162e37",
+      "size": 326254,
       "strings": {
         "de": {
           "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.": "Schalter für die Einstellungen, die macOS versteckt (unsichtbare Dateien, keine .DS_Store auf anderen Laufwerken, Rückschritttaste geht in Safari zurück, Emoji mit „:“, Apps aus beliebiger Quelle), und Tasten für die üblichen Reparaturen (Übersicht, Symbole, „Öffnen mit“, Spotlight, Rechte des Benutzerordners), lokale Time Machine-Schnappschüsse und Apps (Quarantäne entfernen, weitere Kopie öffnen, Einstellungen mit Sicherung zurücksetzen). Jeder sagt, was er ändert und wie man es rückgängig macht, zeigt die genauen Befehle vor dem Ausführen und fragt nur nach dem Passwort, wenn macOS es braucht.",
@@ -626,20 +666,20 @@
     },
     {
       "manifest": {
-        "summary": "Video, MP3 or images from the page in your browser.",
-        "sdk": 1,
         "about": "Downloads the video, its audio as a tagged MP3, or the images you pick from the front tab in Safari, Chrome, Edge, Brave or Arc, from the menu bar or a shortcut. While a song is active in Music or Spotify, finds it on YouTube without the browser and adds its MP3 to Music. Video from YouTube, Vimeo, Instagram and over a thousand other sites, up to the best quality, with subtitles. MP3s get a square cover and the song’s title, artist and album. Choose a folder and an order for each kind. Uses the free yt-dlp and ffmpeg, downloaded for you the first time.",
-        "version": "1.05",
-        "kind": "swift",
         "symbol": "arrow.down.circle",
-        "principalClass": "MediaGrab_1797716131.MediaGrabPlugin",
+        "kind": "swift",
+        "title": "Media Grab",
         "minApp": "4.15",
-        "title": "mediaGrab",
-        "id": "mediaGrab"
+        "sdk": 1,
+        "id": "mediaGrab",
+        "summary": "Video, MP3 or images from the page in your browser.",
+        "principalClass": "MediaGrab_1797790256.MediaGrabPlugin",
+        "version": "1.06"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/mediaGrab-1.05/mediaGrab.microplugin.zip",
-      "sha256": "bef605abe221c69d173ef5a5eaf66edbab18f4ec3aa938ef86d528eafeb6e36a",
-      "size": 461747,
+      "url": "https://github.com/microbians/microtools/releases/download/mediaGrab-1.06/mediaGrab.microplugin.zip",
+      "sha256": "832ddcf56804ce8b21e692ea0967d6095f4f6de946c8c70bd18faefe1551947e",
+      "size": 535716,
       "strings": {
         "de": {
           "Video, MP3 or images from the page in your browser.": "Video, MP3 oder Bilder der Seite in deinem Browser."
@@ -661,20 +701,20 @@
     },
     {
       "manifest": {
-        "title": "midiLink",
+        "about": "Finds your Bluetooth MIDI instruments and connects or disconnects them from the menu bar, with your own names and icons. Remembered ones connect again by themselves when they are switched on, with a notice. Routes send the MIDI of one port to another: a Bluetooth keyboard to a USB synth or to an app. Hide the ones you don’t want in the menu.",
+        "title": "MIDI Link",
+        "principalClass": "MidiLink_1797790256.MidiLinkPlugin",
         "summary": "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.",
-        "principalClass": "MidiLink_1797716131.MidiLinkPlugin",
-        "minApp": "3.0",
-        "kind": "swift",
-        "id": "midiLink",
-        "version": "1.03",
         "symbol": "pianokeys",
+        "kind": "swift",
+        "minApp": "3.0",
         "sdk": 1,
-        "about": "Finds your Bluetooth MIDI instruments and connects or disconnects them from the menu bar, with your own names and icons. Remembered ones connect again by themselves when they are switched on, with a notice. Routes send the MIDI of one port to another: a Bluetooth keyboard to a USB synth or to an app. Hide the ones you don’t want in the menu."
+        "id": "midiLink",
+        "version": "1.04"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/midiLink-1.03/midiLink.microplugin.zip",
-      "sha256": "4fae0a3c5d120c80352d83211d6f7019b2291fc93e22377bf86b6bded0e42661",
-      "size": 260768,
+      "url": "https://github.com/microbians/microtools/releases/download/midiLink-1.04/midiLink.microplugin.zip",
+      "sha256": "48d67e77450e02c9cfe99dc891ab1041b664e260fa8040a1ff7744fff672244a",
+      "size": 261532,
       "strings": {
         "de": {
           "Bluetooth MIDI devices from the menu bar, and MIDI from one to another.": "Bluetooth-MIDI-Geräte in der Menüleiste, und MIDI von einem zum anderen.",
@@ -701,39 +741,39 @@
     },
     {
       "manifest": {
-        "title": "openPorts",
-        "about": "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.",
-        "kind": "swift",
-        "sdk": 1,
-        "id": "openPorts",
+        "title": "Open Ports",
         "symbol": "server.rack",
+        "id": "openPorts",
+        "about": "Open Ports shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.",
+        "principalClass": "OpenPorts_1797790256.OpenPortsPlugin",
+        "kind": "swift",
+        "version": "1.01",
         "summary": "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.",
-        "principalClass": "OpenPorts_1797716131.OpenPortsPlugin",
-        "version": "1.0",
+        "sdk": 1,
         "minApp": "3.4"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/openPorts-1.0/openPorts.microplugin.zip",
-      "sha256": "33402c9cba170fefd596ae16d353629f62503b71bdb920fadb5fe92cc4d67332",
-      "size": 164100,
+      "url": "https://github.com/microbians/microtools/releases/download/openPorts-1.01/openPorts.microplugin.zip",
+      "sha256": "2db0251b6dec83739f6a4d03cee9cd05b8929946108f2ac2aee11ef263380f95",
+      "size": 165740,
       "strings": {
         "de": {
-          "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "openPorts zeigt in der Menüleiste jeden Entwicklungsserver, jede Datenbank und jeden Proxy, der auf deinem Mac läuft: sein Projekt (das Git-Repository oder der Ordner, aus dem er gestartet wurde), Ports, Branch, Prozess und wie lange er schon läuft. Öffne jeden Port im Browser, zeige seinen Ordner im Finder, kopiere seine URL oder beende einen oder alle.",
+          "Open Ports shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "Open Ports zeigt in der Menüleiste jeden Entwicklungsserver, jede Datenbank und jeden Proxy, der auf deinem Mac läuft: sein Projekt (das Git-Repository oder der Ordner, aus dem er gestartet wurde), Ports, Branch, Prozess und wie lange er schon läuft. Öffne jeden Port im Browser, zeige seinen Ordner im Finder, kopiere seine URL oder beende einen oder alle.",
           "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.": "Listet die Server auf deinem Mac mit Ports, Projekt und Laufzeit auf und beendet sie."
         },
         "es": {
-          "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "openPorts muestra en la barra de menús cada servidor de desarrollo, base de datos y proxy que corre en tu Mac: su proyecto (el repositorio Git o la carpeta desde la que se lanzó), puertos, rama, proceso y cuánto lleva en marcha. Abre cada puerto en el navegador, muestra su carpeta en el Finder, copia su URL, o detén uno o todos.",
+          "Open Ports shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "Open Ports muestra en la barra de menús cada servidor de desarrollo, base de datos y proxy que corre en tu Mac: su proyecto (el repositorio Git o la carpeta desde la que se lanzó), puertos, rama, proceso y cuánto lleva en marcha. Abre cada puerto en el navegador, muestra su carpeta en el Finder, copia su URL, o detén uno o todos.",
           "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.": "Lista los servidores que corren en tu Mac, con sus puertos, proyecto y tiempo activo, y los detiene."
         },
         "fr": {
-          "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "openPorts affiche dans la barre des menus chaque serveur de développement, base de données et proxy qui tourne sur votre Mac : son projet (le dépôt Git ou le dossier d’où il a été lancé), ses ports, sa branche, son processus et depuis combien de temps il tourne. Ouvrez chaque port dans le navigateur, affichez son dossier dans le Finder, copiez son URL, ou arrêtez-en un ou tous.",
+          "Open Ports shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "Open Ports affiche dans la barre des menus chaque serveur de développement, base de données et proxy qui tourne sur votre Mac : son projet (le dépôt Git ou le dossier d’où il a été lancé), ses ports, sa branche, son processus et depuis combien de temps il tourne. Ouvrez chaque port dans le navigateur, affichez son dossier dans le Finder, copiez son URL, ou arrêtez-en un ou tous.",
           "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.": "Liste les serveurs qui tournent sur votre Mac, avec leurs ports, projet et durée, et les arrête."
         },
         "it": {
-          "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "openPorts mostra nella barra dei menu ogni server di sviluppo, database e proxy attivo sul tuo Mac: il progetto (il repository Git o la cartella da cui è stato avviato), le porte, il branch, il processo e da quanto è attivo. Apri ogni porta nel browser, mostra la sua cartella nel Finder, copia il suo URL, o fermane uno o tutti.",
+          "Open Ports shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "Open Ports mostra nella barra dei menu ogni server di sviluppo, database e proxy attivo sul tuo Mac: il progetto (il repository Git o la cartella da cui è stato avviato), le porte, il branch, il processo e da quanto è attivo. Apri ogni porta nel browser, mostra la sua cartella nel Finder, copia il suo URL, o fermane uno o tutti.",
           "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.": "Elenca i server attivi sul tuo Mac, con porte, progetto e tempo di attività, e li ferma."
         },
         "pt": {
-          "openPorts shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "openPorts mostra na barra de menus cada servidor de desenvolvimento, banco de dados e proxy em execução no seu Mac: o projeto (o repositório Git ou a pasta de onde foi iniciado), portas, branch, processo e há quanto tempo está rodando. Abra cada porta no navegador, mostre a pasta no Finder, copie a URL, ou encerre um ou todos.",
+          "Open Ports shows every dev server, database and proxy running on your Mac in the menu bar: its project (the Git repository or folder it was started from), ports, branch, process and how long it has been running. Open each port in the browser, show its folder in the Finder, copy its URL, or stop one or all of them.": "Open Ports mostra na barra de menus cada servidor de desenvolvimento, banco de dados e proxy em execução no seu Mac: o projeto (o repositório Git ou a pasta de onde foi iniciado), portas, branch, processo e há quanto tempo está rodando. Abra cada porta no navegador, mostre a pasta no Finder, copie a URL, ou encerre um ou todos.",
           "Lists the servers running on your Mac, with their ports, project and uptime, and stops them.": "Lista os servidores em execução no seu Mac, com portas, projeto e tempo ativo, e os encerra."
         }
       },
@@ -741,20 +781,20 @@
     },
     {
       "manifest": {
-        "id": "rightClick",
-        "summary": "More tools in Finder’s right-click menu",
-        "title": "rightClick",
-        "about": "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.",
-        "kind": "swift",
-        "version": "1.06",
-        "minApp": "4.15",
+        "version": "1.07",
+        "minApp": "4.17",
         "sdk": 1,
-        "principalClass": "RightClick_1797716131.RightClickPlugin",
-        "symbol": "cursorarrow.click.2"
+        "principalClass": "RightClick_1797790404.RightClickPlugin",
+        "id": "rightClick",
+        "symbol": "cursorarrow.click.2",
+        "kind": "swift",
+        "about": "17 everyday tools in the right-click menu (Services), in Finder, on iCloud Drive files and in every other app: Copy Path, Copy Name, Copy Path with ~, Copy Path for Terminal, Copy as file:// URL, Copy Contents, Copy SHA-256, New Text File, Open in Terminal, Make Symbolic Link, Remove Quarantine, Hide/Unhide, Remove Photo Metadata, Add to Music in Reverse Order, Show/Hide Hidden Files, Clean ZIP, Back Up/Restore Folder Icon. Switch tools on or off and star your favorites to the top level.",
+        "summary": "More tools in Finder’s right-click menu",
+        "title": "Right Click"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/rightClick-1.06/rightClick.microplugin.zip",
-      "sha256": "8dbab79c409899abbb21da687ece117538776b921f095bf8defb333aea499cb3",
-      "size": 202048,
+      "url": "https://github.com/microbians/microtools/releases/download/rightClick-1.07/rightClick.microplugin.zip",
+      "sha256": "42ef4651f9e8d5f3c1aa1476e31cc0cb3fbc492c71c6b154324e28dd423aa840",
+      "size": 202611,
       "strings": {
         "de": {
           "More tools in Finder’s right-click menu": "Mehr Werkzeuge im Kontextmenü des Finder",
@@ -781,20 +821,20 @@
     },
     {
       "manifest": {
-        "title": "shotGrab",
         "about": "Select an area of the screen and its text is copied, recognized on your Mac: from images, videos, PDFs, apps that don’t let you select it. QR codes and barcodes copy what they hold, and their links can open by themselves. And each new screenshot gets a name that says what it shows: Apple Intelligence reads it on your Mac — its text, what the picture is, the app in front — and replaces “Screenshot” and the date with a few words in your language (keep the date if you like). Copy recent captures again, and show or undo recent renames, from the menu. Identify Image tells you in a few words what the area you select shows, and copies it.",
-        "id": "shotGrab",
-        "symbol": "lucide:scan-eye",
-        "minApp": "3.4",
+        "version": "1.02",
         "kind": "swift",
-        "version": "1.01",
-        "summary": "Copy the text of any part of the screen, read QR codes, identify what an image shows, and give new screenshots a name that says what they show.",
+        "symbol": "lucide:scan-eye",
         "sdk": 1,
-        "principalClass": "ShotGrab_1797716131.ShotGrabPlugin"
+        "id": "shotGrab",
+        "principalClass": "ShotGrab_1797790256.ShotGrabPlugin",
+        "minApp": "3.4",
+        "title": "Shot Grab",
+        "summary": "Copy the text of any part of the screen, read QR codes, identify what an image shows, and give new screenshots a name that says what they show."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/shotGrab-1.01/shotGrab.microplugin.zip",
-      "sha256": "1984a82f4723a33f50cc26b667e847ea63a0bc73dbd3aad7425e6a5d3e1f99f8",
-      "size": 216424,
+      "url": "https://github.com/microbians/microtools/releases/download/shotGrab-1.02/shotGrab.microplugin.zip",
+      "sha256": "ad6ea69bb25019aaf72143a9bda53f2b6d9b39a2fe22e6611b7be006b905aa29",
+      "size": 767976,
       "strings": {
         "de": {
           "Copy the text of any part of the screen, read QR codes, identify what an image shows, and give new screenshots a name that says what they show.": "Kopiert den Text aus jedem Bereich des Bildschirms, liest QR-Codes, erkennt, was ein Bild zeigt, und gibt neuen Bildschirmfotos einen Namen, der sagt, was sie zeigen.",
@@ -821,39 +861,39 @@
     },
     {
       "manifest": {
-        "sdk": 1,
-        "principalClass": "SmoothScroll_1797716131.SmoothScrollPlugin",
+        "version": "1.02",
         "minApp": "3.4",
-        "id": "smoothScroll",
+        "title": "Smooth Scroll",
         "symbol": "computermouse",
-        "version": "1.01",
-        "kind": "swift",
         "summary": "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.",
-        "about": "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.",
-        "title": "smoothScroll"
+        "sdk": 1,
+        "about": "Smooth Scroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.",
+        "principalClass": "SmoothScroll_1797790256.SmoothScrollPlugin",
+        "id": "smoothScroll",
+        "kind": "swift"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/smoothScroll-1.01/smoothScroll.microplugin.zip",
-      "sha256": "4d7780eebf94fb26f5d7faeab68d4a2f4393416d8cd1646c3d55281b1db4024c",
-      "size": 166147,
+      "url": "https://github.com/microbians/microtools/releases/download/smoothScroll-1.02/smoothScroll.microplugin.zip",
+      "sha256": "354be77ace395b5144c9547041692337b9c47ba6e711cc3cdd97fbf29dbe7a44",
+      "size": 167470,
       "strings": {
         "de": {
-          "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "smoothScroll macht aus jeder Raste des Mausrads ein weiches Gleiten wie auf einem Trackpad und lässt das Rad in die andere Richtung scrollen, ohne das Trackpad zu ändern. Halte eine Taste, um schneller, seitwärts oder ohne Glättung zu scrollen; wähle Weite, Beschleunigung und Dauer, und lass die Apps deiner Wahl, wie sie sind.",
+          "Smooth Scroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "Smooth Scroll macht aus jeder Raste des Mausrads ein weiches Gleiten wie auf einem Trackpad und lässt das Rad in die andere Richtung scrollen, ohne das Trackpad zu ändern. Halte eine Taste, um schneller, seitwärts oder ohne Glättung zu scrollen; wähle Weite, Beschleunigung und Dauer, und lass die Apps deiner Wahl, wie sie sind.",
           "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.": "Weiches Scrollen wie mit dem Trackpad für Mäuse, deren Rad springt – in seiner eigenen Richtung."
         },
         "es": {
-          "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "smoothScroll convierte cada paso de la rueda del ratón en un deslizamiento suave, como un trackpad, y permite que la rueda vaya en la dirección contraria sin cambiar el trackpad. Mantén una tecla para ir más rápido, en horizontal o sin suavizado; elige cuánto avanza, cuánto acelera y cuánto dura, y deja como están las apps que elijas.",
+          "Smooth Scroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "Smooth Scroll convierte cada paso de la rueda del ratón en un deslizamiento suave, como un trackpad, y permite que la rueda vaya en la dirección contraria sin cambiar el trackpad. Mantén una tecla para ir más rápido, en horizontal o sin suavizado; elige cuánto avanza, cuánto acelera y cuánto dura, y deja como están las apps que elijas.",
           "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.": "Scroll suave como un trackpad para ratones cuya rueda va a saltos, con su propia dirección."
         },
         "fr": {
-          "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "smoothScroll transforme chaque cran de la molette en un glissement fluide, comme un trackpad, et permet à la molette de défiler dans l’autre sens sans changer le trackpad. Maintenez une touche pour défiler plus vite, horizontalement ou sans lissage ; réglez la distance, l’accélération et la durée, et laissez telles quelles les apps de votre choix.",
+          "Smooth Scroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "Smooth Scroll transforme chaque cran de la molette en un glissement fluide, comme un trackpad, et permet à la molette de défiler dans l’autre sens sans changer le trackpad. Maintenez une touche pour défiler plus vite, horizontalement ou sans lissage ; réglez la distance, l’accélération et la durée, et laissez telles quelles les apps de votre choix.",
           "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.": "Défilement fluide comme un trackpad pour les souris dont la molette avance par crans, dans son propre sens."
         },
         "it": {
-          "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "smoothScroll trasforma ogni scatto della rotella in uno scorrimento fluido, come un trackpad, e permette alla rotella di scorrere al contrario senza cambiare il trackpad. Tieni premuto un tasto per scorrere più veloce, in orizzontale o senza fluidità; scegli distanza, accelerazione e durata, e lascia com’è nelle app che scegli.",
+          "Smooth Scroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "Smooth Scroll trasforma ogni scatto della rotella in uno scorrimento fluido, come un trackpad, e permette alla rotella di scorrere al contrario senza cambiare il trackpad. Tieni premuto un tasto per scorrere più veloce, in orizzontale o senza fluidità; scegli distanza, accelerazione e durata, e lascia com’è nelle app che scegli.",
           "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.": "Scorrimento fluido come un trackpad per i mouse con la rotella a scatti, nella sua direzione."
         },
         "pt": {
-          "smoothScroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "smoothScroll transforma cada passo da roda do mouse num deslizar suave, como um trackpad, e deixa a roda rolar ao contrário sem mudar o trackpad. Segure uma tecla para rolar mais rápido, na horizontal ou sem suavização; escolha distância, aceleração e duração, e deixe como estão as apps que escolher.",
+          "Smooth Scroll turns each notch of a mouse wheel into a smooth glide, like a trackpad, and lets the wheel scroll the other way without changing the trackpad. Hold a key to scroll faster, sideways or without smoothing; choose how far, how quick and how long it glides, and leave the apps you choose as they are.": "Smooth Scroll transforma cada passo da roda do mouse num deslizar suave, como um trackpad, e deixa a roda rolar ao contrário sem mudar o trackpad. Segure uma tecla para rolar mais rápido, na horizontal ou sem suavização; escolha distância, aceleração e duração, e deixe como estão as apps que escolher.",
           "Trackpad-smooth scrolling for mice whose wheel jumps, in its own direction.": "Rolagem suave como num trackpad para ratos cuja roda avança aos saltos, na sua própria direção."
         }
       },
@@ -861,20 +901,20 @@
     },
     {
       "manifest": {
-        "about": "songCard shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
-        "kind": "swift",
-        "principalClass": "SongCard_1797716131.SongCardPlugin",
-        "summary": "The song playing, with its cover, controls and lyrics.",
         "minApp": "4.06",
-        "sdk": 1,
-        "version": "1.24",
-        "title": "songCard",
+        "kind": "swift",
+        "title": "Song Card",
         "id": "songCard",
-        "symbol": "music.note"
+        "symbol": "music.note",
+        "summary": "The song playing, with its cover, controls and lyrics.",
+        "about": "Song Card shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
+        "principalClass": "SongCard_1797790256.SongCardPlugin",
+        "version": "1.25",
+        "sdk": 1
       },
-      "url": "https://github.com/microbians/microtools/releases/download/songCard-1.24/songCard.microplugin.zip",
-      "sha256": "5d87be671e15e7b1727a8407f88053c768bdf251828ffc61be3212b07d663588",
-      "size": 641992,
+      "url": "https://github.com/microbians/microtools/releases/download/songCard-1.25/songCard.microplugin.zip",
+      "sha256": "f3a5b5be02eadaa67a846f7e1e00feeb935ea4a0a26e9ee9d7dc07f8e667a1e4",
+      "size": 642571,
       "strings": {
         "de": {
           "The song playing, with its cover, controls and lyrics.": "Der laufende Titel mit Cover, Tasten und Songtext."
@@ -896,80 +936,80 @@
     },
     {
       "manifest": {
-        "sdk": 1,
-        "summary": "Snippets, emoji and GIFs typed in any app.",
-        "about": "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.",
-        "kind": "swift",
-        "principalClass": "TypeDrop_1797716131.TypeDropPlugin",
-        "title": "typeDrop",
         "id": "typeDrop",
+        "sdk": 1,
+        "kind": "swift",
+        "principalClass": "TypeDrop_1797790256.TypeDropPlugin",
         "minApp": "3.4",
-        "version": "1.03",
-        "symbol": "character.cursor.ibeam"
+        "summary": "Snippets, emoji and GIFs typed in any app.",
+        "symbol": "character.cursor.ibeam",
+        "version": "1.04",
+        "about": "Type an abbreviation in any app and Type Drop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.",
+        "title": "Type Drop"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/typeDrop-1.03/typeDrop.microplugin.zip",
-      "sha256": "c06525b720d4f4ac8e78a98de6364fc052a0bbcf48b41dec0e42a0f9587dab92",
-      "size": 383720,
+      "url": "https://github.com/microbians/microtools/releases/download/typeDrop-1.04/typeDrop.microplugin.zip",
+      "sha256": "9c41393390e9db60d9d0e7663205f51c8f6cfbc85961691ff87154959c5a1fc6",
+      "size": 384528,
       "strings": {
         "de": {
           "Snippets, emoji and GIFs typed in any app.": "Textbausteine, Emoji und GIFs in jeder App.",
-          "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Tippe in jeder App ein Kürzel, und typeDrop ersetzt es durch seinen Text: Signaturen, Adressen, Antworten, mit dem heutigen Datum, der Uhrzeit, der Zwischenablage und der Stelle, an der der Cursor bleibt. Tippe einen Doppelpunkt und einen Namen wie :heart, um unter dem Cursor ein Emoji auszuwählen – auf Englisch oder in deiner Sprache. Tippe :gif, drücke einen Kurzbefehl oder nutze das Menü, um GIFs und Sticker von KLIPY zu suchen und einzufügen, mit deinen letzten und Favoriten griffbereit. Wähle Apps, in denen nichts ersetzt wird; Passwortfelder werden nie gelesen."
+          "Type an abbreviation in any app and Type Drop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Tippe in jeder App ein Kürzel, und Type Drop ersetzt es durch seinen Text: Signaturen, Adressen, Antworten, mit dem heutigen Datum, der Uhrzeit, der Zwischenablage und der Stelle, an der der Cursor bleibt. Tippe einen Doppelpunkt und einen Namen wie :heart, um unter dem Cursor ein Emoji auszuwählen – auf Englisch oder in deiner Sprache. Tippe :gif, drücke einen Kurzbefehl oder nutze das Menü, um GIFs und Sticker von KLIPY zu suchen und einzufügen, mit deinen letzten und Favoriten griffbereit. Wähle Apps, in denen nichts ersetzt wird; Passwortfelder werden nie gelesen."
         },
         "es": {
           "Snippets, emoji and GIFs typed in any app.": "Snippets, emojis y GIFs escritos en cualquier app.",
-          "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Escribe una abreviatura en cualquier app y typeDrop la sustituye por su texto: firmas, direcciones, respuestas, con la fecha de hoy, la hora, el portapapeles y dónde se queda el cursor. Escribe dos puntos y un nombre, como :heart, para elegir un emoji debajo del cursor, en inglés o en tu idioma. Escribe :gif, pulsa un atajo o usa el menú para buscar GIF y stickers de KLIPY y pegar uno, con los recientes y favoritos a mano. Elige apps donde no se expanda nada; los campos de contraseña nunca se leen."
+          "Type an abbreviation in any app and Type Drop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Escribe una abreviatura en cualquier app y Type Drop la sustituye por su texto: firmas, direcciones, respuestas, con la fecha de hoy, la hora, el portapapeles y dónde se queda el cursor. Escribe dos puntos y un nombre, como :heart, para elegir un emoji debajo del cursor, en inglés o en tu idioma. Escribe :gif, pulsa un atajo o usa el menú para buscar GIF y stickers de KLIPY y pegar uno, con los recientes y favoritos a mano. Elige apps donde no se expanda nada; los campos de contraseña nunca se leen."
         },
         "fr": {
           "Snippets, emoji and GIFs typed in any app.": "Extraits, emoji et GIF dans n’importe quelle app.",
-          "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Tapez une abréviation dans n’importe quelle app et typeDrop la remplace par son texte : signatures, adresses, réponses, avec la date du jour, l’heure, le presse-papiers et l’endroit où reste le curseur. Tapez deux-points et un nom, comme :heart, pour choisir un emoji sous le curseur, en anglais ou dans votre langue. Tapez :gif, utilisez un raccourci ou le menu pour chercher des GIF et des stickers KLIPY et en coller un, avec vos récents et favoris à portée de main. Choisissez les apps où rien n’est développé ; les champs de mot de passe ne sont jamais lus."
+          "Type an abbreviation in any app and Type Drop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Tapez une abréviation dans n’importe quelle app et Type Drop la remplace par son texte : signatures, adresses, réponses, avec la date du jour, l’heure, le presse-papiers et l’endroit où reste le curseur. Tapez deux-points et un nom, comme :heart, pour choisir un emoji sous le curseur, en anglais ou dans votre langue. Tapez :gif, utilisez un raccourci ou le menu pour chercher des GIF et des stickers KLIPY et en coller un, avec vos récents et favoris à portée de main. Choisissez les apps où rien n’est développé ; les champs de mot de passe ne sont jamais lus."
         },
         "it": {
           "Snippets, emoji and GIFs typed in any app.": "Snippet, emoji e GIF in qualsiasi app.",
-          "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Digita un’abbreviazione in qualsiasi app e typeDrop la sostituisce con il suo testo: firme, indirizzi, risposte, con la data di oggi, l’ora, gli appunti e il punto in cui resta il cursore. Digita due punti e un nome, come :heart, per scegliere un’emoji sotto il cursore, in inglese o nella tua lingua. Digita :gif, premi una scorciatoia o usa il menu per cercare GIF e sticker di KLIPY e incollarne uno, con i recenti e i preferiti a portata di mano. Scegli le app in cui non si espande nulla; i campi password non vengono mai letti."
+          "Type an abbreviation in any app and Type Drop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Digita un’abbreviazione in qualsiasi app e Type Drop la sostituisce con il suo testo: firme, indirizzi, risposte, con la data di oggi, l’ora, gli appunti e il punto in cui resta il cursore. Digita due punti e un nome, come :heart, per scegliere un’emoji sotto il cursore, in inglese o nella tua lingua. Digita :gif, premi una scorciatoia o usa il menu per cercare GIF e sticker di KLIPY e incollarne uno, con i recenti e i preferiti a portata di mano. Scegli le app in cui non si espande nulla; i campi password non vengono mai letti."
         },
         "pt": {
           "Snippets, emoji and GIFs typed in any app.": "Snippets, emojis e GIFs em qualquer app.",
-          "Type an abbreviation in any app and typeDrop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Escreva uma abreviatura em qualquer app e o typeDrop substitui-a pelo seu texto: assinaturas, moradas, respostas, com a data de hoje, a hora, a área de transferência e o lugar onde fica o cursor. Escreva dois pontos e um nome, como :heart, para escolher um emoji por baixo do cursor, em inglês ou na sua língua. Escreva :gif, use um atalho ou o menu para procurar GIF e autocolantes do KLIPY e colar um, com os recentes e favoritos à mão. Escolha apps onde nada é expandido; os campos de palavra-passe nunca são lidos."
+          "Type an abbreviation in any app and Type Drop replaces it with its text: signatures, addresses, replies, with today's date, the time, the clipboard and where the cursor stays. Type a colon and a name, like :heart, to pick an emoji below the cursor, in English or your language. Type :gif, press a shortcut or use the menu to search KLIPY's GIFs and stickers and paste one, with your recent and favorite ones at hand. Choose apps where nothing is expanded; password fields are never seen.": "Escreva uma abreviatura em qualquer app e o Type Drop substitui-a pelo seu texto: assinaturas, moradas, respostas, com a data de hoje, a hora, a área de transferência e o lugar onde fica o cursor. Escreva dois pontos e um nome, como :heart, para escolher um emoji por baixo do cursor, em inglês ou na sua língua. Escreva :gif, use um atalho ou o menu para procurar GIF e autocolantes do KLIPY e colar um, com os recentes e favoritos à mão. Escolha apps onde nada é expandido; os campos de palavra-passe nunca são lidos."
         }
       },
       "thumbnail": "thumbs/typeDrop.png"
     },
     {
       "manifest": {
-        "kind": "swift",
-        "about": "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.",
+        "symbol": "macwindow.on.rectangle",
+        "principalClass": "WindowPlace_1797790256.WindowPlacePlugin",
+        "title": "Window Place",
+        "version": "1.02",
+        "sdk": 1,
+        "about": "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, Window Place moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.",
         "id": "windowPlace",
         "summary": "Puts a window back where you want it every time it opens.",
-        "minApp": "3.4",
-        "title": "windowPlace",
-        "sdk": 1,
-        "version": "1.01",
-        "principalClass": "WindowPlace_1797716131.WindowPlacePlugin",
-        "symbol": "macwindow.on.rectangle"
+        "kind": "swift",
+        "minApp": "3.4"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/windowPlace-1.01/windowPlace.microplugin.zip",
-      "sha256": "50d2c84d67715bfa26db57e3f2cf079d8e8fcb523a30bd1be4f218f33cc03dff",
-      "size": 179980,
+      "url": "https://github.com/microbians/microtools/releases/download/windowPlace-1.02/windowPlace.microplugin.zip",
+      "sha256": "8b66561a82a7cd58a41a1cf92a02c8b782a0a76fc230d69202e7b2822ebf7e15",
+      "size": 180789,
       "strings": {
         "de": {
           "Puts a window back where you want it every time it opens.": "Setzt ein Fenster bei jedem Öffnen dorthin, wo du es willst.",
-          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Platziere ein beliebiges Fenster einer beliebigen App, wo und so groß du willst, und wähle „Vorderes Fenster merken“ (Menü oder Kurzbefehl). Jedes Mal, wenn das Fenster wieder aufgeht, setzt windowPlace es dorthin. Ein Fenster wird an seiner App und seinem Titel erkannt oder kann für alle Fenster seiner App gelten. Benötigt Bedienungshilfen."
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, Window Place moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Platziere ein beliebiges Fenster einer beliebigen App, wo und so groß du willst, und wähle „Vorderes Fenster merken“ (Menü oder Kurzbefehl). Jedes Mal, wenn das Fenster wieder aufgeht, setzt Window Place es dorthin. Ein Fenster wird an seiner App und seinem Titel erkannt oder kann für alle Fenster seiner App gelten. Benötigt Bedienungshilfen."
         },
         "es": {
           "Puts a window back where you want it every time it opens.": "Pone una ventana donde quieres cada vez que se abre.",
-          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Pon cualquier ventana de cualquier app donde quieras, del tamaño que quieras, y elige Recordar ventana delantera (menú o atajo). Cada vez que esa ventana se vuelva a abrir, windowPlace la lleva ahí. Una ventana se reconoce por su app y su título, o puede valer para todas las ventanas de su app. Necesita Accesibilidad."
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, Window Place moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Pon cualquier ventana de cualquier app donde quieras, del tamaño que quieras, y elige Recordar ventana delantera (menú o atajo). Cada vez que esa ventana se vuelva a abrir, Window Place la lleva ahí. Una ventana se reconoce por su app y su título, o puede valer para todas las ventanas de su app. Necesita Accesibilidad."
         },
         "fr": {
           "Puts a window back where you want it every time it opens.": "Remet une fenêtre où vous voulez chaque fois qu’elle s’ouvre.",
-          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Placez n’importe quelle fenêtre de n’importe quelle app où vous voulez, à la taille voulue, et choisissez Mémoriser la fenêtre au premier plan (menu ou raccourci). Chaque fois que cette fenêtre se rouvre, windowPlace la remet là. Une fenêtre est reconnue par son app et son titre, ou peut valoir pour toutes les fenêtres de son app. Nécessite l’Accessibilité."
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, Window Place moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Placez n’importe quelle fenêtre de n’importe quelle app où vous voulez, à la taille voulue, et choisissez Mémoriser la fenêtre au premier plan (menu ou raccourci). Chaque fois que cette fenêtre se rouvre, Window Place la remet là. Une fenêtre est reconnue par son app et son titre, ou peut valoir pour toutes les fenêtres de son app. Nécessite l’Accessibilité."
         },
         "it": {
           "Puts a window back where you want it every time it opens.": "Rimette una finestra dove vuoi ogni volta che si apre.",
-          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Metti qualsiasi finestra di qualsiasi app dove vuoi, della dimensione che vuoi, e scegli Ricorda finestra in primo piano (menu o scorciatoia). Ogni volta che quella finestra si riapre, windowPlace la sposta lì. Una finestra si riconosce dalla sua app e dal suo titolo, oppure può valere per tutte le finestre della sua app. Richiede Accessibilità."
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, Window Place moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Metti qualsiasi finestra di qualsiasi app dove vuoi, della dimensione che vuoi, e scegli Ricorda finestra in primo piano (menu o scorciatoia). Ogni volta che quella finestra si riapre, Window Place la sposta lì. Una finestra si riconosce dalla sua app e dal suo titolo, oppure può valere per tutte le finestre della sua app. Richiede Accessibilità."
         },
         "pt": {
           "Puts a window back where you want it every time it opens.": "Põe uma janela onde quer sempre que ela abre.",
-          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, windowPlace moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Ponha qualquer janela de qualquer app onde quiser, do tamanho que quiser, e escolha Lembrar janela da frente (menu ou atalho). Sempre que essa janela voltar a abrir, o windowPlace leva-a para lá. Uma janela é reconhecida pela sua app e pelo título, ou pode valer para todas as janelas da sua app. Requer Acessibilidade."
+          "Put any window of any app where you want it, at the size you want, and choose Remember Front Window (menu or shortcut). Every time that window opens again, Window Place moves it there. A window is known by its app and its title, or it can stand for every window of its app. Needs Accessibility.": "Ponha qualquer janela de qualquer app onde quiser, do tamanho que quiser, e escolha Lembrar janela da frente (menu ou atalho). Sempre que essa janela voltar a abrir, o Window Place leva-a para lá. Uma janela é reconhecida pela sua app e pelo título, ou pode valer para todas as janelas da sua app. Requer Acessibilidade."
         }
       },
       "thumbnail": "thumbs/windowPlace.png"
