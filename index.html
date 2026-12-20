@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>microTools — Small tools for your Mac</title>
-<meta name="description" content="One small menu bar app that hosts little Mac utilities as plugins: Hide on Start, Right Click, Audio Switch, Media Grab, MIDI Link, Shot Grab, Color Pick, Keep Awake, Desk Clean, Battery Care, Mac Tweaks, Habit Track, Type Drop, Auto Mount, Open Ports, Focus Dim, Smooth Scroll, App Sweep, Image Link, Song Card, Cable Speed, Window Place, Library Move, Mac Clean, File Convert — and the ones you write in JavaScript.">
+<meta name="description" content="One small menu bar app that hosts little Mac utilities as plugins: Hide on Start, Right Click, Audio Switch, Media Grab, MIDI Link, Shot Grab, Color Pick, Keep Awake, Desk Clean, Battery Care, Mac Tweaks, Habit Track, Type Drop, Auto Mount, Open Ports, Focus Dim, Smooth Scroll, App Sweep, Image Link, Song Card, Cable Speed, Window Place, Library Move, Mac Clean, File Convert, Image Grid — and the ones you write in JavaScript.">
 <meta property="og:title" content="microTools — Small tools. One app.">
 <meta property="og:description" content="Little Mac utilities as plugins, in one menu bar app. Turn on only the ones you need.">
 <meta property="og:image" content="https://microbians.github.io/microtools/site/og.png">
@@ -189,6 +189,7 @@
     <symbol id="i-windowPlace" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 4v4"/><path d="M2 8h20"/><path d="M6 4v4"/></symbol>
     <symbol id="i-libraryMove" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 6-4-4-4 4"/><path d="M12 2v8"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 18h.01"/><path d="M10 18h.01"/></symbol>
     <symbol id="i-macClean" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 22-1-4"/><path d="M19 14a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2h-3a1 1 0 0 1-1-1V4a2 2 0 0 0-4 0v5a1 1 0 0 1-1 1H6a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1"/><path d="M19 14H5l-1.973 6.767A1 1 0 0 0 4 22h16a1 1 0 0 0 .973-1.233z"/><path d="m8 22 1-4"/></symbol>
+    <symbol id="i-imageGrid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol>
     <symbol id="i-fileConvert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
     <symbol id="i-mediaGrab" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="m8 12 4 4 4-4"/></symbol>
     <symbol id="i-midiLink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M7 5v8M12 5v8M17 5v8M7 13v6M12 13v6M17 13v6"/></symbol>
@@ -214,7 +215,7 @@
   <div class="inner split">
     <div class="copy">
       <h1>Small tools.<br>One app.</h1>
-      <p class="lead soft">Twenty-five small tools for your Mac — windows, audio, screen, files, typing and more — in one menu bar app. Turn on only the ones you need. New tools arrive as plugins, not as one more app.</p>
+      <p class="lead soft">Twenty-six small tools for your Mac — windows, audio, screen, files, typing and more — in one menu bar app. Turn on only the ones you need. New tools arrive as plugins, not as one more app.</p>
       <div class="buttons">
         <a class="button primary" href="https://microbians.gumroad.com/l/microtools">Get microTools <small>pay what you want</small></a>
         <a class="button secondary" href="#sdk">Write a plugin</a>
@@ -232,7 +233,7 @@
 <!-- Plugin index -->
 <section class="ground paper" id="plugins">
   <div class="inner">
-    <h2>Twenty-five tools inside.<br>More to come.</h2>
+    <h2>Twenty-six tools inside.<br>More to come.</h2>
     <p class="lead soft">Each plugin has its own settings, and its own menu bar icon or a place in microTools’ menu. Switch them on and off in Settings › General; new ones install from there with one click.</p>
     <div class="plugins">
       <a class="plugin-card" href="#hideOnStart"><img src="catalog/thumbs/hideOnStart.png" alt="" loading="lazy"><div><h3>Hide on Start</h3><p>Hides the windows apps open at login.</p></div></a>
@@ -260,6 +261,7 @@
       <a class="plugin-card" href="#libraryMove"><img src="catalog/thumbs/libraryMove.png" alt="" loading="lazy"><div><h3>Library Move</h3><p>Moves big libraries to an external drive, safely.</p></div></a>
       <a class="plugin-card" href="#macClean"><img src="catalog/thumbs/macClean.png" alt="" loading="lazy"><div><h3>Mac Clean</h3><p>Frees the space builds, caches, old versions and agents’ worktrees take.</p></div></a>
       <a class="plugin-card" href="#fileConvert"><img src="catalog/thumbs/fileConvert.png" alt="" loading="lazy"><div><h3>File Convert</h3><p>Convert files from the right-click menu: images, PDF, comics, audio, video and documents.</p></div></a>
+      <a class="plugin-card" href="#imageGrid"><img src="catalog/thumbs/imageGrid.png" alt="" loading="lazy"><div><h3>Image Grid</h3><p>Turn several images into one: a grid, justified rows, masonry or a strip.</p></div></a>
     </div>
   </div>
 </section>
@@ -304,7 +306,7 @@
         <li>Clean ZIP</li><li>Back Up/Restore Folder Icon</li>
       </ul>
       <dl class="features">
-        <div><dt class="soft">Everywhere</dt><dd>In the right-click menu’s Services: in Finder, on iCloud Drive files too, and in every other app.</dd></div>
+        <div><dt class="soft">Everywhere</dt><dd>In Finder’s right-click menu, under microTools, with an icon each; in Quick Actions on iCloud Drive files too; and in Services in every other app.</dd></div>
         <div><dt class="soft">Your menu, your way</dt><dd>Switch tools on or off, star your favorites to the top level.</dd></div>
       </dl>
     </div>
@@ -675,12 +677,28 @@
       <div class="plugin-name"><svg><use href="#i-fileConvert"/></svg>File Convert</div>
       <h2>Any file, into<br>what you need.</h2>
       <dl class="features">
-        <div><dt class="soft">From the right-click menu</dt><dd>Services › Convert → shows what the files can become; the new ones appear beside them, with no window. Images, RAW photos, PDF, comics, audio, video and documents.</dd></div>
+        <div><dt class="soft">From the right-click menu</dt><dd>Right-click › microTools › Convert → shows what the files can become; the new ones appear beside them, with no window. Images, RAW photos, PDF, comics, audio, video and documents.</dd></div>
         <div><dt class="soft">Steps chained for you</dt><dd>When no single tool does it, the conversion runs in steps (HEIC → PNG → WebP). A comic named .cbr that is really a PDF or a ZIP converts all the same, keeping its scanned pages as they are.</dd></div>
         <div><dt class="soft">Only what you need</dt><dd>macOS does the basics; the free FFmpeg and Pandoc are downloaded when a conversion first needs them, at fixed versions checked before they run. LibreOffice, calibre and Ghostscript add Office files, e-books and PDF/A.</dd></div>
       </dl>
     </div>
     <img class="thumb" src="catalog/thumbs/fileConvert.png" alt="The Convert menu of an image: JPEG, PNG, PDF" loading="lazy">
+  </div>
+</section>
+
+<!-- imageGrid -->
+<section class="ground wine" id="imageGrid">
+  <div class="inner split flip">
+    <div class="copy">
+      <div class="plugin-name"><svg><use href="#i-imageGrid"/></svg>Image Grid</div>
+      <h2>Many pictures,<br>one picture.</h2>
+      <dl class="features">
+        <div><dt class="soft">Eight layouts</dt><dd>A grid, justified rows, masonry, a horizontal or vertical strip, one featured image beside the rest, a contact sheet with each file’s name and a title, or a collage of turned prints.</dd></div>
+        <div><dt class="soft">The preview is the picture</dt><dd>Drag an image onto another to reorder, sort by name or date, drag the gaps to make a column or row bigger, drop more files on it.</dd></div>
+        <div><dt class="soft">Your style</dt><dd>Rounded corners, background (transparent too), spacing, margin, size, PNG or JPEG. Select images in Finder and right-click › microTools › Make Image Grid….</dd></div>
+      </dl>
+    </div>
+    <img class="thumb" src="catalog/thumbs/imageGrid.png" alt="One big picture and four small ones made into a single image" loading="lazy">
   </div>
 </section>
 
@@ -788,7 +806,8 @@ docs/for-ai.md.</pre>
                    ['windowPlace', 'Window Place'],
                    ['libraryMove', 'Library Move'],
                    ['macClean', 'Mac Clean'],
-                   ['fileConvert', 'File Convert']]
+                   ['fileConvert', 'File Convert'],
+                   ['imageGrid', 'Image Grid']]
   const item = (name, icon, active) =>
     `<div class="item${name === active ? ' on' : ''}"><svg><use href="#${icon}"/></svg>${name}</div>`
   for (const win of document.querySelectorAll('.window[data-shot]')) {

@@ -80,5 +80,6 @@ mediaGrab.microplugin/
 | Library Move | Moves big libraries to an external drive, safely. |
 | Mac Clean | Frees the space builds, caches, old versions and agents’ worktrees take. |
 | File Convert | Convert files from the right-click menu: images, PDF, comics, audio, video and documents. |
+| Image Grid | Turn several images into one: a grid, justified rows, masonry or a strip. |
 
 Made by [microbians](https://microbians.com).
