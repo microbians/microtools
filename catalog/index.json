@@ -487,20 +487,20 @@
     },
     {
       "manifest": {
+        "version": "1.16",
         "minApp": "4.17",
-        "principalClass": "ImageLink_1797951220.ImageLinkPlugin",
-        "title": "Image Link",
-        "sdk": 1,
-        "about": "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.",
-        "symbol": "icloud.and.arrow.up",
-        "id": "imageLink",
         "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
         "kind": "swift",
-        "version": "1.15"
+        "principalClass": "ImageLink_1797951582.ImageLinkPlugin",
+        "sdk": 1,
+        "symbol": "icloud.and.arrow.up",
+        "id": "imageLink",
+        "title": "Image Link",
+        "about": "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works."
       },
-      "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.15/imageLink.microplugin.zip",
-      "sha256": "d7f3d18d95d7ef89296d57bbfec397885e67b15c50c08004d19dec8ee272fc99",
-      "size": 403818,
+      "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.16/imageLink.microplugin.zip",
+      "sha256": "13f89ae853a6decc2441bf1ae57934bfaca477a3e8e88f59cc6be126c92b9520",
+      "size": 404749,
       "strings": {
         "de": {
           "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.": "Klicke im Finder mit der rechten Maustaste auf Bilder und wähle „Bild hochladen“, lege sie auf seinem Symbol in der Menüleiste ab, oder lade Kopiertes per Tastaturkurzbefehl hoch: Das Bild geht zu Catbox (ohne Konto) oder ImgBB (mit deinem kostenlosen Schlüssel) und sein Link wird kopiert, als Link, Markdown oder HTML. Die letzten Uploads bleiben im Menü, um den Link erneut zu kopieren oder sie zu öffnen. Oder richte Schritt für Schritt deinen eigenen Server ein: microTools legt ein kleines Upload-Skript in einen neuen Ordner deiner Website oder kopiert die Bilder per SFTP oder FTP und prüft, ob es funktioniert.",
