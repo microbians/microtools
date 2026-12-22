@@ -487,40 +487,40 @@
     },
     {
       "manifest": {
-        "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
-        "version": "1.03",
+        "minApp": "4.17",
+        "principalClass": "ImageLink_1797951220.ImageLinkPlugin",
         "title": "Image Link",
         "sdk": 1,
+        "about": "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.",
+        "symbol": "icloud.and.arrow.up",
         "id": "imageLink",
-        "about": "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.",
+        "summary": "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.",
         "kind": "swift",
-        "principalClass": "ImageLink_1797790256.ImageLinkPlugin",
-        "minApp": "4.17",
-        "symbol": "icloud.and.arrow.up"
+        "version": "1.15"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.03/imageLink.microplugin.zip",
-      "sha256": "14382212f0bb48aaee552837251139143216cd64a9a1e19882f9c72c25939b16",
-      "size": 215154,
+      "url": "https://github.com/microbians/microtools/releases/download/imageLink-1.15/imageLink.microplugin.zip",
+      "sha256": "d7f3d18d95d7ef89296d57bbfec397885e67b15c50c08004d19dec8ee272fc99",
+      "size": 403818,
       "strings": {
         "de": {
-          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Lädt ein Bild hoch und kopiert seinen Link – über das Kontextmenü des Finder, die Zwischenablage oder einen Kurzbefehl.",
-          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Klicke im Finder mit der rechten Maustaste auf Bilder und wähle „Bild hochladen“, lege sie auf seinem Symbol in der Menüleiste ab, oder lade Kopiertes per Tastaturkurzbefehl hoch: Das Bild geht zu Catbox (ohne Konto) oder ImgBB (mit deinem kostenlosen Schlüssel) und sein Link wird kopiert, als Link, Markdown oder HTML. Die letzten Uploads bleiben im Menü, um den Link erneut zu kopieren oder sie zu öffnen."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.": "Klicke im Finder mit der rechten Maustaste auf Bilder und wähle „Bild hochladen“, lege sie auf seinem Symbol in der Menüleiste ab, oder lade Kopiertes per Tastaturkurzbefehl hoch: Das Bild geht zu Catbox (ohne Konto) oder ImgBB (mit deinem kostenlosen Schlüssel) und sein Link wird kopiert, als Link, Markdown oder HTML. Die letzten Uploads bleiben im Menü, um den Link erneut zu kopieren oder sie zu öffnen. Oder richte Schritt für Schritt deinen eigenen Server ein: microTools legt ein kleines Upload-Skript in einen neuen Ordner deiner Website oder kopiert die Bilder per SFTP oder FTP und prüft, ob es funktioniert.",
+          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Lädt ein Bild hoch und kopiert seinen Link – über das Kontextmenü des Finder, die Zwischenablage oder einen Kurzbefehl."
         },
         "es": {
-          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Sube una imagen y copia su enlace, desde el clic derecho de Finder, el portapapeles o un atajo.",
-          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Haz clic derecho en imágenes en Finder y elige Subir imagen, suéltalas sobre su icono de la barra de menús, o sube lo que hayas copiado con un atajo de teclado: la imagen va a Catbox (sin cuenta) o a ImgBB (con tu clave gratuita) y se copia su enlace, como enlace, Markdown o HTML. Las últimas subidas quedan en el menú para copiar su enlace otra vez o abrirlas."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.": "Haz clic derecho en imágenes en Finder y elige Subir imagen, suéltalas sobre su icono de la barra de menús, o sube lo que hayas copiado con un atajo de teclado: la imagen va a Catbox (sin cuenta) o a ImgBB (con tu clave gratuita) y se copia su enlace, como enlace, Markdown o HTML. Las últimas subidas quedan en el menú para copiar su enlace otra vez o abrirlas. O configura tu propio servidor, paso a paso: microTools pone un pequeño script de subida en una carpeta nueva de tu web, o copia las imágenes por SFTP o FTP, y comprueba que funciona.",
+          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Sube una imagen y copia su enlace, desde el clic derecho de Finder, el portapapeles o un atajo."
         },
         "fr": {
-          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Envoie une image et copie son lien, depuis le clic droit du Finder, le presse-papiers ou un raccourci.",
-          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Faites un clic droit sur des images dans le Finder et choisissez Envoyer l’image, déposez-les sur son icône de la barre des menus, ou envoyez ce que vous avez copié avec un raccourci clavier : l’image part sur Catbox (sans compte) ou ImgBB (avec votre clé gratuite) et son lien est copié, en lien simple, Markdown ou HTML. Les derniers envois restent dans le menu pour recopier leur lien ou les ouvrir."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.": "Faites un clic droit sur des images dans le Finder et choisissez Envoyer l’image, déposez-les sur son icône de la barre des menus, ou envoyez ce que vous avez copié avec un raccourci clavier : l’image part sur Catbox (sans compte) ou ImgBB (avec votre clé gratuite) et son lien est copié, en lien simple, Markdown ou HTML. Les derniers envois restent dans le menu pour recopier leur lien ou les ouvrir. Ou configurez votre propre serveur, étape par étape : microTools place un petit script d’envoi dans un nouveau dossier de votre site, ou copie les images par SFTP ou FTP, et vérifie que tout fonctionne.",
+          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Envoie une image et copie son lien, depuis le clic droit du Finder, le presse-papiers ou un raccourci."
         },
         "it": {
-          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Carica un’immagine e ne copia il link, dal clic destro del Finder, dagli appunti o con una scorciatoia.",
-          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Fai clic destro sulle immagini nel Finder e scegli Carica immagine, trascinale sulla sua icona nella barra dei menu, oppure carica ciò che hai copiato con una scorciatoia: l’immagine va su Catbox (senza account) o ImgBB (con la tua chiave gratuita) e il suo link viene copiato, come link, Markdown o HTML. Gli ultimi caricamenti restano nel menu per copiarne di nuovo il link o aprirli."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.": "Fai clic destro sulle immagini nel Finder e scegli Carica immagine, trascinale sulla sua icona nella barra dei menu, oppure carica ciò che hai copiato con una scorciatoia: l’immagine va su Catbox (senza account) o ImgBB (con la tua chiave gratuita) e il suo link viene copiato, come link, Markdown o HTML. Gli ultimi caricamenti restano nel menu per copiarne di nuovo il link o aprirli. Oppure configura il tuo server, passo dopo passo: microTools mette un piccolo script di caricamento in una nuova cartella del tuo sito, o copia le immagini via SFTP o FTP, e verifica che funzioni.",
+          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Carica un’immagine e ne copia il link, dal clic destro del Finder, dagli appunti o con una scorciatoia."
         },
         "pt": {
-          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Envia uma imagem e copia o link, a partir do clique direito do Finder, da área de transferência ou de um atalho.",
-          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them.": "Clique com o botão direito em imagens no Finder e escolha Enviar imagem, largue-as sobre o seu ícone na barra de menus, ou envie o que copiou com um atalho de teclado: a imagem vai para o Catbox (sem conta) ou o ImgBB (com a sua chave gratuita) e o link é copiado, como link, Markdown ou HTML. Os últimos envios ficam no menu para copiar o link de novo ou abri-los."
+          "Right-click images in Finder and choose Upload Image, drop them on its menu bar icon, or upload what you copied with a keyboard shortcut: the image goes to Catbox (no account needed) or ImgBB (with your free key) and its link is copied, as a plain link, Markdown or HTML. The last uploads stay in the menu to copy their link again or open them. Or set up your own server, step by step: microTools puts a small upload script in a new folder of your site, or copies the images over SFTP or FTP, and checks that it works.": "Clique com o botão direito em imagens no Finder e escolha Enviar imagem, largue-as sobre o seu ícone na barra de menus, ou envie o que copiou com um atalho de teclado: a imagem vai para o Catbox (sem conta) ou o ImgBB (com a sua chave gratuita) e o link é copiado, como link, Markdown ou HTML. Os últimos envios ficam no menu para copiar o link de novo ou abri-los. Ou configure o seu próprio servidor, passo a passo: o microTools coloca um pequeno script de envio numa pasta nova do seu site, ou copia as imagens por SFTP ou FTP, e verifica se funciona.",
+          "Uploads an image and copies its link, from Finder’s right-click menu, the clipboard or a shortcut.": "Envia uma imagem e copia o link, a partir do clique direito do Finder, da área de transferência ou de um atalho."
         }
       },
       "thumbnail": "thumbs/imageLink.png"
@@ -626,20 +626,20 @@
     },
     {
       "manifest": {
-        "title": "Mac Tweaks",
-        "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
-        "principalClass": "MacTweaks_1797790256.MacTweaksPlugin",
         "sdk": 1,
-        "id": "macTweaks",
-        "version": "1.21",
-        "minApp": "4.12",
-        "kind": "swift",
+        "principalClass": "MacTweaks_1797945496.MacTweaksPlugin",
         "symbol": "wrench.and.screwdriver",
-        "summary": "The Mac’s hidden settings and repairs, without Terminal."
+        "kind": "swift",
+        "id": "macTweaks",
+        "version": "1.22",
+        "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
+        "summary": "The Mac’s hidden settings and repairs, without Terminal.",
+        "minApp": "4.12",
+        "title": "Mac Tweaks"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.21/macTweaks.microplugin.zip",
-      "sha256": "b0f7d7a3bbd3ad28345ec3dd28086fe4028d9e5d5a143edfef19a77c60162e37",
-      "size": 326254,
+      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.22/macTweaks.microplugin.zip",
+      "sha256": "6a9e344fc7747a203902a7e7dfa94f715eae5efe3711166365bb1772f03f7891",
+      "size": 328174,
       "strings": {
         "de": {
           "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.": "Schalter für die Einstellungen, die macOS versteckt (unsichtbare Dateien, keine .DS_Store auf anderen Laufwerken, Rückschritttaste geht in Safari zurück, Emoji mit „:“, Apps aus beliebiger Quelle), und Tasten für die üblichen Reparaturen (Übersicht, Symbole, „Öffnen mit“, Spotlight, Rechte des Benutzerordners), lokale Time Machine-Schnappschüsse und Apps (Quarantäne entfernen, weitere Kopie öffnen, Einstellungen mit Sicherung zurücksetzen). Jeder sagt, was er ändert und wie man es rückgängig macht, zeigt die genauen Befehle vor dem Ausführen und fragt nur nach dem Passwort, wenn macOS es braucht.",
