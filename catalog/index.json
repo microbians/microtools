@@ -901,20 +901,20 @@
     },
     {
       "manifest": {
-        "minApp": "4.06",
-        "kind": "swift",
-        "title": "Song Card",
-        "id": "songCard",
-        "symbol": "music.note",
-        "summary": "The song playing, with its cover, controls and lyrics.",
         "about": "Song Card shows the song playing in Music or Spotify: its cover and name under the menu bar icon when it changes, and a small card you can drag anywhere, above every window, below them like a widget, or as a normal window. Play, pause, skip, favorite and rate from it or with your own shortcuts; search the song on YouTube and show its lyrics. Identify a song by its sound and edit its title, artist, album, cover and lyrics; check each song's data while you listen; scrobble to Last.fm.",
-        "principalClass": "SongCard_1797790256.SongCardPlugin",
-        "version": "1.25",
-        "sdk": 1
+        "summary": "The song playing, with its cover, controls and lyrics.",
+        "sdk": 1,
+        "symbol": "music.note",
+        "version": "1.26",
+        "principalClass": "SongCard_1798040480.SongCardPlugin",
+        "id": "songCard",
+        "title": "Song Card",
+        "kind": "swift",
+        "minApp": "4.06"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/songCard-1.25/songCard.microplugin.zip",
-      "sha256": "f3a5b5be02eadaa67a846f7e1e00feeb935ea4a0a26e9ee9d7dc07f8e667a1e4",
-      "size": 642571,
+      "url": "https://github.com/microbians/microtools/releases/download/songCard-1.26/songCard.microplugin.zip",
+      "sha256": "a98bc58bd370a4cee38762939ce8b0b445e9f874816c03e4d1e771f7c0e89f1b",
+      "size": 648500,
       "strings": {
         "de": {
           "The song playing, with its cover, controls and lyrics.": "Der laufende Titel mit Cover, Tasten und Songtext."
