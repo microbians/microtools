@@ -626,20 +626,20 @@
     },
     {
       "manifest": {
-        "sdk": 1,
-        "principalClass": "MacTweaks_1797945496.MacTweaksPlugin",
+        "version": "1.3",
         "symbol": "wrench.and.screwdriver",
-        "kind": "swift",
-        "id": "macTweaks",
-        "version": "1.22",
-        "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
         "summary": "The Mac’s hidden settings and repairs, without Terminal.",
+        "kind": "swift",
+        "principalClass": "MacTweaks_1798050407.MacTweaksPlugin",
+        "sdk": 1,
+        "about": "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.",
+        "title": "Mac Tweaks",
         "minApp": "4.12",
-        "title": "Mac Tweaks"
+        "id": "macTweaks"
       },
-      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.22/macTweaks.microplugin.zip",
-      "sha256": "6a9e344fc7747a203902a7e7dfa94f715eae5efe3711166365bb1772f03f7891",
-      "size": 328174,
+      "url": "https://github.com/microbians/microtools/releases/download/macTweaks-1.3/macTweaks.microplugin.zip",
+      "sha256": "a45838c3d418181ec5b53d5659a50faae40cf847a954b7740a0f51204fbe7c6e",
+      "size": 332217,
       "strings": {
         "de": {
           "Switches for the settings macOS hides (hidden files, no .DS_Store on other drives, Delete goes back in Safari, emoji with “:”, apps from anywhere) and buttons for the usual repairs (Quick Look, icons, “Open With”, Spotlight, home folder permissions), Time Machine local snapshots and apps (remove quarantine, open another copy, reset settings with a backup). Each one says what it changes and how to undo it, shows the exact commands before running them, and asks for your password only when macOS needs it.": "Schalter für die Einstellungen, die macOS versteckt (unsichtbare Dateien, keine .DS_Store auf anderen Laufwerken, Rückschritttaste geht in Safari zurück, Emoji mit „:“, Apps aus beliebiger Quelle), und Tasten für die üblichen Reparaturen (Übersicht, Symbole, „Öffnen mit“, Spotlight, Rechte des Benutzerordners), lokale Time Machine-Schnappschüsse und Apps (Quarantäne entfernen, weitere Kopie öffnen, Einstellungen mit Sicherung zurücksetzen). Jeder sagt, was er ändert und wie man es rückgängig macht, zeigt die genauen Befehle vor dem Ausführen und fragt nur nach dem Passwort, wenn macOS es braucht.",
