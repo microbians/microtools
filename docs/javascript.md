@@ -38,6 +38,7 @@ Install a plugin by double-clicking the `.microplugin` folder, or in microTools 
 | `summary` | One sentence under the title in Settings (a translation key). |
 | `about` | A few sentences on what it does and how, shown when its line in Settings › General is opened, and searched by the plugin search (a translation key). |
 | `symbol` | An [SF Symbol](https://developer.apple.com/sf-symbols/) name, or `lucide:<name>` for a [Lucide](https://lucide.dev) icon. |
+| `category` | Its section in the Settings sidebar: `files`, `windows`, `images`, `audio`, `productivity`, `storage` or `system`. Without it, "Other" (microTools 4.2 or later). |
 | `version` | The plugin's version, `major.minor`. |
 | `kind` | `"js"`. |
 | `sdk` | `1`. |

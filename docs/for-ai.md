@@ -37,6 +37,7 @@ You are asked to build a plugin for **microTools**, a macOS menu bar app that ho
 - `about`: two to four plain sentences: what it does, how it is used, what it needs. Users find plugins by
   searching these words, so name the things they would search for.
 - `symbol`: an SF Symbol name that exists (check SF Symbols), or `lucide:<name>`.
+- `category`: the section of the Settings sidebar it belongs to, one of the values in `javascript.md`.
 - Declare every option the user sets in `settings` (never ask with a dialog what a setting can hold). Group them
   with `section`. Give each a `default`. A global shortcut is a `shortcut` setting plus `microtools.onShortcut`.
 

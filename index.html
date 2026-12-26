@@ -108,7 +108,7 @@
   .window .lights i:nth-child(3) { background: #28c840; }
   .window .item { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 7px; white-space: nowrap; overflow: hidden; }
   .window .item.on { background: var(--side-sel); }
-  .window .item svg { width: 15px; height: 15px; flex: none; color: #0a84ff; }
+  .window .item svg { width: 15px; height: 15px; flex: none; }
   .window .group { color: var(--side-soft); font-size: 11px; font-weight: 600; padding: 14px 8px 4px; }
   .window main { min-width: 0; overflow: hidden; border-left: 1px solid var(--line); }
   .window .title { color: var(--side-ink); font-weight: 700; padding: 13px 16px; border-bottom: 1px solid var(--line); }
@@ -782,39 +782,23 @@ docs/for-ai.md.</pre>
 
 <script>
   // The Settings window around each capture: the same sidebar the app draws.
-  const plugins = [['hideOnStart', 'Hide on Start'],
-                   ['rightClick', 'Right Click'],
-                   ['audioSwitch', 'Audio Switch'],
-                   ['mediaGrab', 'Media Grab'],
-                   ['midiLink', 'MIDI Link'],
-                   ['shotGrab', 'Shot Grab'],
-                   ['colorPick', 'Color Pick'],
-                   ['keepAwake', 'Keep Awake'],
-                   ['deskClean', 'Desk Clean'],
-                   ['batteryCare', 'Battery Care'],
-                   ['macTweaks', 'Mac Tweaks'],
-                   ['habitTrack', 'Habit Track'],
-                   ['typeDrop', 'Type Drop'],
-                   ['autoMount', 'Auto Mount'],
-                   ['openPorts', 'Open Ports'],
-                   ['focusDim', 'Focus Dim'],
-                   ['smoothScroll', 'Smooth Scroll'],
-                   ['appSweep', 'App Sweep'],
-                   ['imageLink', 'Image Link'],
-                   ['songCard', 'Song Card'],
-                   ['cableSpeed', 'Cable Speed'],
-                   ['windowPlace', 'Window Place'],
-                   ['libraryMove', 'Library Move'],
-                   ['macClean', 'Mac Clean'],
-                   ['fileConvert', 'File Convert'],
-                   ['imageGrid', 'Image Grid']]
+  // Sections and order as in the app (each manifest's category).
+  const sections = [
+    ['Files', [['autoMount', 'Auto Mount'], ['fileConvert', 'File Convert'], ['rightClick', 'Right Click']]],
+    ['Windows &amp; Desktop', [['deskClean', 'Desk Clean'], ['focusDim', 'Focus Dim'], ['hideOnStart', 'Hide on Start'], ['windowPlace', 'Window Place']]],
+    ['Images &amp; Screen', [['colorPick', 'Color Pick'], ['imageGrid', 'Image Grid'], ['imageLink', 'Image Link'], ['shotGrab', 'Shot Grab']]],
+    ['Music &amp; Video', [['audioSwitch', 'Audio Switch'], ['mediaGrab', 'Media Grab'], ['midiLink', 'MIDI Link'], ['songCard', 'Song Card']]],
+    ['Productivity', [['habitTrack', 'Habit Track'], ['typeDrop', 'Type Drop']]],
+    ['Disk Space', [['appSweep', 'App Sweep'], ['libraryMove', 'Library Move'], ['macClean', 'Mac Clean']]],
+    ['System', [['batteryCare', 'Battery Care'], ['cableSpeed', 'Cable Speed'], ['keepAwake', 'Keep Awake'], ['macTweaks', 'Mac Tweaks'], ['openPorts', 'Open Ports'], ['smoothScroll', 'Smooth Scroll']]]]
   const item = (name, icon, active) =>
     `<div class="item${name === active ? ' on' : ''}"><svg><use href="#${icon}"/></svg>${name}</div>`
   for (const win of document.querySelectorAll('.window[data-shot]')) {
     const active = win.dataset.active
     win.innerHTML =
       `<aside><div class="lights"><i></i><i></i><i></i></div>${item('General', 'i-settings', active)}` +
-      `<div class="group">Plugins</div>${plugins.map(([id, name]) => item(name, 'i-' + id, active)).join('')}</aside>` +
+      sections.map(([title, plugins]) => `<div class="group">${title}</div>` +
+        plugins.map(([id, name]) => item(name, 'i-' + id, active)).join('')).join('') + '</aside>' +
       `<main><div class="title">microTools</div><img src="site/shots/${win.dataset.shot}.png" alt="${active} settings in microTools" loading="lazy"></main>`
   }
 </script>
